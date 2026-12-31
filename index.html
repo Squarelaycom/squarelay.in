@@ -150,7 +150,7 @@
     }
     </script>
 
-    <!-- Inter fallback for non-Apple devices (Apple devices natively render SF Pro Display / Text) -->
+    <!-- Inter fallback for non-Apple devices -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -200,132 +200,6 @@
 
         h1, h2, h3, .font-display {
             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
-        }
-
-        /* Protect images from long-press save / drag download */
-        img {
-            user-select: none;
-            -webkit-user-select: none;
-            -webkit-touch-callout: none;
-            -webkit-user-drag: none;
-        }
-
-        /* Apple frosted global navigation (no bottom border line) */
-        .apple-nav {
-            background: rgba(255, 255, 255, 0.82);
-            backdrop-filter: saturate(180%) blur(20px);
-            -webkit-backdrop-filter: saturate(180%) blur(20px);
-            border-bottom: none;
-            transition: background-color 0.25s ease;
-        }
-        .apple-nav.menu-open {
-            background: transparent;
-            backdrop-filter: none;
-            -webkit-backdrop-filter: none;
-        }
-
-        /* Crisp 2-line Apple mobile menu button */
-        .apple-burger {
-            width: 36px;
-            height: 36px;
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            background: transparent;
-            border: 0;
-            cursor: pointer;
-            padding: 0;
-        }
-        .apple-burger span {
-            display: block;
-            width: 18px;
-            height: 1.5px;
-            background-color: #1d1d1f;
-            border-radius: 99px;
-            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
-            transform-origin: center;
-        }
-        .apple-burger.is-open span:first-child {
-            transform: translateY(3.75px) rotate(45deg);
-        }
-        .apple-burger.is-open span:last-child {
-            transform: translateY(-3.75px) rotate(-45deg);
-        }
-
-        /* Fullscreen glossy blur mobile drawer */
-        .mobile-sheet {
-            background: linear-gradient(155deg, rgba(255, 255, 255, 0.84) 0%, rgba(245, 245, 247, 0.74) 55%, rgba(255, 255, 255, 0.82) 100%);
-            backdrop-filter: saturate(210%) blur(32px);
-            -webkit-backdrop-filter: saturate(210%) blur(32px);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-            opacity: 0;
-            pointer-events: none;
-            transform: translateY(-10px);
-            transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .mobile-sheet.is-open {
-            opacity: 1;
-            pointer-events: auto;
-            transform: translateY(0);
-        }
-
-        /* Exact Apple pill buttons */
-        .btn-apple-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            background-color: #0071e3;
-            color: #ffffff;
-            border: 1px solid #0071e3;
-            border-radius: 980px;
-            padding: 11px 22px;
-            font-size: 15px;
-            font-weight: 400;
-            line-height: 1.2;
-            letter-spacing: -0.01em;
-            text-decoration: none;
-            cursor: pointer;
-            transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
-            white-space: nowrap;
-        }
-        .btn-apple-primary:hover {
-            background-color: #0077ed;
-            border-color: #0077ed;
-        }
-        .btn-apple-primary:active {
-            transform: scale(0.98);
-        }
-
-        .btn-apple-outline {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            background-color: transparent;
-            color: #0066cc;
-            border: 1px solid #0071e3;
-            border-radius: 980px;
-            padding: 11px 22px;
-            font-size: 15px;
-            font-weight: 400;
-            line-height: 1.2;
-            letter-spacing: -0.01em;
-            text-decoration: none;
-            cursor: pointer;
-            transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
-            white-space: nowrap;
-            position: relative;
-            overflow: hidden;
-        }
-        .btn-apple-outline:hover {
-            background-color: #0071e3;
-            color: #ffffff;
-        }
-        .btn-apple-outline:active {
-            transform: scale(0.98);
         }
 
         /* Compact interactive filling Clients voice pill button (no timer) */
@@ -403,7 +277,7 @@
             transform: translate3d(0, 0, 0);
         }
 
-        /* Mobile full-bleed edge-to-edge swipe banner (zero border, zero corners, zero crop, no download) */
+        /* Mobile full-bleed edge-to-edge swipe banner */
         .mobile-banner-viewport {
             width: 100%;
             overflow: hidden;
@@ -431,7 +305,7 @@
             -webkit-user-drag: none;
         }
 
-        /* Full-width edge-to-edge product resume pages swipe slider (no popup, no download) */
+        /* Full-width edge-to-edge product resume pages swipe slider */
         .product-swipe-viewport {
             display: flex;
             align-items: flex-start;
@@ -485,7 +359,7 @@
             animation-play-state: paused;
         }
 
-        /* Desktop resume showcase cards (no click popup, no download) */
+        /* Desktop resume showcase cards */
         .resume-sheet {
             width: 272px;
             height: 384px;
@@ -499,7 +373,7 @@
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
         }
 
-        /* Company logos (gray default, turns solid black on hover or touch) */
+        /* Company logos */
         .brand-logo-item {
             display: inline-flex;
             align-items: center;
@@ -553,7 +427,7 @@
             }
         }
 
-        /* Clean Apple faq accordion (100% hidden until opened) */
+        /* Clean Apple faq accordion */
         .faq-panel {
             display: grid;
             grid-template-rows: 0fr;
@@ -587,67 +461,8 @@
 </head>
 <body>
 
-    <!-- Dismissible announcement bar ABOVE header (no bottom line) -->
-    <div id="topAnnouncement" class="bg-appleSurface/90 relative z-[60]">
-        <div class="max-w-[1024px] mx-auto pl-5 pr-10 py-2.5 text-center text-[12px] md:text-[13px] text-appleInk/90 leading-snug relative">
-            <span>Human-made, fully ats-friendly resume crafted by senior specialists with free revisions.</span>
-            <a href="#pricing" class="text-appleLink hover:underline ml-1 inline-flex items-center whitespace-nowrap">Order now ›</a>
-            <button id="closeAnnouncement" type="button" aria-label="Close announcement" class="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full inline-flex items-center justify-center text-appleMuted hover:text-appleInk hover:bg-black/5 transition-colors cursor-pointer">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
-            </button>
-        </div>
-    </div>
-
-    <!-- Global Apple-style sticky frosted header (same height, slightly larger logo, logo hides when mobile menu opens) -->
-    <header id="siteHeader" class="sticky top-0 inset-x-0 z-50 apple-nav">
-        <div class="max-w-[1024px] mx-auto px-5 h-12 md:h-13 flex items-center justify-between">
-            <!-- Brand logo -->
-            <a id="headerLogo" href="#" class="flex items-center h-[34px] md:h-[38px] shrink-0 transition-opacity duration-200" aria-label="Squarelay home">
-                <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" fetchpriority="high" decoding="async" draggable="false" class="h-full w-auto object-contain">
-            </a>
-
-            <!-- Complete desktop menu -->
-            <nav class="hidden md:flex items-center justify-center gap-7 lg:gap-9 text-[12px] font-normal text-appleInk/85">
-                <a href="#" class="hover:text-appleInk transition-colors">Home</a>
-                <a href="#samples" class="hover:text-appleInk transition-colors">Samples</a>
-                <a href="#results" class="hover:text-appleInk transition-colors">Results</a>
-                <a href="#pricing" class="hover:text-appleInk transition-colors">Pricing</a>
-                <a href="#process" class="hover:text-appleInk transition-colors">Process</a>
-                <a href="#reviews" class="hover:text-appleInk transition-colors">Reviews</a>
-                <a href="#faq" class="hover:text-appleInk transition-colors">Faq</a>
-                <a href="/support" class="hover:text-appleInk transition-colors">Support</a>
-            </nav>
-
-            <!-- Desktop quick CTA & mobile 2-line menu trigger -->
-            <div class="flex items-center">
-                <a href="#pricing" class="hidden md:inline-flex items-center justify-center bg-appleBlue hover:bg-appleBlueHover text-white text-[12px] font-normal px-3.5 py-1 rounded-full transition-colors">
-                    Order now
-                </a>
-                <button id="menuBtn" type="button" class="apple-burger md:hidden" aria-label="Toggle menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <!-- Mobile glossy blur menu sheet (no logo, no Order now button) -->
-    <div id="mobileSheet" class="mobile-sheet fixed inset-0 z-40 pt-20 px-8 pb-10 flex flex-col justify-start md:hidden overflow-y-auto">
-        <nav class="flex flex-col space-y-5 pt-4">
-            <a href="#" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Home</a>
-            <a href="/products" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Products</a>
-            <a href="#pricing" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Pricing</a>
-            <a href="/who-we-are" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Who we are</a>
-            <a href="/support" class="mobile-link inline-flex items-center gap-1.5 text-[26px] font-semibold tracking-tight text-appleInk w-max">
-                <span>Support</span>
-                <svg class="w-5 h-5 text-appleInk/70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
-            </a>
-            <a href="/business" class="mobile-link inline-flex items-center gap-1.5 text-[26px] font-semibold tracking-tight text-appleInk w-max">
-                <span>For business</span>
-                <svg class="w-5 h-5 text-appleInk/70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
-            </a>
-        </nav>
-    </div>
+    <!-- Automatic Header + Menu -->
+    <div id="sl-header"></div>
 
     <!-- Main Apple modular page stack -->
     <main class="space-y-3 bg-white">
@@ -681,7 +496,7 @@
             <!-- Showcase: Full-bleed edge-to-edge random ATS-start swipe banner on mobile | Full-width random ATS-start resume marquee on laptop/desktop -->
             <div id="samples" class="mt-10 md:mt-14 w-full">
 
-                <!-- Mobile full-screen edge-to-edge auto-swipe & touch-swipe banner (always starts on random ATS slide; Non ATS slides at the end) -->
+                <!-- Mobile full-screen edge-to-edge auto-swipe & touch-swipe banner -->
                 <div id="mobileBannerViewport" class="mobile-banner-viewport block md:hidden">
                     <div id="mobileBannerTrack" class="mobile-banner-track">
                         <div class="mobile-banner-slide">
@@ -714,10 +529,9 @@
                     </div>
                 </div>
 
-                <!-- Laptop / Desktop full-width resume showcase (randomized ATS start on load; non-ATS resumes added at the end, never starting with them) -->
+                <!-- Laptop / Desktop full-width resume showcase -->
                 <div class="hidden md:block w-full overflow-hidden py-2">
                     <div id="desktopResumesTrack" class="track-resumes-r">
-                        <!-- Set 1 -->
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 1" loading="eager" decoding="async" draggable="false" class="resume-sheet">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 2" loading="eager" decoding="async" draggable="false" class="resume-sheet">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 3" loading="eager" decoding="async" draggable="false" class="resume-sheet">
@@ -758,7 +572,7 @@
 
             </div>
 
-            <!-- Moving left-to-right brand logos (no top line, Adobe & Uber replace Shopify & Amazon, turns black on hover / touch) -->
+            <!-- Moving left-to-right brand logos -->
             <div class="mt-12 pt-8">
                 <p class="text-[12px] text-appleMuted text-center mb-5 px-6">Our clients work at leading global companies</p>
                 <div class="overflow-hidden w-full">
@@ -798,7 +612,7 @@
                             </svg>
                         </div>
 
-                        <!-- Set 2 (Seamless loop) -->
+                        <!-- Set 2 -->
                         <div class="brand-logo-item" aria-label="Google">
                             <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
                                 <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
@@ -921,7 +735,7 @@
                         Built for professionals looking to showcase their career cleanly and pass automated screening.
                     </p>
 
-                    <!-- Full-width serial swipeable resume showcase (ATS sets first, Non ATS added at the end with blue top-right tag; no popup / no download) -->
+                    <!-- Full-width serial swipeable resume showcase -->
                     <div class="mt-8 -mx-6 sm:-mx-10 w-[calc(100%+3rem)] sm:w-[calc(100%+5rem)]">
                         <div class="product-swipe-viewport" aria-label="ATS friendly resume pages">
                             <div class="product-swipe-slide">
@@ -969,7 +783,7 @@
                     </div>
                     <p class="mt-2.5 text-[11px] text-appleMuted">Swipe to view resumes</p>
 
-                    <!-- Direct features list (no inner box) -->
+                    <!-- Direct features list -->
                     <ul class="mt-7 w-full max-w-[360px] space-y-3 text-[14px] text-appleInk text-left flex-1">
                         <li class="flex items-start gap-3">
                             <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
@@ -1016,12 +830,12 @@
                         End-to-end profile rewrite and keyword positioning built to attract recruiters directly.
                     </p>
 
-                    <!-- Full-width Linkedin image (no popup, no download) -->
+                    <!-- Full-width Linkedin image -->
                     <div class="mt-8 -mx-6 sm:-mx-10 w-[calc(100%+3rem)] sm:w-[calc(100%+5rem)]">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/linkedin.jpeg" alt="Linkedin optimization preview" loading="lazy" decoding="async" draggable="false" class="product-swipe-img">
                     </div>
 
-                    <!-- Direct features list (no inner box) -->
+                    <!-- Direct features list -->
                     <ul class="mt-8 w-full max-w-[360px] space-y-3 text-[14px] text-appleInk text-left flex-1">
                         <li class="flex items-start gap-3">
                             <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
@@ -1061,7 +875,7 @@
             </div>
         </section>
 
-        <!-- Real results section (Single-line buttons on mobile, compact Clients voice without timer, shorter swipeable review cards) -->
+        <!-- Real results section -->
         <section id="results" class="bg-appleSurface py-14 md:py-20 px-6 overflow-hidden reveal">
             <div class="max-w-[980px] mx-auto">
                 <div class="max-w-[700px] mx-auto text-center">
@@ -1074,7 +888,6 @@
 
                     <!-- Single-line buttons on mobile & desktop -->
                     <div class="mt-6 flex flex-nowrap items-center justify-center gap-2.5 sm:gap-3.5">
-                        <!-- Compact Clients voice button (fills smoothly without time text) -->
                         <button id="clientsVoiceBtn" type="button" class="voice-fill-btn" aria-label="Play clients voice">
                             <span class="voice-fill-base">
                                 <svg class="cv-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -1209,7 +1022,7 @@
                     </div>
                 </div>
 
-                <!-- Right tile: Two paths (blue border removed from Squarelay card) -->
+                <!-- Right tile: Two paths -->
                 <div class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
                     <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
                         Two paths
@@ -1247,7 +1060,7 @@
             </div>
         </section>
 
-        <!-- Frequently asked questions (answers strictly hidden until opened) -->
+        <!-- Frequently asked questions -->
         <section id="faq" class="bg-white py-16 md:py-24 px-6 reveal">
             <div class="max-w-[740px] mx-auto">
                 <h2 class="text-[28px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk text-center mb-10">
@@ -1344,142 +1157,11 @@
 
     </main>
 
-    <!-- Apple-style corporate light footer -->
-    <footer id="support" class="bg-appleSurface text-appleMuted text-[12px] leading-relaxed">
-        <div class="max-w-[980px] mx-auto px-6 pt-10 pb-10">
-            <!-- Corporate footnote bar (light bottom line below Need help) -->
-            <div class="pb-6 border-b border-black/10 space-y-2.5">
-                <p>By placing an order, your order is handled according to our policies. Delivery depends on project type and complexity, and every order includes free revisions depending on the plan.</p>
-                <p>Need help choosing a plan? <a href="/Whatsapp" class="text-appleLink hover:underline">Chat on Whatsapp ›</a></p>
-                <p>Need help or facing difficulties? Visit our <a href="/support" class="text-appleLink hover:underline">Help center ›</a></p>
-            </div>
-
-            <!-- Footer navigation columns (Products & Explore side-by-side on mobile, 5 columns on laptop/desktop) -->
-            <div class="py-9 grid grid-cols-2 md:grid-cols-5 gap-x-6 gap-y-8 md:gap-8 text-left">
-                <!-- Slightly larger footer logo -->
-                <div class="col-span-2 md:col-span-1">
-                    <a href="#" class="inline-block h-[34px] md:h-[38px]" aria-label="Squarelay home">
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" loading="lazy" decoding="async" draggable="false" class="h-full w-auto object-contain">
-                    </a>
-                </div>
-
-                <!-- Products -->
-                <div class="col-span-1">
-                    <h3 class="text-appleInk font-semibold mb-3">Products</h3>
-                    <ul class="space-y-2">
-                        <li><a href="/resume" class="hover:text-appleInk hover:underline">Resume building</a></li>
-                        <li><a href="/linkedin" class="hover:text-appleInk hover:underline">Profile building</a></li>
-                        <li><a href="/portfolio" class="hover:text-appleInk hover:underline">Portfolio building</a></li>
-                        <li><a href="/website" class="hover:text-appleInk hover:underline">Website building</a></li>
-                    </ul>
-                </div>
-
-                <!-- Explore -->
-                <div class="col-span-1">
-                    <h3 class="text-appleInk font-semibold mb-3">Explore</h3>
-                    <ul class="space-y-2">
-                        <li><a href="/pricing" class="hover:text-appleInk hover:underline">Pricing</a></li>
-                        <li><a href="#reviews" class="hover:text-appleInk hover:underline">Reviews</a></li>
-                        <li><a href="/samples" class="hover:text-appleInk hover:underline">Samples</a></li>
-                        <li><a href="/process" class="hover:text-appleInk hover:underline">Process</a></li>
-                    </ul>
-                </div>
-
-                <!-- About us -->
-                <div class="col-span-2 md:col-span-1">
-                    <h3 class="text-appleInk font-semibold mb-3">About us</h3>
-                    <ul class="space-y-2">
-                        <li><a href="/company" class="hover:text-appleInk hover:underline">Company info</a></li>
-                        <li><a href="/about" class="hover:text-appleInk hover:underline">Who we are</a></li>
-                        <li><a href="/contact-us" class="hover:text-appleInk hover:underline">Contact us</a></li>
-                        <li>
-                            <a href="/careers" class="inline-flex items-center gap-1 hover:text-appleInk hover:underline">
-                                <span>Careers</span>
-                                <svg class="w-3 h-3 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Standalone Help center & For business links -->
-                <div class="col-span-2 md:col-span-1 flex flex-col space-y-3">
-                    <a href="/support" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
-                        <span>Help center</span>
-                        <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
-                    </a>
-                    <a href="/business" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
-                        <span>For business</span>
-                        <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Bottom copyright & legal bar (no top border line, no India) -->
-            <div class="pt-2 space-y-2 text-[12px] text-appleMuted text-left">
-                <p>Copyright © 2026 Squarelay. All rights reserved.</p>
-                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-                    <a href="/policies/terms" class="hover:text-appleInk hover:underline">Terms of service</a>
-                    <span class="text-black/25">|</span>
-                    <a href="/policies/privacy" class="hover:text-appleInk hover:underline">Privacy policy</a>
-                    <span class="text-black/25">|</span>
-                    <a href="/policies" class="hover:text-appleInk hover:underline">All policies</a>
-                    <span class="text-black/25">|</span>
-                    <a href="/policies/disclaimer" class="hover:text-appleInk hover:underline">Disclaimer</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+    <!-- Automatic Footer -->
+    <div id="sl-footer"></div>
 
     <script>
-        // Prevent right-click save & drag download on images
-        document.addEventListener('contextmenu', (e) => {
-            if (e.target.tagName === 'IMG' || e.target.closest('#samples, #pricing')) {
-                e.preventDefault();
-            }
-        });
-        document.addEventListener('dragstart', (e) => {
-            if (e.target.tagName === 'IMG') {
-                e.preventDefault();
-            }
-        });
-
-        // Dismissible top announcement bar
-        const topAnnouncement = document.getElementById('topAnnouncement');
-        const closeAnnouncement = document.getElementById('closeAnnouncement');
-        if (closeAnnouncement && topAnnouncement) {
-            closeAnnouncement.addEventListener('click', () => {
-                topAnnouncement.style.display = 'none';
-            });
-        }
-
-        // Mobile 2-line menu controller (hides header logo when menu is open)
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileSheet = document.getElementById('mobileSheet');
-        const headerLogo = document.getElementById('headerLogo');
-        const siteHeader = document.getElementById('siteHeader');
-
-        function setMenuState(open) {
-            menuBtn.classList.toggle('is-open', open);
-            mobileSheet.classList.toggle('is-open', open);
-            if (siteHeader) siteHeader.classList.toggle('menu-open', open);
-            if (headerLogo) {
-                headerLogo.style.opacity = open ? '0' : '1';
-                headerLogo.style.pointerEvents = open ? 'none' : 'auto';
-            }
-            menuBtn.setAttribute('aria-expanded', String(open));
-            document.body.style.overflow = open ? 'hidden' : '';
-        }
-
-        if (menuBtn && mobileSheet) {
-            menuBtn.addEventListener('click', () => {
-                setMenuState(!mobileSheet.classList.contains('is-open'));
-            });
-            document.querySelectorAll('.mobile-link').forEach(link => {
-                link.addEventListener('click', () => setMenuState(false));
-            });
-        }
-
-        // Randomize desktop resume showcase on open (always starts with ATS; Non ATS appear at the end of the left-to-right loop)
+        // Randomize desktop resume showcase on open (always starts with ATS; Non ATS appear at the end)
         (function initDesktopResumesMarquee() {
             const track = document.getElementById('desktopResumesTrack');
             if (!track) return;
@@ -1488,7 +1170,6 @@
             const atsNodes = allNodes.filter(img => img.dataset.nonats !== 'true');
             const nonAtsNodes = allNodes.filter(img => img.dataset.nonats === 'true');
 
-            // Fisher-Yates shuffle ATS resumes so every visit starts randomly with ATS
             for (let i = atsNodes.length - 1; i > 0; i--) {
                 const j = Math.floor(Math.random() * (i + 1));
                 const temp = atsNodes[i];
@@ -1496,7 +1177,6 @@
                 atsNodes[j] = temp;
             }
 
-            // Place non-ATS resumes just past the initial viewport so open always shows ATS and non-ATS arrive last in the left-to-right loop
             const insertAt = Math.min(10, atsNodes.length);
             const setOne = [
                 ...atsNodes.slice(0, insertAt),
@@ -1504,7 +1184,6 @@
                 ...atsNodes.slice(insertAt)
             ];
 
-            // Ensure first visible cards load eagerly
             setOne.forEach((img, idx) => {
                 img.loading = idx < 6 ? 'eager' : 'lazy';
             });
@@ -1514,7 +1193,7 @@
             setOne.forEach(img => track.appendChild(img.cloneNode(true)));
         })();
 
-        // Mobile full-bleed auto-swipe & touch-swipe banner (always starts on random ATS slide; Non ATS slides come last, 7.5s interval)
+        // Mobile full-bleed auto-swipe & touch-swipe banner (always starts on random ATS slide; Non ATS last)
         (function initMobileBannerSlider() {
             const viewport = document.getElementById('mobileBannerViewport');
             const track = document.getElementById('mobileBannerTrack');
@@ -1553,7 +1232,6 @@
                 }
             });
 
-            // Smooth finger drag & manual swipe support
             let startX = 0;
             let startY = 0;
             let deltaX = 0;
@@ -1667,13 +1345,7 @@
             revealEls.forEach(el => el.classList.add('visible'));
         }
 
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                if (mobileSheet && mobileSheet.classList.contains('is-open')) setMenuState(false);
-            }
-        });
-
-        // Compact interactive filling Clients voice pill player (no running time)
+        // Compact interactive filling Clients voice pill player
         const audio = document.getElementById('clientVoiceAudio');
         const clientsVoiceBtn = document.getElementById('clientsVoiceBtn');
 
