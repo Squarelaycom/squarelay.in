@@ -395,17 +395,35 @@
             transform: translate3d(0, 0, 0);
         }
 
-        /* Hardware-accelerated left-to-right strips */
+        /* Single uncropped hero banner showcase */
+        @keyframes bannerFadeIn {
+            from { opacity: 0.18; }
+            to { opacity: 1; }
+        }
+        .banner-slide {
+            display: none;
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            background: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+            cursor: zoom-in;
+        }
+        .banner-slide.active {
+            display: block;
+            animation: bannerFadeIn 0.45s ease;
+        }
+        @media (min-width: 768px) {
+            .banner-slide {
+                border-radius: 20px;
+            }
+        }
+
+        /* Hardware-accelerated left-to-right logos strip */
         @keyframes slideTrackR {
             0% { transform: translate3d(-50%, 0, 0); }
             100% { transform: translate3d(0, 0, 0); }
-        }
-        .track-resumes-r {
-            display: flex;
-            align-items: center;
-            width: max-content;
-            animation: slideTrackR 105s linear infinite;
-            will-change: transform;
         }
         .track-logos-r {
             display: flex;
@@ -414,7 +432,7 @@
             animation: slideTrackR 34s linear infinite;
             will-change: transform;
         }
-        .track-resumes-r:hover, .track-logos-r:hover {
+        .track-logos-r:hover {
             animation-play-state: paused;
         }
 
@@ -444,35 +462,10 @@
             }
         }
 
-        /* Larger single-row resume showcase cards */
-        .resume-sheet {
-            width: 215px;
-            height: 304px;
-            margin: 0 10px;
-            border-radius: 14px;
-            object-fit: cover;
-            background: #ffffff;
-            border: 1px solid rgba(0, 0, 0, 0.06);
-            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08);
-            cursor: zoom-in;
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-        }
-        .resume-sheet:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 22px 46px rgba(0, 0, 0, 0.13);
-        }
-        @media (min-width: 768px) {
-            .resume-sheet {
-                width: 272px;
-                height: 384px;
-                margin: 0 14px;
-            }
-        }
-
-        /* Horizontal swipeable review cards */
+        /* Horizontal swipeable compact review cards */
         .reviews-scroller {
             display: flex;
-            gap: 16px;
+            gap: 14px;
             overflow-x: auto;
             scroll-snap-type: x mandatory;
             -webkit-overflow-scrolling: touch;
@@ -483,17 +476,17 @@
             display: none;
         }
         .review-card {
-            flex: 0 0 84%;
+            flex: 0 0 82%;
             scroll-snap-align: start;
         }
         @media (min-width: 640px) {
             .review-card {
-                flex: 0 0 340px;
+                flex: 0 0 320px;
             }
         }
         @media (min-width: 1024px) {
             .review-card {
-                flex: 0 0 360px;
+                flex: 0 0 340px;
             }
         }
 
@@ -523,7 +516,8 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .track-resumes-r, .track-logos-r { animation: none; }
+            .track-logos-r { animation: none; }
+            .banner-slide.active { animation: none; }
             .reveal { opacity: 1; transform: none; transition: none; }
         }
     </style>
@@ -541,11 +535,11 @@
         </div>
     </div>
 
-    <!-- Global Apple-style sticky frosted header (no bottom line, logo hides when mobile menu opens) -->
+    <!-- Global Apple-style sticky frosted header (same height, slightly larger logo, logo hides when mobile menu opens) -->
     <header id="siteHeader" class="sticky top-0 inset-x-0 z-50 apple-nav">
         <div class="max-w-[1024px] mx-auto px-5 h-12 md:h-13 flex items-center justify-between">
             <!-- Brand logo -->
-            <a id="headerLogo" href="#" class="flex items-center h-7 md:h-8 shrink-0 transition-opacity duration-200" aria-label="Squarelay home">
+            <a id="headerLogo" href="#" class="flex items-center h-[34px] md:h-[38px] shrink-0 transition-opacity duration-200" aria-label="Squarelay home">
                 <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" fetchpriority="high" decoding="async" class="h-full w-auto object-contain">
             </a>
 
@@ -621,60 +615,33 @@
                 </p>
             </div>
 
-            <!-- Single-line larger resume showcase moving left to right -->
-            <div id="samples" class="mt-10 md:mt-14 py-2">
-                <div class="track-resumes-r">
-                    <!-- Set 1 (All 24 new samples from images/resume/) -->
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="Resume sample 1" loading="eager" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%203.jpeg" alt="Resume sample 2" loading="eager" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%204.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%205.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%206.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%207.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%209.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2010.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2011.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2012.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2013.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%20c.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 15" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 16" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="Resume sample 17" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="Resume sample 18" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="Resume sample 19" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="Resume sample 20" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="Resume sample 21" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="Resume sample 22" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="Resume sample 23" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="Resume sample 24" loading="lazy" decoding="async" class="resume-sheet zoomable">
+            <!-- Single full-frame uncropped banner showcase (auto-rotates every 5.5s + manual prev/next & touch swipe) -->
+            <div id="samples" class="mt-10 md:mt-14 max-w-[920px] mx-auto px-4 sm:px-6">
+                <div id="bannerStage" class="w-full select-none">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="Squarelay showcase 1" loading="eager" decoding="async" class="banner-slide active zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/2.webp" alt="Squarelay showcase 2" loading="lazy" decoding="async" class="banner-slide zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/3.webp" alt="Squarelay showcase 3" loading="lazy" decoding="async" class="banner-slide zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/4.webp" alt="Squarelay showcase 4" loading="lazy" decoding="async" class="banner-slide zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/5.webp" alt="Squarelay showcase 5" loading="lazy" decoding="async" class="banner-slide zoomable">
+                </div>
 
-                    <!-- Set 2 (Seamless loop) -->
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="Resume sample 1" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%203.jpeg" alt="Resume sample 2" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%204.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%205.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%206.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%207.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%209.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2010.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2011.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2012.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2013.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%20c.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 15" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 16" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="Resume sample 17" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="Resume sample 18" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="Resume sample 19" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="Resume sample 20" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="Resume sample 21" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="Resume sample 22" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="Resume sample 23" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="Resume sample 24" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                <!-- Swipe / next-prev controls matching Real results -->
+                <div class="mt-4 flex items-center justify-between gap-4">
+                    <div id="bannerDots" class="flex items-center gap-1.5" aria-label="Slide indicators">
+                        <button type="button" data-slide="0" aria-label="Show slide 1" class="banner-dot w-2 h-2 rounded-full bg-appleInk transition-all cursor-pointer"></button>
+                        <button type="button" data-slide="1" aria-label="Show slide 2" class="banner-dot w-2 h-2 rounded-full bg-black/20 transition-all cursor-pointer"></button>
+                        <button type="button" data-slide="2" aria-label="Show slide 3" class="banner-dot w-2 h-2 rounded-full bg-black/20 transition-all cursor-pointer"></button>
+                        <button type="button" data-slide="3" aria-label="Show slide 4" class="banner-dot w-2 h-2 rounded-full bg-black/20 transition-all cursor-pointer"></button>
+                        <button type="button" data-slide="4" aria-label="Show slide 5" class="banner-dot w-2 h-2 rounded-full bg-black/20 transition-all cursor-pointer"></button>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="bannerPrev" type="button" aria-label="Previous slide" class="w-9 h-9 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <button id="bannerNext" type="button" aria-label="Next slide" class="w-9 h-9 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -978,7 +945,7 @@
             </div>
         </section>
 
-        <!-- Real results section (Single-line buttons on mobile, compact Clients voice without timer, swipeable review cards) -->
+        <!-- Real results section (Single-line buttons on mobile, compact Clients voice without timer, shorter swipeable review cards) -->
         <section id="results" class="bg-appleSurface py-14 md:py-20 px-6 overflow-hidden reveal">
             <div class="max-w-[980px] mx-auto">
                 <div class="max-w-[700px] mx-auto text-center">
@@ -1015,61 +982,61 @@
                     </audio>
                 </div>
 
-                <!-- 5 swipeable horizontal review cards -->
-                <div id="reviews" class="mt-12">
+                <!-- 5 compact swipeable horizontal review cards -->
+                <div id="reviews" class="mt-10">
                     <div id="reviewsTrack" class="reviews-scroller">
-                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                            <p class="text-[15px] text-appleInk leading-relaxed">
-                                I barely heard back from recruiters for almost six months. After Squarelay rebuilt my resume from scratch, my experience finally read with clarity and impact. Within the first week I had interview invites from three product teams.
+                        <div class="review-card bg-white rounded-[18px] p-5 sm:p-6 shadow-[0_2px_14px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                After six quiet months, Squarelay rebuilt my resume with real clarity. Within a week, I had interview calls from three product teams.
                             </p>
-                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
-                                <p class="text-[12px] text-appleMuted mt-1">Software engineer · Mumbai, MH</p>
+                            <div class="mt-4 pt-3 border-t border-black/[0.06]">
+                                <p class="text-[13px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
+                                <p class="text-[12px] text-appleMuted mt-0.5">Software engineer · Mumbai, MH</p>
                             </div>
                         </div>
 
-                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                            <p class="text-[15px] text-appleInk leading-relaxed">
-                                Working with their writers felt completely different from automated tools. They took the time to understand my actual projects and turned scattered bullet points into a sharp, executive-ready story that hiring managers immediately respected.
+                        <div class="review-card bg-white rounded-[18px] p-5 sm:p-6 shadow-[0_2px_14px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                Their writers truly understood my projects and turned scattered points into a sharp, recruiter-ready story hiring managers respected.
                             </p>
-                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Ananya Patel</p>
-                                <p class="text-[12px] text-appleMuted mt-1">Product designer · Vadodara, GJ</p>
+                            <div class="mt-4 pt-3 border-t border-black/[0.06]">
+                                <p class="text-[13px] font-semibold text-appleInk leading-tight">Ananya Patel</p>
+                                <p class="text-[12px] text-appleMuted mt-0.5">Product designer · Vadodara, GJ</p>
                             </div>
                         </div>
 
-                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                            <p class="text-[15px] text-appleInk leading-relaxed">
-                                Shortlisted at Microsoft within ten days of updating my profile. The keyword alignment felt completely natural and effortless to read, and my recruiter even complimented how well structured the resume was during the screening round.
+                        <div class="review-card bg-white rounded-[18px] p-5 sm:p-6 shadow-[0_2px_14px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                Shortlisted at Microsoft within ten days. The keyword alignment read naturally, and the recruiter even praised the clean layout.
                             </p>
-                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Sana Malik</p>
-                                <p class="text-[12px] text-appleMuted mt-1">Data analyst · Bengaluru, KA</p>
+                            <div class="mt-4 pt-3 border-t border-black/[0.06]">
+                                <p class="text-[13px] font-semibold text-appleInk leading-tight">Sana Malik</p>
+                                <p class="text-[12px] text-appleMuted mt-0.5">Data analyst · Bengaluru, KA</p>
                             </div>
                         </div>
 
-                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                            <p class="text-[15px] text-appleInk leading-relaxed">
-                                Switching industries after eight years felt intimidating until I handed my background over to Squarelay. They reframed my leadership achievements cleanly, and I started getting direct recruiter messages on Linkedin within days.
+                        <div class="review-card bg-white rounded-[18px] p-5 sm:p-6 shadow-[0_2px_14px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                Switching industries after eight years felt tough until Squarelay reframed my leadership impact and brought direct Linkedin messages.
                             </p>
-                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Vikram Deshmukh</p>
-                                <p class="text-[12px] text-appleMuted mt-1">Operations manager · Hyderabad, TS</p>
+                            <div class="mt-4 pt-3 border-t border-black/[0.06]">
+                                <p class="text-[13px] font-semibold text-appleInk leading-tight">Vikram Deshmukh</p>
+                                <p class="text-[12px] text-appleMuted mt-0.5">Operations manager · Hyderabad, TS</p>
                             </div>
                         </div>
 
-                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                            <p class="text-[15px] text-appleInk leading-relaxed">
-                                Hands down the most thoughtful career service I have used. Every line had a clear purpose, zero fluff, and a modern visual flow that stood out across competitive tech applications right away.
+                        <div class="review-card bg-white rounded-[18px] p-5 sm:p-6 shadow-[0_2px_14px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                Easily the most thoughtful career service I have used. Every line had clear purpose, zero fluff, and stood out across tech roles.
                             </p>
-                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Meera Nair</p>
-                                <p class="text-[12px] text-appleMuted mt-1">Senior product manager · San Jose, California</p>
+                            <div class="mt-4 pt-3 border-t border-black/[0.06]">
+                                <p class="text-[13px] font-semibold text-appleInk leading-tight">Meera Nair</p>
+                                <p class="text-[12px] text-appleMuted mt-0.5">Senior product manager · San Jose, California</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Subtle Apple-style navigation controls for desktop & touch cue -->
+                    <!-- Subtle Apple-style navigation controls -->
                     <div class="mt-4 flex items-center justify-end gap-2">
                         <button id="revPrev" type="button" aria-label="Previous review" class="w-9 h-9 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
@@ -1266,22 +1233,22 @@
         <div class="max-w-[980px] mx-auto px-6 pt-10 pb-10">
             <!-- Corporate footnote bar -->
             <div class="pb-6 border-b border-black/10 space-y-2.5">
-                <p>Your order is handled according to Squarelay's policies. Delivery depends upon project type and complexity, and every order includes free revisions depending on the plan.</p>
+                <p>By placing your order, you agree that it is handled according to Squarelay's policies. Delivery depends upon project type and complexity, and every order includes free revisions depending on the plan.</p>
                 <p>Need help choosing a plan? <a href="/Whatsapp" class="text-appleLink hover:underline">Chat on Whatsapp ›</a></p>
                 <p>Need help or facing difficulties? Visit our <a href="/support" class="text-appleLink hover:underline">Help center ›</a></p>
             </div>
 
-            <!-- Footer navigation columns (Single left-aligned column on mobile, 5 columns on laptop/desktop) -->
-            <div class="py-9 grid grid-cols-1 md:grid-cols-5 gap-8 text-left">
-                <!-- Slightly larger footer logo only -->
-                <div>
-                    <a href="#" class="inline-block h-7 md:h-8" aria-label="Squarelay home">
+            <!-- Footer navigation columns (Products & Explore side-by-side on mobile, 5 columns on laptop/desktop) -->
+            <div class="py-9 grid grid-cols-2 md:grid-cols-5 gap-x-6 gap-y-8 md:gap-8 text-left">
+                <!-- Slightly larger footer logo -->
+                <div class="col-span-2 md:col-span-1">
+                    <a href="#" class="inline-block h-[34px] md:h-[38px]" aria-label="Squarelay home">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" loading="lazy" decoding="async" class="h-full w-auto object-contain">
                     </a>
                 </div>
 
                 <!-- Products -->
-                <div>
+                <div class="col-span-1">
                     <h3 class="text-appleInk font-semibold mb-3">Products</h3>
                     <ul class="space-y-2">
                         <li><a href="/resumes" class="hover:text-appleInk hover:underline">Resume building</a></li>
@@ -1292,7 +1259,7 @@
                 </div>
 
                 <!-- Explore -->
-                <div>
+                <div class="col-span-1">
                     <h3 class="text-appleInk font-semibold mb-3">Explore</h3>
                     <ul class="space-y-2">
                         <li><a href="#pricing" class="hover:text-appleInk hover:underline">Pricing</a></li>
@@ -1303,7 +1270,7 @@
                 </div>
 
                 <!-- About us -->
-                <div>
+                <div class="col-span-2 md:col-span-1">
                     <h3 class="text-appleInk font-semibold mb-3">About us</h3>
                     <ul class="space-y-2">
                         <li><a href="/company-info" class="hover:text-appleInk hover:underline">Company info</a></li>
@@ -1319,7 +1286,7 @@
                 </div>
 
                 <!-- Standalone Help center & For business links -->
-                <div class="flex flex-col space-y-3">
+                <div class="col-span-2 md:col-span-1 flex flex-col space-y-3">
                     <a href="/support" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
                         <span>Help center</span>
                         <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
@@ -1347,7 +1314,7 @@
         </div>
     </footer>
 
-    <!-- Clean image lightbox modal for resume samples -->
+    <!-- Clean image lightbox modal for showcase & resume samples -->
     <div id="lightboxModal" class="fixed inset-0 z-[100] bg-white/90 backdrop-blur-xl hidden items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Image preview">
         <button id="lightboxClose" type="button" aria-label="Close preview" class="fixed top-5 right-5 w-10 h-10 rounded-full bg-appleSurface hover:bg-black/10 text-appleInk flex items-center justify-center cursor-pointer transition-colors">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
@@ -1392,6 +1359,76 @@
             });
         }
 
+        // Single-image uncropped hero banner slider (auto-advances every 5.5s + buttons + touch swipe)
+        const bannerSlides = document.querySelectorAll('#bannerStage .banner-slide');
+        const bannerDots = document.querySelectorAll('#bannerDots .banner-dot');
+        const bannerPrev = document.getElementById('bannerPrev');
+        const bannerNext = document.getElementById('bannerNext');
+        const bannerStage = document.getElementById('bannerStage');
+
+        if (bannerSlides.length) {
+            let currentSlide = 0;
+            let bannerTimer = null;
+
+            function showBannerSlide(index) {
+                currentSlide = (index + bannerSlides.length) % bannerSlides.length;
+                bannerSlides.forEach((slide, i) => {
+                    slide.classList.toggle('active', i === currentSlide);
+                });
+                bannerDots.forEach((dot, i) => {
+                    dot.classList.toggle('bg-appleInk', i === currentSlide);
+                    dot.classList.toggle('bg-black/20', i !== currentSlide);
+                });
+            }
+
+            function resetBannerTimer() {
+                if (bannerTimer) clearInterval(bannerTimer);
+                bannerTimer = setInterval(() => {
+                    showBannerSlide(currentSlide + 1);
+                }, 5500);
+            }
+
+            if (bannerPrev) {
+                bannerPrev.addEventListener('click', () => {
+                    showBannerSlide(currentSlide - 1);
+                    resetBannerTimer();
+                });
+            }
+
+            if (bannerNext) {
+                bannerNext.addEventListener('click', () => {
+                    showBannerSlide(currentSlide + 1);
+                    resetBannerTimer();
+                });
+            }
+
+            bannerDots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    const target = parseInt(dot.getAttribute('data-slide'), 10);
+                    if (!isNaN(target)) {
+                        showBannerSlide(target);
+                        resetBannerTimer();
+                    }
+                });
+            });
+
+            if (bannerStage) {
+                let touchStartX = 0;
+                bannerStage.addEventListener('touchstart', (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                }, { passive: true });
+                bannerStage.addEventListener('touchend', (e) => {
+                    const diffX = e.changedTouches[0].screenX - touchStartX;
+                    if (Math.abs(diffX) > 40) {
+                        showBannerSlide(diffX < 0 ? currentSlide + 1 : currentSlide - 1);
+                        resetBannerTimer();
+                    }
+                }, { passive: true });
+            }
+
+            resetBannerTimer();
+        }
+
         // Touch highlight for company logos on mobile
         document.querySelectorAll('.brand-logo-item').forEach(item => {
             item.addEventListener('touchstart', () => {
@@ -1409,7 +1446,7 @@
         if (reviewsTrack && revPrev && revNext) {
             const getScrollStep = () => {
                 const card = reviewsTrack.querySelector('.review-card');
-                return card ? card.offsetWidth + 16 : 340;
+                return card ? card.offsetWidth + 14 : 334;
             };
             revPrev.addEventListener('click', () => {
                 reviewsTrack.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
@@ -1435,7 +1472,7 @@
             revealEls.forEach(el => el.classList.add('visible'));
         }
 
-        // Lightbox preview for resume samples
+        // Lightbox preview for showcase & resume samples
         const lightboxModal = document.getElementById('lightboxModal');
         const lightboxImg = document.getElementById('lightboxImg');
         const lightboxClose = document.getElementById('lightboxClose');
