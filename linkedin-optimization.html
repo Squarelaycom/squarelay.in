@@ -25,7 +25,7 @@
     <meta property="og:site_name" content="Squarelay">
     <meta property="og:title" content="Linkedin optimization — Squarelay">
     <meta property="og:description" content="Complete Linkedin profile rewrite with recruiter-focused keywords. ATS resume included free of cost as an offer.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/linkedin.jpeg">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l1.jpeg">
     <meta property="og:locale" content="en_IN">
 
     <!-- Speed preconnects -->
@@ -59,7 +59,7 @@
         "@type": "Brand",
         "name": "Squarelay"
       },
-      "image": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/linkedin.jpeg",
+      "image": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l1.jpeg",
       "description": "End-to-end Linkedin profile rewrite crafted by experts with 15+ years of experience. ATS resume included free of cost as an offer.",
       "offers": {
         "@type": "Offer",
@@ -159,6 +159,51 @@
             border: none;
             border-radius: 20px;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Linkedin looks like swipeable gallery */
+        .linkedin-showcase-scroller {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 4px 2px 10px;
+        }
+        .linkedin-showcase-scroller::-webkit-scrollbar {
+            display: none;
+        }
+        .linkedin-showcase-item {
+            flex: 0 0 86%;
+            scroll-snap-align: center;
+        }
+        @media (min-width: 640px) {
+            .linkedin-showcase-item {
+                flex: 0 0 64%;
+            }
+        }
+        @media (min-width: 768px) {
+            .linkedin-showcase-scroller {
+                gap: 18px;
+            }
+            .linkedin-showcase-item {
+                flex: 0 0 calc(50% - 9px);
+                scroll-snap-align: start;
+            }
+        }
+        .linkedin-showcase-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 14px;
+            background: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-drag: none;
         }
 
         /* Compact interactive filling Clients voice pill button */
@@ -290,7 +335,7 @@
     <!-- Main Apple modular page stack -->
     <main class="space-y-3 bg-white">
 
-        <!-- Hero module + LinkedIn visual -->
+        <!-- Hero module + LinkedIn l1 visual -->
         <section class="bg-appleSurface pt-12 md:pt-16 pb-12 md:pb-16 overflow-hidden">
             <div class="max-w-[820px] mx-auto px-6 text-center">
                 <h1 class="text-[28px] sm:text-[36px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
@@ -305,13 +350,13 @@
                 </p>
             </div>
 
-            <!-- Full-bleed mobile / framed desktop LinkedIn visual -->
+            <!-- Full-bleed mobile / framed desktop l1.jpeg visual -->
             <div class="mt-10 md:mt-12 w-full md:max-w-[860px] md:mx-auto md:px-6">
-                <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/linkedin.jpeg" alt="Linkedin optimization preview" loading="eager" decoding="async" draggable="false" class="hero-preview-img">
+                <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l1.jpeg" alt="Linkedin optimization preview" loading="eager" decoding="async" draggable="false" class="hero-preview-img">
             </div>
         </section>
 
-        <!-- Linkedin ₹1,799 Plan Box (with Free ATS Resume offer & delivery timeline) -->
+        <!-- Linkedin ₹1,799 Plan Box -->
         <section id="order-builder" class="bg-appleSurface py-12 md:py-16 px-5 sm:px-6 reveal">
             <div class="max-w-[740px] mx-auto">
 
@@ -356,28 +401,69 @@
                     <!-- Bottom Row: Compact Price on Left, Order now button on Right -->
                     <div class="mt-6 pt-5 border-t border-black/[0.08] flex items-center justify-between gap-4">
                         <div>
-                            <p class="text-[20px] sm:text-[22px] font-semibold tracking-[-0.02em] text-appleInk tabular-nums leading-none">₹1,799</p>
+                            <p class="text-[17px] sm:text-[19px] font-semibold tracking-[-0.02em] text-appleInk tabular-nums leading-none">₹1,799</p>
                             <p class="text-[11px] text-appleMuted mt-1">MRP <span class="line-through">₹3,599</span> · Save ₹1,800</p>
                         </div>
                         <a id="linkedinOrderBtn" href="https://cashfree.com/linkedin" class="btn-apple-primary px-6 py-2.5 text-[14px] sm:text-[15px] shrink-0">
                             Order now
                         </a>
                     </div>
-
-                    <!-- Delivery Timeline Note right below Order now -->
-                    <p class="mt-4 pt-3.5 border-t border-black/[0.06] text-[12px] text-appleMuted leading-relaxed">
-                        Linkedin optimization takes up to 7 working days, while your free ATS resume is delivered within 24–72 working hours.
-                    </p>
                 </div>
 
-                <!-- Small Policies Note & WhatsApp Plan Help Link -->
+                <!-- Small Policies Note, Delivery Timeline & WhatsApp Plan Help Link -->
                 <div class="mt-5 px-2 text-center text-[12px] text-appleMuted leading-relaxed space-y-1.5">
                     <p>
-                        By ordering, you accept our <a href="/policies" class="text-appleLink hover:underline">policies</a> and your order is handled according to our <a href="/policies" class="text-appleLink hover:underline">policies</a>.
+                        By ordering, you accept our <a href="/policies" class="text-appleLink hover:underline">policies</a> and your order is handled according to our <a href="/policies" class="text-appleLink hover:underline">policies</a>. Linkedin optimization takes up to 7 working days, while your free ATS resume is delivered within 24–72 working hours.
                     </p>
                     <p>
                         Need help choosing a plan? <a href="https://wa.me/919517369969?text=Hi%20Squarelay%2C%20I%20came%20from%20squarelay.in%2Flinkedin-optimization%20and%20need%20help%20with%20the%20Linkedin%20optimization%20plan." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a>
                     </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Linkedin looks like showcase section (linkedin.jpeg first, followed by l2, l3, l4, l5) -->
+        <section id="linkedin-looks-like" class="bg-appleSurface py-14 md:py-20 px-5 sm:px-6 overflow-hidden reveal">
+            <div class="max-w-[980px] mx-auto">
+                <div class="max-w-[680px] mx-auto text-center">
+                    <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
+                        What your Linkedin looks like
+                    </h2>
+                    <p class="mt-2.5 text-[15px] sm:text-[18px] text-appleMuted leading-snug">
+                        See how an optimized headline, summary, and experience layout make your profile stand out to recruiters.
+                    </p>
+                </div>
+
+                <div class="mt-10">
+                    <div id="linkedinShowcaseTrack" class="linkedin-showcase-scroller" aria-label="Optimized Linkedin previews">
+                        <div class="linkedin-showcase-item">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/linkedin.jpeg" alt="Optimized Linkedin overview" loading="lazy" decoding="async" draggable="false" class="linkedin-showcase-img">
+                        </div>
+                        <div class="linkedin-showcase-item">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l2.jpeg" alt="Optimized Linkedin section 2" loading="lazy" decoding="async" draggable="false" class="linkedin-showcase-img">
+                        </div>
+                        <div class="linkedin-showcase-item">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l3.jpeg" alt="Optimized Linkedin section 3" loading="lazy" decoding="async" draggable="false" class="linkedin-showcase-img">
+                        </div>
+                        <div class="linkedin-showcase-item">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l4.jpeg" alt="Optimized Linkedin section 4" loading="lazy" decoding="async" draggable="false" class="linkedin-showcase-img">
+                        </div>
+                        <div class="linkedin-showcase-item">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/l5.jpeg" alt="Optimized Linkedin section 5" loading="lazy" decoding="async" draggable="false" class="linkedin-showcase-img">
+                        </div>
+                    </div>
+
+                    <div class="mt-3 flex items-center justify-between md:justify-end gap-2">
+                        <p class="text-[11px] text-appleMuted md:hidden">Swipe to view Linkedin previews</p>
+                        <div class="flex items-center gap-2">
+                            <button id="liPrev" type="button" aria-label="Previous Linkedin preview" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+                            </button>
+                            <button id="liNext" type="button" aria-label="Next Linkedin preview" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -683,6 +769,21 @@
                     });
                 }
             });
+        })();
+
+        // Linkedin looks like showcase prev/next navigation
+        (function initLinkedinShowcaseNav() {
+            const track = document.getElementById('linkedinShowcaseTrack');
+            const prevBtn = document.getElementById('liPrev');
+            const nextBtn = document.getElementById('liNext');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            const getStep = () => {
+                const item = track.querySelector('.linkedin-showcase-item');
+                return item ? item.offsetWidth + 16 : 360;
+            };
+            prevBtn.addEventListener('click', () => track.scrollBy({ left: -getStep(), behavior: 'smooth' }));
+            nextBtn.addEventListener('click', () => track.scrollBy({ left: getStep(), behavior: 'smooth' }));
         })();
 
         // Horizontal review cards navigation buttons
