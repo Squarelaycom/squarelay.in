@@ -6,8 +6,8 @@
 
     <!-- Primary seo meta tags -->
     <title>Squarelay — Human-made resume studio</title>
-    <meta name="description" content="Get a 100% human-made, ats-friendly resume crafted by specialists with 15+ years of hiring experience. Delivery in 48–72 hours with 1 free revision. Starting at ₹399.">
-    <meta name="keywords" content="ats resume writing service India, human made resume, professional resume writer India, Linkedin optimization, Naukri profile optimization, Squarelay">
+    <meta name="description" content="Get a 100% human-made, ats-friendly resume crafted by specialists with 15+ years of hiring experience. Trusted by 20,000+ clients with a 4.9/5 rating.">
+    <meta name="keywords" content="ats resume writing service India, human made resume, professional resume writer India, Linkedin optimization, profile optimization, portfolio website, Squarelay">
     <meta name="author" content="Squarelay">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://squarelay.in/">
@@ -25,14 +25,14 @@
     <meta property="og:url" content="https://squarelay.in/">
     <meta property="og:site_name" content="Squarelay">
     <meta property="og:title" content="Squarelay — 100% human-made resume studio">
-    <meta property="og:description" content="Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews. Starting at ₹399.">
+    <meta property="og:description" content="Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews.">
     <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg">
     <meta property="og:locale" content="en_IN">
 
     <!-- Twitter preview -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Squarelay — 100% human-made resume studio">
-    <meta name="twitter:description" content="Crafted by specialists with 15+ years of experience. Delivery in 48–72 hours. Starting at ₹399.">
+    <meta name="twitter:description" content="Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews.">
     <meta name="twitter:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg">
 
     <!-- Speed preconnects -->
@@ -75,16 +75,16 @@
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.9",
-            "reviewCount": "10000",
+            "reviewCount": "20000",
             "bestRating": "5"
           },
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
-            "name": "Resume writing packages",
+            "name": "Career products",
             "itemListElement": [
               {
                 "@type": "Offer",
-                "name": "Resume plan (fresher to 20 years experience)",
+                "name": "Resume",
                 "price": "399",
                 "priceCurrency": "INR",
                 "url": "https://superprofile.bio/vp/resumeplan?checkout=true",
@@ -92,7 +92,7 @@
               },
               {
                 "@type": "Offer",
-                "name": "Complete profile upgrade (resume, Linkedin and Naukri)",
+                "name": "Linkedin optimization",
                 "price": "1799",
                 "priceCurrency": "INR",
                 "url": "https://superprofile.bio/vp/propackage?checkout=true",
@@ -117,7 +117,7 @@
               "name": "What is the delivery time and revision policy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Standard delivery takes 48–72 hours, and 1 revision is completely free."
+                "text": "Delivery depends on project type and complexity, and every order includes 1 free revision."
               }
             },
             {
@@ -138,10 +138,10 @@
             },
             {
               "@type": "Question",
-              "name": "What is included in Linkedin and Naukri optimization?",
+              "name": "What is included in Linkedin optimization?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "In the ₹1,799 plan, we rewrite your Linkedin headline, summary, and experience sections along with targeted keyword optimization for Naukri."
+                "text": "We rewrite your Linkedin headline, summary, and experience sections with targeted recruiter keywords to strengthen visibility and profile impact."
               }
             }
           ]
@@ -202,12 +202,12 @@
             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
         }
 
-        /* Apple frosted global navigation */
+        /* Apple frosted global navigation (no bottom border line) */
         .apple-nav {
             background: rgba(255, 255, 255, 0.8);
             backdrop-filter: saturate(180%) blur(20px);
             -webkit-backdrop-filter: saturate(180%) blur(20px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            border-bottom: none;
             transition: background-color 0.3s ease;
         }
 
@@ -243,7 +243,7 @@
 
         /* Fullscreen frosted mobile drawer */
         .mobile-sheet {
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.94);
             backdrop-filter: saturate(180%) blur(24px);
             -webkit-backdrop-filter: saturate(180%) blur(24px);
             opacity: 0;
@@ -313,9 +313,56 @@
         .btn-apple-outline:active {
             transform: scale(0.98);
         }
-        .btn-apple-outline.is-playing {
+
+        /* Interactive filling Clients voice pill button */
+        .voice-fill-btn {
+            --fill-pct: 0%;
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #ffffff;
+            color: #0066cc;
+            border: 1px solid #0071e3;
+            border-radius: 980px;
+            padding: 11px 22px;
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+            cursor: pointer;
+            overflow: hidden;
+            white-space: nowrap;
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .voice-fill-btn:hover {
+            box-shadow: 0 4px 14px rgba(0, 113, 227, 0.18);
+        }
+        .voice-fill-btn:active {
+            transform: scale(0.98);
+        }
+        .voice-fill-base {
+            position: relative;
+            z-index: 1;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #0066cc;
+        }
+        .voice-fill-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             background-color: #0071e3;
             color: #ffffff;
+            clip-path: inset(0 calc(100% - var(--fill-pct)) 0 0);
+            -webkit-clip-path: inset(0 calc(100% - var(--fill-pct)) 0 0);
+            transition: clip-path 0.12s linear;
+            pointer-events: none;
         }
 
         /* Subtle smooth scroll reveal */
@@ -329,7 +376,7 @@
             transform: translate3d(0, 0, 0);
         }
 
-        /* Hardware-accelerated showcase strip */
+        /* Hardware-accelerated showcase strips */
         @keyframes slideTrackL {
             0% { transform: translate3d(0, 0, 0); }
             100% { transform: translate3d(-50%, 0, 0); }
@@ -350,8 +397,41 @@
             animation: slideTrackR 56s linear infinite;
             will-change: transform;
         }
-        .track-l:hover, .track-r:hover {
+        .track-logos-r {
+            display: flex;
+            align-items: center;
+            width: max-content;
+            animation: slideTrackR 34s linear infinite;
+            will-change: transform;
+        }
+        .track-l:hover, .track-r:hover, .track-logos-r:hover {
             animation-play-state: paused;
+        }
+
+        /* Company logos (gray default, turns solid black on hover or touch) */
+        .brand-logo-item {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 28px;
+            color: #86868b;
+            opacity: 0.72;
+            transition: color 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
+            cursor: pointer;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        .brand-logo-item:hover,
+        .brand-logo-item:active,
+        .brand-logo-item.is-touched {
+            color: #000000;
+            opacity: 1;
+            transform: scale(1.04);
+        }
+        @media (min-width: 768px) {
+            .brand-logo-item {
+                padding: 8px 40px;
+            }
         }
 
         .resume-sheet {
@@ -378,57 +458,25 @@
             }
         }
 
-        .wa-shot {
-            height: 215px;
-            width: auto;
-            margin: 0 10px;
-            border-radius: 16px;
-            object-fit: cover;
-            border: 1px solid rgba(0, 0, 0, 0.06);
-            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
-            cursor: zoom-in;
-            transition: transform 0.3s ease;
-        }
-        .wa-shot:hover {
-            transform: translateY(-4px);
-        }
-        @media (min-width: 768px) {
-            .wa-shot {
-                height: 268px;
-                margin: 0 12px;
-            }
-        }
-
-        /* Clean Apple faq accordion */
+        /* Clean Apple faq accordion (100% hidden until opened) */
         .faq-panel {
             display: grid;
             grid-template-rows: 0fr;
-            transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            opacity: 0;
+            visibility: hidden;
+            transition: grid-template-rows 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, visibility 0.22s ease;
         }
         .faq-row.open .faq-panel {
             grid-template-rows: 1fr;
+            opacity: 1;
+            visibility: visible;
         }
         .faq-panel > div {
             overflow: hidden;
+            min-height: 0;
         }
         .faq-row.open .faq-icon {
             transform: rotate(45deg);
-        }
-
-        /* Support accordion */
-        .support-panel {
-            display: grid;
-            grid-template-rows: 0fr;
-            transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .support-box.open .support-panel {
-            grid-template-rows: 1fr;
-        }
-        .support-panel > div {
-            overflow: hidden;
-        }
-        .support-box.open .support-chevron {
-            transform: rotate(180deg);
         }
 
         .tabular-nums {
@@ -436,22 +484,22 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .track-l, .track-r { animation: none; }
+            .track-l, .track-r, .track-logos-r { animation: none; }
             .reveal { opacity: 1; transform: none; transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Global Apple-style frosted header -->
+    <!-- Global Apple-style frosted header (no bottom line, slightly larger logo) -->
     <header class="fixed top-0 inset-x-0 z-50 apple-nav">
-        <div class="max-w-[1024px] mx-auto px-5 h-11 md:h-12 flex items-center justify-between">
+        <div class="max-w-[1024px] mx-auto px-5 h-12 md:h-13 flex items-center justify-between">
             <!-- Brand logo -->
-            <a href="#" class="flex items-center h-6 md:h-7 shrink-0" aria-label="Squarelay home">
+            <a href="#" class="flex items-center h-7 md:h-8 shrink-0" aria-label="Squarelay home">
                 <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" fetchpriority="high" decoding="async" class="h-full w-auto object-contain">
             </a>
 
-            <!-- Complete desktop menu (strict sentence case) -->
+            <!-- Complete desktop menu -->
             <nav class="hidden md:flex items-center justify-center gap-7 lg:gap-9 text-[12px] font-normal text-appleInk/85">
                 <a href="#" class="hover:text-appleInk transition-colors">Home</a>
                 <a href="#samples" class="hover:text-appleInk transition-colors">Samples</a>
@@ -460,10 +508,10 @@
                 <a href="#process" class="hover:text-appleInk transition-colors">Process</a>
                 <a href="#reviews" class="hover:text-appleInk transition-colors">Reviews</a>
                 <a href="#faq" class="hover:text-appleInk transition-colors">Faq</a>
-                <a href="#support" class="hover:text-appleInk transition-colors">Support</a>
+                <a href="/support" class="hover:text-appleInk transition-colors">Support</a>
             </nav>
 
-            <!-- Desktop subtle quick link & mobile 2-line menu trigger -->
+            <!-- Desktop quick CTA & mobile 2-line menu trigger -->
             <div class="flex items-center">
                 <a href="#pricing" class="hidden md:inline-flex items-center justify-center bg-appleBlue hover:bg-appleBlueHover text-white text-[12px] font-normal px-3.5 py-1 rounded-full transition-colors">
                     Order now
@@ -478,64 +526,60 @@
 
     <!-- Mobile frosted menu sheet -->
     <div id="mobileSheet" class="mobile-sheet fixed inset-0 z-40 pt-16 px-8 pb-10 flex flex-col justify-between md:hidden overflow-y-auto">
-        <nav class="flex flex-col space-y-4 pt-4">
+        <nav class="flex flex-col space-y-5 pt-6">
             <a href="#" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Home</a>
-            <a href="#samples" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Samples</a>
-            <a href="#results" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Results</a>
+            <a href="/products" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Products</a>
             <a href="#pricing" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Pricing</a>
-            <a href="#process" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Process</a>
-            <a href="#reviews" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Reviews</a>
-            <a href="#faq" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Faq</a>
+            <a href="/who-we-are" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Who we are</a>
+            <a href="/support" class="mobile-link inline-flex items-center gap-1.5 text-[26px] font-semibold tracking-tight text-appleInk w-max">
+                <span>Support</span>
+                <svg class="w-5 h-5 text-appleInk/70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <a href="/business" class="mobile-link inline-flex items-center gap-1.5 text-[26px] font-semibold tracking-tight text-appleInk w-max">
+                <span>For business</span>
+                <svg class="w-5 h-5 text-appleInk/70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
         </nav>
 
-        <div class="pt-6 border-t border-black/10 space-y-4">
+        <div class="pt-6">
             <a href="#pricing" class="mobile-link btn-apple-primary w-full">Order now</a>
-            <div class="text-[13px] text-appleMuted leading-relaxed space-y-1">
-                <p class="font-medium text-appleInk">3-level support</p>
-                <p>1st level: Whatsapp +91 9517369969 · <a href="mailto:support@squarelay.com" class="text-appleLink">support@squarelay.com</a></p>
-                <p>2nd level: <a href="mailto:khushi@squarelay.com" class="text-appleLink">khushi@squarelay.com</a></p>
-                <p>3rd level: <a href="mailto:gaurav@squarelay.com" class="text-appleLink">gaurav@squarelay.com</a></p>
-            </div>
         </div>
     </div>
 
     <!-- Top Apple-style white announcement ribbon -->
-    <div class="pt-11 md:pt-12 bg-white">
+    <div class="pt-12 md:pt-13 bg-white">
         <div class="max-w-[980px] mx-auto px-5 py-3 text-center text-[12px] md:text-[13px] text-appleInk/90 leading-snug">
-            Get your 100% human-made resume crafted in 48–72 hours with 1 free revision.
+            Get your 100% human-made resume crafted by senior specialists with 1 free revision.
             <a href="#pricing" class="text-appleLink hover:underline ml-1 inline-flex items-center">Order now ›</a>
         </div>
     </div>
 
-    <!-- Main Apple modular page stack (12px white gutters between light gray panels) -->
+    <!-- Main Apple modular page stack -->
     <main class="space-y-3 bg-white">
 
-        <!-- Hero module 1 (like Apple iPhone hero) -->
+        <!-- Hero module -->
         <section class="bg-appleSurface pt-12 md:pt-16 pb-12 md:pb-16 overflow-hidden">
             <div class="max-w-[820px] mx-auto px-6 text-center">
-                <h1 class="text-[38px] sm:text-[52px] md:text-[60px] font-semibold tracking-[-0.03em] leading-[1.06] text-appleInk">
+                <h1 class="text-[33px] sm:text-[45px] md:text-[52px] font-semibold tracking-[-0.03em] leading-[1.08] text-appleInk">
                     Human-made resumes
                 </h1>
-                <p class="mt-3 text-[19px] sm:text-[23px] md:text-[26px] font-normal tracking-[-0.015em] leading-[1.25] text-appleInk/90 max-w-[650px] mx-auto">
+                <p class="mt-3 text-[16px] sm:text-[19px] md:text-[21px] font-normal tracking-[-0.012em] leading-[1.32] text-appleInk/85 max-w-[600px] mx-auto">
                     Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews.
                 </p>
 
-                <!-- Apple blue pill buttons -->
-                <div class="mt-7 flex flex-wrap items-center justify-center gap-3.5">
+                <!-- Order now pill button + underlined Explore products link -->
+                <div class="mt-7 flex flex-wrap items-center justify-center gap-5">
                     <a href="#pricing" class="btn-apple-primary">
                         Order now
                     </a>
-                    <button type="button" class="audio-trigger btn-apple-outline" aria-label="Listen client feedback">
-                        <svg class="icon-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                        <svg class="icon-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-                        <span class="audio-label">Listen feedback</span>
-                        <span class="audio-time text-[12px] opacity-85 tabular-nums hidden">0:00</span>
-                    </button>
+                    <a href="/products" class="text-[15px] font-normal text-appleLink underline underline-offset-4 decoration-appleLink/70 hover:decoration-appleLink hover:opacity-80 transition-opacity">
+                        Explore products
+                    </a>
                 </div>
 
                 <!-- Clean trust metrics -->
                 <p class="mt-5 text-[13px] md:text-[14px] text-appleMuted">
-                    10,000+ resumes delivered · 4.9/5 client rating · 48–72 hour delivery
+                    20,000+ orders delivered · 4.9/5 clients rating
                 </p>
             </div>
 
@@ -578,37 +622,181 @@
                 </div>
             </div>
 
-            <!-- Quiet companies strip -->
-            <div class="max-w-[920px] mx-auto px-6 mt-12 pt-8 border-t border-black/[0.06] text-center">
-                <p class="text-[12px] text-appleMuted mb-4">Our clients work at leading global companies</p>
-                <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-[18px] md:text-[21px] font-semibold tracking-tight text-appleInk/45">
-                    <span>Google</span>
-                    <span>Microsoft</span>
-                    <span>Openai</span>
-                    <span>Shopify</span>
-                    <span>Amazon</span>
+            <!-- Moving left-to-right brand logos (turns black on hover / touch) -->
+            <div class="mt-12 pt-8 border-t border-black/[0.06]">
+                <p class="text-[12px] text-appleMuted text-center mb-5 px-6">Our clients work at leading global companies</p>
+                <div class="overflow-hidden w-full">
+                    <div class="track-logos-r">
+                        <!-- Set 1 -->
+                        <div class="brand-logo-item" aria-label="Google">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Microsoft">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 148 34" fill="currentColor" aria-hidden="true">
+                                <rect x="0" y="6" width="9.5" height="9.5"/>
+                                <rect x="11" y="6" width="9.5" height="9.5"/>
+                                <rect x="0" y="17" width="9.5" height="9.5"/>
+                                <rect x="11" y="17" width="9.5" height="9.5"/>
+                                <text x="28" y="24.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em">Microsoft</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Openai">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <g transform="translate(0,4) scale(0.95)">
+                                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9 5.98 5.98 0 0 0 4.5 2.01 6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.73-7.07zm-9.02 12.61a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.53-3.01l.14.09 4.78 2.75a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.14-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86-5.84-3.37 2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.4-.68zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.69zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.79.79 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>
+                                </g>
+                                <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em">OpenAI</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Shopify">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
+                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Amazon">
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
+                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
+                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            </svg>
+                        </div>
+
+                        <!-- Set 2 (Seamless loop) -->
+                        <div class="brand-logo-item" aria-label="Google">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Microsoft">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 148 34" fill="currentColor" aria-hidden="true">
+                                <rect x="0" y="6" width="9.5" height="9.5"/>
+                                <rect x="11" y="6" width="9.5" height="9.5"/>
+                                <rect x="0" y="17" width="9.5" height="9.5"/>
+                                <rect x="11" y="17" width="9.5" height="9.5"/>
+                                <text x="28" y="24.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em">Microsoft</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Openai">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <g transform="translate(0,4) scale(0.95)">
+                                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9 5.98 5.98 0 0 0 4.5 2.01 6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.73-7.07zm-9.02 12.61a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.53-3.01l.14.09 4.78 2.75a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.14-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86-5.84-3.37 2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.4-.68zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.69zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.79.79 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>
+                                </g>
+                                <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em">OpenAI</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Shopify">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
+                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Amazon">
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
+                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
+                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            </svg>
+                        </div>
+
+                        <!-- Set 3 (Wide screen seamless fill) -->
+                        <div class="brand-logo-item" aria-label="Google">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Microsoft">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 148 34" fill="currentColor" aria-hidden="true">
+                                <rect x="0" y="6" width="9.5" height="9.5"/>
+                                <rect x="11" y="6" width="9.5" height="9.5"/>
+                                <rect x="0" y="17" width="9.5" height="9.5"/>
+                                <rect x="11" y="17" width="9.5" height="9.5"/>
+                                <text x="28" y="24.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em">Microsoft</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Openai">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <g transform="translate(0,4) scale(0.95)">
+                                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9 5.98 5.98 0 0 0 4.5 2.01 6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.73-7.07zm-9.02 12.61a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.53-3.01l.14.09 4.78 2.75a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.14-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86-5.84-3.37 2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.4-.68zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.69zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.79.79 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>
+                                </g>
+                                <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em">OpenAI</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Shopify">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
+                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Amazon">
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
+                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
+                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            </svg>
+                        </div>
+
+                        <!-- Set 4 (Seamless loop match) -->
+                        <div class="brand-logo-item" aria-label="Google">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Microsoft">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 148 34" fill="currentColor" aria-hidden="true">
+                                <rect x="0" y="6" width="9.5" height="9.5"/>
+                                <rect x="11" y="6" width="9.5" height="9.5"/>
+                                <rect x="0" y="17" width="9.5" height="9.5"/>
+                                <rect x="11" y="17" width="9.5" height="9.5"/>
+                                <text x="28" y="24.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em">Microsoft</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Openai">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <g transform="translate(0,4) scale(0.95)">
+                                    <path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9 5.98 5.98 0 0 0 4.5 2.01 6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.73-7.07zm-9.02 12.61a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zm-9.66-4.13a4.47 4.47 0 0 1-.53-3.01l.14.09 4.78 2.75a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.84 2.79a4.5 4.5 0 0 1-6.14-1.64zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0l-4.83-2.79A4.5 4.5 0 0 1 2.34 7.9zm16.6 3.86-5.84-3.37 2.02-1.16a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.4-.68zm2.01-3.02-.14-.09-4.77-2.78a.78.78 0 0 0-.79 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.69zM8.31 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08-4.78 2.76a.79.79 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/>
+                                </g>
+                                <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="600" letter-spacing="-0.03em">OpenAI</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Shopify">
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
+                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
+                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            </svg>
+                        </div>
+                        <div class="brand-logo-item" aria-label="Amazon">
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
+                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
+                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
+                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            </svg>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Pricing 2-column Apple bento grid (like Apple Health | AirPods Pro 3) -->
+        <!-- Products 2-column Apple bento grid: Resume | Linkedin optimization -->
         <section id="pricing" class="px-0 md:px-3">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
 
-                <!-- Left tile: ₹399 Resume plan -->
+                <!-- Left tile: Resume -->
                 <article class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
                     <p class="text-[13px] font-medium text-appleLink mb-2">Fresher to 20 years experience</p>
-                    <h2 class="text-[32px] sm:text-[38px] font-semibold tracking-[-0.025em] leading-[1.1] text-appleInk">
-                        Resume plan
+                    <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
+                        Resume
                     </h2>
-                    <p class="mt-2.5 text-[16px] sm:text-[17px] text-appleMuted max-w-[380px] leading-snug">
+                    <p class="mt-2.5 text-[15px] sm:text-[16px] text-appleMuted max-w-[380px] leading-snug">
                         Built for professionals looking to showcase their career cleanly and pass automated screening.
                     </p>
 
                     <!-- Price display -->
-                    <div class="mt-6 flex items-baseline justify-center gap-2.5">
-                        <span class="text-[18px] text-appleMuted line-through">₹999</span>
-                        <span class="text-[40px] sm:text-[44px] font-semibold tracking-[-0.03em] text-appleInk leading-none">₹399</span>
+                    <div class="mt-5 flex items-baseline justify-center gap-2.5">
+                        <span class="text-[17px] text-appleMuted line-through">₹999</span>
+                        <span class="text-[36px] sm:text-[40px] font-semibold tracking-[-0.03em] text-appleInk leading-none">₹399</span>
                         <span class="text-[13px] font-medium text-appleLink">60% off</span>
                     </div>
 
@@ -617,28 +805,30 @@
                         <a onclick="fbq('track', 'Lead');" href="https://superprofile.bio/vp/resumeplan?checkout=true" class="btn-apple-primary">
                             Order now
                         </a>
-                        <button type="button" class="audio-trigger btn-apple-outline">
-                            <svg class="icon-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            <svg class="icon-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-                            <span class="audio-label">Listen review</span>
-                            <span class="audio-time text-[12px] opacity-85 tabular-nums hidden">0:00</span>
-                        </button>
+                        <a href="/resumes" class="btn-apple-outline">
+                            Learn more
+                        </a>
                     </div>
 
-                    <!-- Clean white feature card inside tile -->
-                    <div class="mt-9 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
+                    <!-- Product visual preview -->
+                    <div class="mt-8 w-full max-w-[420px] h-[220px] sm:h-[245px] bg-white rounded-[20px] p-4 shadow-[0_6px_24px_rgba(0,0,0,0.05)] border border-black/[0.05] flex items-center justify-center overflow-hidden">
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg" alt="Resume preview" loading="lazy" decoding="async" class="h-full w-auto rounded-[10px] shadow-[0_10px_24px_rgba(0,0,0,0.1)] border border-black/[0.06] object-contain zoomable cursor-zoom-in">
+                    </div>
+
+                    <!-- Clean highlights card -->
+                    <div class="mt-4 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
                         <ul class="space-y-3.5 text-[14px] text-appleInk">
                             <li class="flex items-start gap-3">
                                 <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Ats-optimized resume layout</span>
+                                <span>Ats friendly resume</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>100% human-made resume crafted from scratch</span>
+                                <span>100% human crafted</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Quick delivery in 48–72 hours with 1 free revision</span>
+                                <span>Top ats friendly templates used</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
@@ -646,43 +836,28 @@
                             </li>
                         </ul>
 
-                        <!-- Interactive 3-level support -->
-                        <div class="support-box mt-5 pt-4 border-t border-black/[0.06]">
-                            <button type="button" onclick="this.closest('.support-box').classList.toggle('open')" class="w-full flex items-center justify-between text-[13px] font-medium text-appleLink">
-                                <span>Includes 3-level support</span>
-                                <svg class="support-chevron w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-                            </button>
-                            <div class="support-panel">
-                                <div class="pt-3 space-y-1.5 text-[12px] text-appleMuted leading-relaxed">
-                                    <p><span class="text-appleInk font-medium">1st level:</span> Whatsapp +91 9517369969 · <a href="mailto:support@squarelay.com" class="text-appleLink hover:underline">support@squarelay.com</a></p>
-                                    <p><span class="text-appleInk font-medium">2nd level:</span> <a href="mailto:khushi@squarelay.com" class="text-appleLink hover:underline">khushi@squarelay.com</a></p>
-                                    <p><span class="text-appleInk font-medium">3rd level:</span> <a href="mailto:gaurav@squarelay.com" class="text-appleLink hover:underline">gaurav@squarelay.com</a></p>
-                                </div>
-                            </div>
-                        </div>
-
                         <!-- Subtle offer timer -->
-                        <div class="mt-4 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
+                        <div class="mt-5 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
                             <span>Offer ends in</span>
                             <span class="sale-countdown font-medium text-appleInk tabular-nums">1 hour, 59 min, 59 sec</span>
                         </div>
                     </div>
                 </article>
 
-                <!-- Right tile: ₹1,799 Complete profile upgrade -->
+                <!-- Right tile: Linkedin optimization -->
                 <article class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
-                    <p class="text-[13px] font-medium text-appleLink mb-2">Most complete career package</p>
-                    <h2 class="text-[32px] sm:text-[38px] font-semibold tracking-[-0.025em] leading-[1.1] text-appleInk">
-                        Complete profile upgrade
+                    <p class="text-[13px] font-medium text-appleLink mb-2">Complete recruiter visibility</p>
+                    <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
+                        Linkedin optimization
                     </h2>
-                    <p class="mt-2.5 text-[16px] sm:text-[17px] text-appleMuted max-w-[390px] leading-snug">
-                        End-to-end resume, Linkedin and Naukri optimization for maximum visibility and recruiter calls.
+                    <p class="mt-2.5 text-[15px] sm:text-[16px] text-appleMuted max-w-[390px] leading-snug">
+                        End-to-end profile rewrite and keyword positioning built to attract recruiters directly.
                     </p>
 
                     <!-- Price display -->
-                    <div class="mt-6 flex items-baseline justify-center gap-2.5">
-                        <span class="text-[18px] text-appleMuted line-through">₹3,599</span>
-                        <span class="text-[40px] sm:text-[44px] font-semibold tracking-[-0.03em] text-appleInk leading-none">₹1,799</span>
+                    <div class="mt-5 flex items-baseline justify-center gap-2.5">
+                        <span class="text-[17px] text-appleMuted line-through">₹3,599</span>
+                        <span class="text-[36px] sm:text-[40px] font-semibold tracking-[-0.03em] text-appleInk leading-none">₹1,799</span>
                         <span class="text-[13px] font-medium text-appleLink">50% off</span>
                     </div>
 
@@ -691,52 +866,67 @@
                         <a onclick="fbq('track', 'Lead');" href="https://superprofile.bio/vp/propackage?checkout=true" class="btn-apple-primary">
                             Order now
                         </a>
-                        <button type="button" class="audio-trigger btn-apple-outline">
-                            <svg class="icon-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            <svg class="icon-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-                            <span class="audio-label">Listen review</span>
-                            <span class="audio-time text-[12px] opacity-85 tabular-nums hidden">0:00</span>
-                        </button>
+                        <a href="/linkedin-optimization" class="btn-apple-outline">
+                            Learn more
+                        </a>
                     </div>
 
-                    <!-- Clean white feature card inside tile -->
-                    <div class="mt-9 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
-                        <ul class="space-y-3.5 text-[14px] text-appleInk">
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Resume, Linkedin and Naukri profile optimization</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>100% human-made profile rewrite</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Quick delivery in 48–72 hours with 1 free revision</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>15+ years of resume writing experience</span>
-                            </li>
-                        </ul>
-
-                        <!-- Interactive 3-level support -->
-                        <div class="support-box mt-5 pt-4 border-t border-black/[0.06]">
-                            <button type="button" onclick="this.closest('.support-box').classList.toggle('open')" class="w-full flex items-center justify-between text-[13px] font-medium text-appleLink">
-                                <span>Includes 3-level support</span>
-                                <svg class="support-chevron w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-                            </button>
-                            <div class="support-panel">
-                                <div class="pt-3 space-y-1.5 text-[12px] text-appleMuted leading-relaxed">
-                                    <p><span class="text-appleInk font-medium">1st level:</span> Whatsapp +91 9517369969 · <a href="mailto:support@squarelay.com" class="text-appleLink hover:underline">support@squarelay.com</a></p>
-                                    <p><span class="text-appleInk font-medium">2nd level:</span> <a href="mailto:khushi@squarelay.com" class="text-appleLink hover:underline">khushi@squarelay.com</a></p>
-                                    <p><span class="text-appleInk font-medium">3rd level:</span> <a href="mailto:gaurav@squarelay.com" class="text-appleLink hover:underline">gaurav@squarelay.com</a></p>
+                    <!-- Clean Apple-style Linkedin optimization visual card -->
+                    <div class="mt-8 w-full max-w-[420px] h-[220px] sm:h-[245px] bg-white rounded-[20px] p-5 shadow-[0_6px_24px_rgba(0,0,0,0.05)] border border-black/[0.05] flex flex-col justify-between text-left overflow-hidden">
+                        <div>
+                            <div class="h-12 w-full rounded-[12px] bg-gradient-to-r from-[#0071e3]/15 via-[#0071e3]/8 to-[#f5f5f7] border border-black/[0.04] flex items-center justify-end px-3">
+                                <span class="text-[11px] font-medium text-appleLink bg-white/90 px-2.5 py-0.5 rounded-full">All-star profile</span>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="text-[14px] font-semibold text-appleInk leading-tight">Recruiter-ready profile</p>
+                                    <p class="text-[12px] text-appleMuted mt-0.5">Searchable headline · Structured summary</p>
                                 </div>
+                                <span class="w-8 h-8 rounded-full bg-appleBlue/10 text-appleBlue flex items-center justify-center shrink-0">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                </span>
                             </div>
                         </div>
 
+                        <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
+                            <div class="flex items-center justify-between text-[12px]">
+                                <span class="text-appleMuted">Keyword strength</span>
+                                <span class="font-medium text-appleInk">Optimized</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-appleSurface rounded-full overflow-hidden">
+                                <div class="h-full w-[92%] bg-appleBlue rounded-full"></div>
+                            </div>
+                            <div class="flex items-center gap-2 pt-0.5">
+                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Headline</span>
+                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">About</span>
+                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Skills</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Clean highlights card -->
+                    <div class="mt-4 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
+                        <ul class="space-y-3.5 text-[14px] text-appleInk">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                <span>Complete Linkedin profile rewrite</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                <span>100% human crafted</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                <span>Recruiter-focused headline and keyword strategy</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                <span>15+ years of career branding experience</span>
+                            </li>
+                        </ul>
+
                         <!-- Subtle offer timer -->
-                        <div class="mt-4 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
+                        <div class="mt-5 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
                             <span>Offer ends in</span>
                             <span class="sale-countdown font-medium text-appleInk tabular-nums">1 hour, 59 min, 59 sec</span>
                         </div>
@@ -746,107 +936,109 @@
             </div>
         </section>
 
-        <!-- Full-width results & voice feedback module (like Apple HomeView hero) -->
-        <section id="results" class="bg-appleSurface py-14 md:py-20 overflow-hidden reveal">
-            <div class="max-w-[780px] mx-auto px-6 text-center">
-                <h2 class="text-[34px] sm:text-[44px] md:text-[50px] font-semibold tracking-[-0.03em] leading-[1.08] text-appleInk">
-                    Real results
-                </h2>
-                <p class="mt-3 text-[18px] sm:text-[21px] text-appleMuted leading-snug">
-                    See and hear what our clients say after landing interviews.
-                </p>
+        <!-- Real results section (Clients voice filling button + Choose a plan + 5 authentic reviews) -->
+        <section id="results" class="bg-appleSurface py-14 md:py-20 px-6 overflow-hidden reveal">
+            <div class="max-w-[980px] mx-auto">
+                <div class="max-w-[700px] mx-auto text-center">
+                    <h2 class="text-[30px] sm:text-[38px] md:text-[42px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
+                        Real results
+                    </h2>
+                    <p class="mt-3 text-[16px] sm:text-[18px] text-appleMuted leading-snug">
+                        See and hear what our clients say after landing interviews.
+                    </p>
 
-                <div class="mt-6 flex flex-wrap items-center justify-center gap-3.5">
-                    <button type="button" class="audio-trigger btn-apple-primary">
-                        <svg class="icon-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                        <svg class="icon-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-                        <span class="audio-label">Play voice note</span>
-                    </button>
-                    <a href="#pricing" class="btn-apple-outline">
-                        Choose a plan
-                    </a>
-                </div>
-
-                <!-- Clean Apple-style floating audio player card -->
-                <div class="mt-9 max-w-[440px] mx-auto bg-white rounded-[22px] p-5 shadow-[0_8px_30px_rgba(0,0,0,0.06)] border border-black/[0.05] text-left">
-                    <div class="flex items-center gap-4">
-                        <button id="mainPlayBtn" type="button" aria-label="Play client voice note" class="w-12 h-12 rounded-full bg-appleBlue hover:bg-appleBlueHover text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer">
-                            <svg id="mainPlayIcon" class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            <svg id="mainPauseIcon" class="w-5 h-5 fill-current hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                    <div class="mt-6 flex flex-wrap items-center justify-center gap-3.5">
+                        <!-- Clients voice button: smoothly fills blue left-to-right as voice plays -->
+                        <button id="clientsVoiceBtn" type="button" class="voice-fill-btn" aria-label="Play clients voice">
+                            <span class="voice-fill-base">
+                                <svg class="cv-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                <svg class="cv-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                <span>Clients voice</span>
+                                <span class="cv-time text-[12px] opacity-80 tabular-nums hidden">0:00</span>
+                            </span>
+                            <span class="voice-fill-overlay" aria-hidden="true">
+                                <svg class="cv-play-ov w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                <svg class="cv-pause-ov w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                <span>Clients voice</span>
+                                <span class="cv-time-ov text-[12px] opacity-90 tabular-nums hidden">0:00</span>
+                            </span>
                         </button>
-                        <div class="min-w-0 flex-1">
-                            <p class="text-[15px] font-semibold text-appleInk leading-tight">Client voice note</p>
-                            <p class="text-[13px] text-appleMuted mt-0.5">"Got shortlisted at Google."</p>
-                        </div>
-                        <span id="voiceStatusText" class="text-[12px] font-medium text-appleLink shrink-0">Ready</span>
-                    </div>
 
-                    <div class="mt-4 flex items-center gap-3">
-                        <span id="audioCurrentTime" class="text-[11px] text-appleMuted w-8 text-right tabular-nums">0:00</span>
-                        <div id="audioSeekBar" class="flex-1 h-1.5 bg-appleSurface rounded-full overflow-hidden cursor-pointer relative">
-                            <div id="audioProgressFill" class="absolute inset-y-0 left-0 bg-appleBlue rounded-full" style="width: 0%;"></div>
-                        </div>
-                        <span id="audioTotalTime" class="text-[11px] text-appleMuted w-8 tabular-nums">0:24</span>
+                        <a href="#pricing" class="btn-apple-primary">
+                            Choose a plan
+                        </a>
                     </div>
 
                     <audio id="clientVoiceAudio" preload="none" class="hidden">
                         <source src="https://cdn.jsdelivr.net/gh/Squarelaycom/squarelay.in@main/file/Voice1.oga" type="audio/ogg">
                     </audio>
                 </div>
-            </div>
 
-            <!-- Whatsapp screenshots showcase -->
-            <div class="mt-12">
-                <div class="track-l">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA1.jpeg" alt="Client message 1" loading="lazy" decoding="async" class="wa-shot zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA2.jpeg" alt="Client message 2" loading="lazy" decoding="async" class="wa-shot zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA3.jpeg" alt="Client message 3" loading="lazy" decoding="async" class="wa-shot zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA1.jpeg" alt="Client message 1" loading="lazy" decoding="async" class="wa-shot zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA2.jpeg" alt="Client message 2" loading="lazy" decoding="async" class="wa-shot zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/WA3.jpeg" alt="Client message 3" loading="lazy" decoding="async" class="wa-shot zoomable">
+                <!-- 5 natural human client reviews (no quotes, no price, no avatars) -->
+                <div id="reviews" class="mt-12 flex flex-wrap justify-center gap-4">
+                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                        <p class="text-[15px] text-appleInk leading-relaxed">
+                            I barely heard back from recruiters for almost six months. After Squarelay rebuilt my resume from scratch, my experience finally read with clarity and impact. Within the first week I had interview invites from three product teams.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
+                            <p class="text-[12px] text-appleMuted mt-1">Software engineer · Mumbai, MH</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                        <p class="text-[15px] text-appleInk leading-relaxed">
+                            Working with their writers felt completely different from automated tools. They took the time to understand my actual projects and turned scattered bullet points into a sharp, executive-ready story that hiring managers immediately respected.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Ananya Patel</p>
+                            <p class="text-[12px] text-appleMuted mt-1">Product designer · Vadodara, GJ</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                        <p class="text-[15px] text-appleInk leading-relaxed">
+                            Shortlisted at Microsoft within ten days of updating my profile. The keyword alignment felt completely natural and effortless to read, and my recruiter even complimented how well structured the resume was during the screening round.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Sana Malik</p>
+                            <p class="text-[12px] text-appleMuted mt-1">Data analyst · Bengaluru, KA</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(38%-8px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                        <p class="text-[15px] text-appleInk leading-relaxed">
+                            Switching industries after eight years felt intimidating until I handed my background over to Squarelay. They reframed my leadership achievements cleanly, and I started getting direct recruiter messages on Linkedin within days.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Vikram Deshmukh</p>
+                            <p class="text-[12px] text-appleMuted mt-1">Operations manager · Hyderabad, TS</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(38%-8px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                        <p class="text-[15px] text-appleInk leading-relaxed">
+                            Hands down the most thoughtful career service I have used. Every line had a clear purpose, zero fluff, and a modern visual flow that stood out across competitive tech applications right away.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Meera Nair</p>
+                            <p class="text-[12px] text-appleMuted mt-1">Senior product manager · San Jose, California</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Second 2-column Apple bento grid: Two paths | How we do it -->
+        <!-- Second 2-column Apple bento grid: How we do it | Two paths -->
         <section id="process" class="px-0 md:px-3">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
 
-                <!-- Left tile: Two paths -->
+                <!-- Left tile: How we do it -->
                 <div class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
-                    <h2 class="text-[30px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
-                        Two paths
-                    </h2>
-                    <p class="mt-2.5 text-[16px] text-appleMuted max-w-[380px] leading-snug">
-                        Move past generic templates that get filtered out before a human ever reads them.
-                    </p>
-
-                    <div class="mt-8 w-full max-w-[420px] space-y-3 text-left">
-                        <div class="bg-white/75 rounded-[18px] p-5 border border-black/[0.04]">
-                            <p class="text-[13px] font-semibold text-appleMuted mb-1.5">Generic templates</p>
-                            <p class="text-[14px] text-appleMuted leading-relaxed">
-                                Applying with overused templates, weak keyword structure, and layouts that applicant tracking systems struggle to parse.
-                            </p>
-                        </div>
-                        <div class="bg-white rounded-[18px] p-5 border border-appleBlue/20 shadow-[0_4px_20px_rgba(0,113,227,0.06)]">
-                            <p class="text-[13px] font-semibold text-appleLink mb-1.5">Squarelay studio</p>
-                            <p class="text-[14px] text-appleInk leading-relaxed">
-                                100% human-made architecture, role-specific keyword placement, and clean recruiter-ready hierarchy built to earn interview calls.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="mt-7">
-                        <a href="#pricing" class="btn-apple-primary">Upgrade career</a>
-                    </div>
-                </div>
-
-                <!-- Right tile: How we do it -->
-                <div class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
-                    <h2 class="text-[30px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
+                    <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
                         How we do it
                     </h2>
-                    <p class="mt-2.5 text-[16px] text-appleMuted max-w-[380px] leading-snug">
+                    <p class="mt-2.5 text-[15px] sm:text-[16px] text-appleMuted max-w-[380px] leading-snug">
                         A simple three-step process designed around your schedule.
                     </p>
 
@@ -869,14 +1061,46 @@
                             <span class="text-[14px] font-semibold text-appleLink tabular-nums pt-0.5">03</span>
                             <div>
                                 <h3 class="text-[15px] font-semibold text-appleInk">Get shortlisted</h3>
-                                <p class="text-[13px] text-appleMuted mt-1 leading-relaxed">Receive your ats-friendly resume within 48–72 hours along with 1 free revision.</p>
+                                <p class="text-[13px] text-appleMuted mt-1 leading-relaxed">Our resume writers deliver your resume or other products directly to you, ready to help you stand out.</p>
                             </div>
                         </div>
                     </div>
 
                     <div class="mt-7">
-                        <a href="https://wa.me/919517369969?text=Hi%20Squarelay,%20I%20have%20a%20query." target="_blank" rel="noopener noreferrer" class="btn-apple-outline">
-                            Chat on Whatsapp
+                        <a href="#pricing" class="btn-apple-primary">
+                            Order now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right tile: Two paths -->
+                <div class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
+                    <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
+                        Two paths
+                    </h2>
+                    <p class="mt-2.5 text-[15px] sm:text-[16px] text-appleMuted max-w-[380px] leading-snug">
+                        Move past generic templates that get filtered out before a human ever reads them.
+                    </p>
+
+                    <div class="mt-8 w-full max-w-[420px] space-y-3 text-left">
+                        <div class="bg-white/75 rounded-[18px] p-5 border border-black/[0.04]">
+                            <p class="text-[13px] font-semibold text-appleMuted mb-1.5">Generic templates</p>
+                            <p class="text-[14px] text-appleMuted leading-relaxed">
+                                Applying with overused templates, weak keyword structure, and layouts that applicant tracking systems struggle to parse.
+                            </p>
+                        </div>
+                        <div class="bg-white rounded-[18px] p-5 border border-appleBlue/20 shadow-[0_4px_20px_rgba(0,113,227,0.06)]">
+                            <p class="text-[13px] font-semibold text-appleLink mb-1.5">Squarelay</p>
+                            <p class="text-[14px] text-appleInk leading-relaxed">
+                                100% human-made architecture, role-specific keyword placement, and clean recruiter-ready hierarchy built to earn interview calls.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="/products" class="inline-flex items-center gap-1.5 text-[15px] font-normal text-appleLink underline underline-offset-4 decoration-appleLink/70 hover:decoration-appleLink hover:opacity-80 transition-opacity">
+                            <span>Explore products</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
                         </a>
                     </div>
                 </div>
@@ -884,65 +1108,10 @@
             </div>
         </section>
 
-        <!-- Client reviews section -->
-        <section id="reviews" class="bg-appleSurface py-14 md:py-20 px-6 reveal">
-            <div class="max-w-[980px] mx-auto">
-                <div class="text-center max-w-[600px] mx-auto mb-10 md:mb-12">
-                    <h2 class="text-[32px] sm:text-[42px] font-semibold tracking-[-0.025em] leading-[1.1] text-appleInk">
-                        Client reviews
-                    </h2>
-                    <p class="mt-2.5 text-[17px] text-appleMuted">
-                        Trusted by over 10,000 working professionals and freshers across India.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            "I struggled to get calls for 6 months. After Squarelay rewrote my resume, I received interview calls from 3 global companies within the first week. The layout is clean and sharp."
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06] flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-full bg-appleSurface text-appleInk text-[13px] font-semibold flex items-center justify-center">Rs</div>
-                            <div>
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
-                                <p class="text-[12px] text-appleMuted mt-0.5">Software engineer</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            "The ₹1,799 plan is a game changer. The format they created showcased my work cleanly across my resume and Linkedin, and recruiters noticed immediately."
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06] flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-full bg-appleSurface text-appleInk text-[13px] font-semibold flex items-center justify-center">Ai</div>
-                            <div>
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Ananya Iyer</p>
-                                <p class="text-[12px] text-appleMuted mt-0.5">Product designer</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            "Shortlisted at Microsoft within 10 days. The keyword alignment is thorough and natural. I recommend Squarelay to anyone serious about their next role."
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06] flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-full bg-appleSurface text-appleInk text-[13px] font-semibold flex items-center justify-center">Sm</div>
-                            <div>
-                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Sana Malik</p>
-                                <p class="text-[12px] text-appleMuted mt-0.5">Data analyst</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Frequently asked questions -->
+        <!-- Frequently asked questions (answers strictly hidden until opened) -->
         <section id="faq" class="bg-white py-16 md:py-24 px-6 reveal">
             <div class="max-w-[740px] mx-auto">
-                <h2 class="text-[30px] sm:text-[40px] font-semibold tracking-[-0.025em] leading-[1.1] text-appleInk text-center mb-10">
+                <h2 class="text-[28px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk text-center mb-10">
                     Frequently asked questions
                 </h2>
 
@@ -953,8 +1122,10 @@
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                Our resumes are 100% human-made. Our team of specialists brings over 15 years of hands-on experience in resume writing and recruitment.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    Our resumes are 100% human-made. Our team of specialists brings over 15 years of hands-on experience in resume writing and recruitment.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -965,8 +1136,10 @@
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                Standard delivery takes 48–72 hours, and 1 revision is completely free.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    Delivery depends on the project type and complexity, and every order includes 1 free revision.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -977,8 +1150,10 @@
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                Most companies use applicant tracking systems to screen resumes before a recruiter sees them. Our resumes are structured with clean formatting and targeted keywords to pass these filters and increase your shortlisting chances.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    Most companies use applicant tracking systems to screen resumes before a recruiter sees them. Our resumes are structured with clean formatting and targeted keywords to pass these filters and increase your shortlisting chances.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -989,8 +1164,10 @@
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                Select a plan and click order now. After booking, our resume expert connects with you directly on Whatsapp to gather your existing resume and career goals.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    Select a plan and click order now. After booking, our resume expert connects with you directly on Whatsapp to gather your existing resume and career goals.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -1001,20 +1178,24 @@
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                Yes, you communicate directly with our resume specialists on Whatsapp throughout the process.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    Yes, you communicate directly with our resume specialists on Whatsapp throughout the process.
+                                </p>
                             </div>
                         </div>
                     </div>
 
                     <div class="faq-row">
                         <button type="button" onclick="this.parentElement.classList.toggle('open')" class="w-full py-5 flex items-center justify-between gap-4 text-left cursor-pointer">
-                            <span class="text-[16px] sm:text-[17px] font-medium text-appleInk">What is included in Linkedin and Naukri optimization?</span>
+                            <span class="text-[16px] sm:text-[17px] font-medium text-appleInk">What is included in Linkedin optimization?</span>
                             <svg class="faq-icon w-5 h-5 text-appleMuted shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>
                         </button>
                         <div class="faq-panel">
-                            <div class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                In the ₹1,799 plan, we rewrite your Linkedin headline, summary, and experience sections along with targeted keyword optimization for Naukri to attract recruiters directly.
+                            <div>
+                                <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
+                                    We rewrite your Linkedin headline, summary, and experience sections along with targeted recruiter keyword optimization to strengthen visibility and profile impact.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -1024,75 +1205,95 @@
 
     </main>
 
-    <!-- Apple-style editorial light footer -->
+    <!-- Apple-style corporate light footer -->
     <footer id="support" class="bg-appleSurface text-appleMuted text-[12px] leading-relaxed">
-        <div class="max-w-[980px] mx-auto px-6 pt-10 pb-8">
-            <!-- Footnote bar -->
-            <div class="pb-6 border-b border-black/10 space-y-2">
-                <p>By ordering, you accept and agree to all Squarelay policies. Standard delivery takes 48–72 hours and includes 1 free revision.</p>
+        <div class="max-w-[980px] mx-auto px-6 pt-10 pb-10">
+            <!-- Corporate footnote bar -->
+            <div class="pb-6 border-b border-black/10 space-y-2.5">
+                <p>By ordering, you accept and agree to all Squarelay policies. Delivery depends upon project type and complexity, and every order includes 1 free revision.</p>
                 <p>Need help choosing a plan? <a href="https://wa.me/919517369969?text=Hi%20Squarelay,%20I%20have%20a%20query." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a></p>
+                <p>Need help or facing difficulties? Visit our <a href="/support" class="text-appleLink hover:underline">Help center ›</a></p>
+                <p>All resumes, Linkedin profiles, and career products are crafted individually by human specialists based on the details and career objectives shared by each client.</p>
+                <p>Organization names and brand marks displayed on this website represent companies where past clients have received interview calls or roles and do not imply official affiliation or endorsement.</p>
+                <p>Service availability, promotional pricing, and package features may be updated without prior notice and remain subject to Squarelay published policies.</p>
             </div>
 
-            <!-- Footer columns -->
-            <div class="py-8 grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-black/10">
-                <div class="col-span-2 md:col-span-1 space-y-3">
-                    <a href="#" class="inline-block h-6">
+            <!-- Footer navigation columns (no bottom divider line above copyright) -->
+            <div class="py-9 grid grid-cols-2 md:grid-cols-5 gap-8">
+                <!-- Slightly larger footer logo only -->
+                <div class="col-span-2 md:col-span-1">
+                    <a href="#" class="inline-block h-7 md:h-8" aria-label="Squarelay home">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" loading="lazy" decoding="async" class="h-full w-auto object-contain">
                     </a>
-                    <p class="text-appleMuted">100% human-made, ats-friendly resume studio in India.</p>
                 </div>
 
+                <!-- Products -->
+                <div>
+                    <h3 class="text-appleInk font-semibold mb-3">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/resumes" class="hover:text-appleInk hover:underline">Resume building</a></li>
+                        <li><a href="/linkedin-optimization" class="hover:text-appleInk hover:underline">Linkedin optimization</a></li>
+                        <li><a href="/profile-optimization" class="hover:text-appleInk hover:underline">Profile optimization</a></li>
+                        <li><a href="/portfolio-website" class="hover:text-appleInk hover:underline">Portfolio website</a></li>
+                    </ul>
+                </div>
+
+                <!-- Explore -->
                 <div>
                     <h3 class="text-appleInk font-semibold mb-3">Explore</h3>
                     <ul class="space-y-2">
-                        <li><a href="#" class="hover:text-appleInk hover:underline">Home</a></li>
-                        <li><a href="#samples" class="hover:text-appleInk hover:underline">Samples</a></li>
-                        <li><a href="#results" class="hover:text-appleInk hover:underline">Results</a></li>
                         <li><a href="#pricing" class="hover:text-appleInk hover:underline">Pricing</a></li>
                         <li><a href="#reviews" class="hover:text-appleInk hover:underline">Reviews</a></li>
-                        <li><a href="#faq" class="hover:text-appleInk hover:underline">Faq</a></li>
+                        <li><a href="#samples" class="hover:text-appleInk hover:underline">Samples</a></li>
+                        <li><a href="#process" class="hover:text-appleInk hover:underline">Process</a></li>
                     </ul>
                 </div>
 
+                <!-- About us -->
                 <div>
-                    <h3 class="text-appleInk font-semibold mb-3">3-level support</h3>
+                    <h3 class="text-appleInk font-semibold mb-3">About us</h3>
                     <ul class="space-y-2">
+                        <li><a href="/company-info" class="hover:text-appleInk hover:underline">Company info</a></li>
+                        <li><a href="/who-we-are" class="hover:text-appleInk hover:underline">Who we are</a></li>
                         <li>
-                            <span class="text-appleInk font-medium block">1st level</span>
-                            <a href="https://wa.me/919517369969?text=Hi%20Squarelay,%20I%20have%20a%20query." target="_blank" rel="noopener noreferrer" class="hover:text-appleInk hover:underline block">Whatsapp +91 9517369969</a>
-                            <a href="mailto:support@squarelay.com" class="hover:text-appleInk hover:underline block">support@squarelay.com</a>
-                        </li>
-                        <li>
-                            <span class="text-appleInk font-medium block">2nd level</span>
-                            <a href="mailto:khushi@squarelay.com" class="hover:text-appleInk hover:underline block">khushi@squarelay.com</a>
-                        </li>
-                        <li>
-                            <span class="text-appleInk font-medium block">3rd level</span>
-                            <a href="mailto:gaurav@squarelay.com" class="hover:text-appleInk hover:underline block">gaurav@squarelay.com</a>
+                            <a href="/careers" class="inline-flex items-center gap-1 hover:text-appleInk hover:underline">
+                                <span>Careers</span>
+                                <svg class="w-3 h-3 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
                         </li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-appleInk font-semibold mb-3">Policies</h3>
-                    <ul class="space-y-2">
-                        <li><a href="https://squarelay.com/policies" class="hover:text-appleInk hover:underline">All policies</a></li>
-                        <li><span class="text-appleMuted">100% human-made</span></li>
-                        <li><span class="text-appleMuted">48–72 hour delivery</span></li>
-                        <li><span class="text-appleMuted">1 free revision</span></li>
-                    </ul>
+                <!-- Standalone Help center & For business links -->
+                <div class="col-span-2 md:col-span-1 flex flex-col space-y-3">
+                    <a href="/support" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
+                        <span>Help center</span>
+                        <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+                    </a>
+                    <a href="/business" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
+                        <span>For business</span>
+                        <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+                    </a>
                 </div>
             </div>
 
-            <!-- Bottom copyright row -->
-            <div class="pt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[12px] text-appleMuted">
+            <!-- Bottom copyright & legal bar (no top border line, no India) -->
+            <div class="pt-2 space-y-2 text-[12px] text-appleMuted">
                 <p>Copyright © 2026 Squarelay. All rights reserved.</p>
-                <p>India</p>
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <a href="/terms-of-service" class="hover:text-appleInk hover:underline">Terms of service</a>
+                    <span class="text-black/25">|</span>
+                    <a href="/privacy-policy" class="hover:text-appleInk hover:underline">Privacy policy</a>
+                    <span class="text-black/25">|</span>
+                    <a href="https://squarelay.com/policies" class="hover:text-appleInk hover:underline">All policies</a>
+                    <span class="text-black/25">|</span>
+                    <a href="/disclaimer" class="hover:text-appleInk hover:underline">Disclaimer</a>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- Clean image lightbox modal for resume samples & Whatsapp proof -->
+    <!-- Clean image lightbox modal for resume samples -->
     <div id="lightboxModal" class="fixed inset-0 z-[100] bg-white/90 backdrop-blur-xl hidden items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Image preview">
         <button id="lightboxClose" type="button" aria-label="Close preview" class="fixed top-5 right-5 w-10 h-10 rounded-full bg-appleSurface hover:bg-black/10 text-appleInk flex items-center justify-center cursor-pointer transition-colors">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
@@ -1121,6 +1322,16 @@
             });
         }
 
+        // Touch highlight for company logos on mobile
+        document.querySelectorAll('.brand-logo-item').forEach(item => {
+            item.addEventListener('touchstart', () => {
+                item.classList.add('is-touched');
+            }, { passive: true });
+            item.addEventListener('touchend', () => {
+                setTimeout(() => item.classList.remove('is-touched'), 600);
+            }, { passive: true });
+        });
+
         // Smooth intersection reveal
         const revealEls = document.querySelectorAll('.reveal');
         if ('IntersectionObserver' in window) {
@@ -1137,7 +1348,7 @@
             revealEls.forEach(el => el.classList.add('visible'));
         }
 
-        // Lightbox preview for resume samples & client messages
+        // Lightbox preview for resume samples
         const lightboxModal = document.getElementById('lightboxModal');
         const lightboxImg = document.getElementById('lightboxImg');
         const lightboxClose = document.getElementById('lightboxClose');
@@ -1211,17 +1422,9 @@
             setInterval(tick, 1000);
         })();
 
-        // Synced global audio engine (Hero pill + Pricing pills + Voice note card)
+        // Interactive filling Clients voice pill player
         const audio = document.getElementById('clientVoiceAudio');
-        const mainPlayBtn = document.getElementById('mainPlayBtn');
-        const mainPlayIcon = document.getElementById('mainPlayIcon');
-        const mainPauseIcon = document.getElementById('mainPauseIcon');
-        const voiceStatusText = document.getElementById('voiceStatusText');
-        const audioCurrentTime = document.getElementById('audioCurrentTime');
-        const audioTotalTime = document.getElementById('audioTotalTime');
-        const audioSeekBar = document.getElementById('audioSeekBar');
-        const audioProgressFill = document.getElementById('audioProgressFill');
-        const audioTriggers = document.querySelectorAll('.audio-trigger');
+        const clientsVoiceBtn = document.getElementById('clientsVoiceBtn');
 
         function formatSec(sec) {
             if (isNaN(sec)) return '0:00';
@@ -1230,85 +1433,59 @@
             return `${m}:${s < 10 ? '0' : ''}${s}`;
         }
 
-        function toggleVoice() {
-            if (!audio) return;
-            if (audio.paused) {
-                audio.play().catch(err => console.error('Audio play blocked:', err));
-            } else {
-                audio.pause();
+        function setVoicePlayingUI(playing) {
+            if (!clientsVoiceBtn) return;
+            const playIcons = clientsVoiceBtn.querySelectorAll('.cv-play, .cv-play-ov');
+            const pauseIcons = clientsVoiceBtn.querySelectorAll('.cv-pause, .cv-pause-ov');
+            const timeEls = clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov');
+
+            playIcons.forEach(el => el.classList.toggle('hidden', playing));
+            pauseIcons.forEach(el => el.classList.toggle('hidden', !playing));
+            if (playing) {
+                timeEls.forEach(el => el.classList.remove('hidden'));
             }
         }
 
-        function syncAudioUI() {
-            const playing = audio && !audio.paused;
-            if (mainPlayIcon && mainPauseIcon) {
-                mainPlayIcon.classList.toggle('hidden', playing);
-                mainPauseIcon.classList.toggle('hidden', !playing);
-            }
-            if (voiceStatusText) {
-                voiceStatusText.textContent = playing ? 'Playing' : 'Ready';
-            }
-            audioTriggers.forEach(btn => {
-                btn.classList.toggle('is-playing', playing);
-                const playEl = btn.querySelector('.icon-play');
-                const pauseEl = btn.querySelector('.icon-pause');
-                const timeEl = btn.querySelector('.audio-time');
-                if (playEl && pauseEl) {
-                    playEl.classList.toggle('hidden', playing);
-                    pauseEl.classList.toggle('hidden', !playing);
+        if (clientsVoiceBtn && audio) {
+            clientsVoiceBtn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play().catch(err => console.error('Audio play blocked:', err));
+                } else {
+                    audio.pause();
                 }
-                if (timeEl && playing) timeEl.classList.remove('hidden');
             });
-        }
 
-        if (mainPlayBtn) mainPlayBtn.addEventListener('click', toggleVoice);
-        audioTriggers.forEach(btn => btn.addEventListener('click', toggleVoice));
+            audio.addEventListener('play', () => {
+                setVoicePlayingUI(true);
+                if (audio.currentTime === 0) {
+                    clientsVoiceBtn.style.setProperty('--fill-pct', '6%');
+                }
+            });
 
-        if (audio) {
-            audio.addEventListener('play', syncAudioUI);
-            audio.addEventListener('pause', syncAudioUI);
-
-            audio.addEventListener('loadedmetadata', () => {
-                if (audioTotalTime) audioTotalTime.textContent = formatSec(audio.duration);
+            audio.addEventListener('pause', () => {
+                setVoicePlayingUI(false);
             });
 
             audio.addEventListener('timeupdate', () => {
                 if (!audio.duration) return;
-                const pct = (audio.currentTime / audio.duration) * 100;
+                const pct = Math.min(100, Math.max(4, (audio.currentTime / audio.duration) * 100));
                 const str = formatSec(audio.currentTime);
-                if (audioProgressFill) audioProgressFill.style.width = pct + '%';
-                if (audioCurrentTime) audioCurrentTime.textContent = str;
-                audioTriggers.forEach(btn => {
-                    const timeEl = btn.querySelector('.audio-time');
-                    if (timeEl) {
-                        timeEl.classList.remove('hidden');
-                        timeEl.textContent = str;
-                    }
+                clientsVoiceBtn.style.setProperty('--fill-pct', pct.toFixed(2) + '%');
+                clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov').forEach(el => {
+                    el.classList.remove('hidden');
+                    el.textContent = str;
                 });
             });
 
             audio.addEventListener('ended', () => {
                 audio.currentTime = 0;
-                syncAudioUI();
-                if (audioProgressFill) audioProgressFill.style.width = '0%';
-                if (audioCurrentTime) audioCurrentTime.textContent = '0:00';
-                audioTriggers.forEach(btn => {
-                    const timeEl = btn.querySelector('.audio-time');
-                    if (timeEl) {
-                        timeEl.classList.add('hidden');
-                        timeEl.textContent = '0:00';
-                    }
+                setVoicePlayingUI(false);
+                clientsVoiceBtn.style.setProperty('--fill-pct', '0%');
+                clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov').forEach(el => {
+                    el.textContent = '0:00';
+                    el.classList.add('hidden');
                 });
             });
-
-            if (audioSeekBar) {
-                audioSeekBar.addEventListener('click', (e) => {
-                    if (!audio.duration) return;
-                    const rect = audioSeekBar.getBoundingClientRect();
-                    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-                    audio.currentTime = ratio * audio.duration;
-                });
-            }
         }
     </script>
     <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"0c54281b9e264fbdbcf36ae513ece1fd","r":1,"spa":2}' crossorigin="anonymous"></script>
