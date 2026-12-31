@@ -7,7 +7,7 @@
     <!-- Primary seo meta tags -->
     <title>Squarelay — Human-made resume studio</title>
     <meta name="description" content="Get a 100% human-made, ats-friendly resume crafted by specialists with 15+ years of hiring experience. Trusted by 20,000+ clients with a 4.9/5 rating.">
-    <meta name="keywords" content="ats resume writing service India, human made resume, professional resume writer India, Linkedin optimization, profile optimization, portfolio website, Squarelay">
+    <meta name="keywords" content="ats resume writing service India, human made resume, professional resume writer India, Linkedin optimization, profile building, portfolio building, website building, Squarelay">
     <meta name="author" content="Squarelay">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://squarelay.in/">
@@ -26,14 +26,14 @@
     <meta property="og:site_name" content="Squarelay">
     <meta property="og:title" content="Squarelay — 100% human-made resume studio">
     <meta property="og:description" content="Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg">
     <meta property="og:locale" content="en_IN">
 
     <!-- Twitter preview -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Squarelay — 100% human-made resume studio">
     <meta name="twitter:description" content="Crafted by specialists with 15+ years of experience to pass applicant tracking systems and win real interviews.">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg">
 
     <!-- Speed preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
           "name": "Squarelay",
           "url": "https://squarelay.in/",
           "logo": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png",
-          "image": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg",
+          "image": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg",
           "description": "100% human-made, ats-friendly resume writing service in India with over 15 years of writing and recruitment experience.",
           "telephone": "+91-9517369969",
           "email": "support@squarelay.com",
@@ -84,7 +84,7 @@
             "itemListElement": [
               {
                 "@type": "Offer",
-                "name": "Resume",
+                "name": "Ats friendly resume",
                 "price": "399",
                 "priceCurrency": "INR",
                 "url": "https://superprofile.bio/vp/resumeplan?checkout=true",
@@ -117,7 +117,7 @@
               "name": "What is the delivery time and revision policy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Delivery depends on project type and complexity, and every order includes 1 free revision."
+                "text": "Delivery depends upon project type and complexity, and every order includes free revisions depending on the plan."
               }
             },
             {
@@ -204,11 +204,16 @@
 
         /* Apple frosted global navigation (no bottom border line) */
         .apple-nav {
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.82);
             backdrop-filter: saturate(180%) blur(20px);
             -webkit-backdrop-filter: saturate(180%) blur(20px);
             border-bottom: none;
-            transition: background-color 0.3s ease;
+            transition: background-color 0.25s ease;
+        }
+        .apple-nav.menu-open {
+            background: transparent;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
         }
 
         /* Crisp 2-line Apple mobile menu button */
@@ -241,11 +246,12 @@
             transform: translateY(-3.75px) rotate(-45deg);
         }
 
-        /* Fullscreen frosted mobile drawer */
+        /* Fullscreen glossy blur mobile drawer */
         .mobile-sheet {
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: saturate(180%) blur(24px);
-            -webkit-backdrop-filter: saturate(180%) blur(24px);
+            background: linear-gradient(155deg, rgba(255, 255, 255, 0.84) 0%, rgba(245, 245, 247, 0.74) 55%, rgba(255, 255, 255, 0.82) 100%);
+            backdrop-filter: saturate(210%) blur(32px);
+            -webkit-backdrop-filter: saturate(210%) blur(32px);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
             opacity: 0;
             pointer-events: none;
             transform: translateY(-10px);
@@ -314,7 +320,7 @@
             transform: scale(0.98);
         }
 
-        /* Interactive filling Clients voice pill button */
+        /* Compact interactive filling Clients voice pill button (no timer) */
         .voice-fill-btn {
             --fill-pct: 0%;
             position: relative;
@@ -325,8 +331,8 @@
             color: #0066cc;
             border: 1px solid #0071e3;
             border-radius: 980px;
-            padding: 11px 22px;
-            font-size: 15px;
+            padding: 10px 18px;
+            font-size: 14px;
             font-weight: 400;
             line-height: 1.2;
             letter-spacing: -0.01em;
@@ -346,7 +352,7 @@
             z-index: 1;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
             color: #0066cc;
         }
         .voice-fill-overlay {
@@ -356,13 +362,26 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 6px;
             background-color: #0071e3;
             color: #ffffff;
             clip-path: inset(0 calc(100% - var(--fill-pct)) 0 0);
             -webkit-clip-path: inset(0 calc(100% - var(--fill-pct)) 0 0);
             transition: clip-path 0.12s linear;
             pointer-events: none;
+        }
+
+        /* Real results mobile single-line compact primary button match */
+        .results-plan-btn {
+            padding: 10px 18px;
+            font-size: 14px;
+        }
+        @media (min-width: 640px) {
+            .voice-fill-btn,
+            .results-plan-btn {
+                padding: 11px 20px;
+                font-size: 15px;
+            }
         }
 
         /* Subtle smooth scroll reveal */
@@ -376,25 +395,16 @@
             transform: translate3d(0, 0, 0);
         }
 
-        /* Hardware-accelerated showcase strips */
-        @keyframes slideTrackL {
-            0% { transform: translate3d(0, 0, 0); }
-            100% { transform: translate3d(-50%, 0, 0); }
-        }
+        /* Hardware-accelerated left-to-right strips */
         @keyframes slideTrackR {
             0% { transform: translate3d(-50%, 0, 0); }
             100% { transform: translate3d(0, 0, 0); }
         }
-        .track-l {
+        .track-resumes-r {
             display: flex;
+            align-items: center;
             width: max-content;
-            animation: slideTrackL 56s linear infinite;
-            will-change: transform;
-        }
-        .track-r {
-            display: flex;
-            width: max-content;
-            animation: slideTrackR 56s linear infinite;
+            animation: slideTrackR 105s linear infinite;
             will-change: transform;
         }
         .track-logos-r {
@@ -404,7 +414,7 @@
             animation: slideTrackR 34s linear infinite;
             will-change: transform;
         }
-        .track-l:hover, .track-r:hover, .track-logos-r:hover {
+        .track-resumes-r:hover, .track-logos-r:hover {
             animation-play-state: paused;
         }
 
@@ -434,27 +444,56 @@
             }
         }
 
+        /* Larger single-row resume showcase cards */
         .resume-sheet {
-            width: 168px;
-            height: 238px;
-            margin: 0 9px;
+            width: 215px;
+            height: 304px;
+            margin: 0 10px;
             border-radius: 14px;
             object-fit: cover;
             background: #ffffff;
             border: 1px solid rgba(0, 0, 0, 0.06);
-            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08);
             cursor: zoom-in;
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
         }
         .resume-sheet:hover {
             transform: translateY(-6px);
-            box-shadow: 0 20px 42px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 22px 46px rgba(0, 0, 0, 0.13);
         }
         @media (min-width: 768px) {
             .resume-sheet {
-                width: 224px;
-                height: 316px;
-                margin: 0 12px;
+                width: 272px;
+                height: 384px;
+                margin: 0 14px;
+            }
+        }
+
+        /* Horizontal swipeable review cards */
+        .reviews-scroller {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 4px 2px 10px;
+        }
+        .reviews-scroller::-webkit-scrollbar {
+            display: none;
+        }
+        .review-card {
+            flex: 0 0 84%;
+            scroll-snap-align: start;
+        }
+        @media (min-width: 640px) {
+            .review-card {
+                flex: 0 0 340px;
+            }
+        }
+        @media (min-width: 1024px) {
+            .review-card {
+                flex: 0 0 360px;
             }
         }
 
@@ -484,18 +523,29 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .track-l, .track-r, .track-logos-r { animation: none; }
+            .track-resumes-r, .track-logos-r { animation: none; }
             .reveal { opacity: 1; transform: none; transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Global Apple-style frosted header (no bottom line, slightly larger logo) -->
-    <header class="fixed top-0 inset-x-0 z-50 apple-nav">
+    <!-- Dismissible announcement bar ABOVE header -->
+    <div id="topAnnouncement" class="bg-appleSurface/90 border-b border-black/[0.05] relative z-[60]">
+        <div class="max-w-[1024px] mx-auto pl-5 pr-10 py-2.5 text-center text-[12px] md:text-[13px] text-appleInk/90 leading-snug relative">
+            <span>Human-made, fully ats-friendly resume crafted by senior specialists with free revisions.</span>
+            <a href="#pricing" class="text-appleLink hover:underline ml-1 inline-flex items-center whitespace-nowrap">Order now ›</a>
+            <button id="closeAnnouncement" type="button" aria-label="Close announcement" class="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full inline-flex items-center justify-center text-appleMuted hover:text-appleInk hover:bg-black/5 transition-colors cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Global Apple-style sticky frosted header (no bottom line, logo hides when mobile menu opens) -->
+    <header id="siteHeader" class="sticky top-0 inset-x-0 z-50 apple-nav">
         <div class="max-w-[1024px] mx-auto px-5 h-12 md:h-13 flex items-center justify-between">
             <!-- Brand logo -->
-            <a href="#" class="flex items-center h-7 md:h-8 shrink-0" aria-label="Squarelay home">
+            <a id="headerLogo" href="#" class="flex items-center h-7 md:h-8 shrink-0 transition-opacity duration-200" aria-label="Squarelay home">
                 <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" fetchpriority="high" decoding="async" class="h-full w-auto object-contain">
             </a>
 
@@ -524,9 +574,9 @@
         </div>
     </header>
 
-    <!-- Mobile frosted menu sheet -->
-    <div id="mobileSheet" class="mobile-sheet fixed inset-0 z-40 pt-16 px-8 pb-10 flex flex-col justify-between md:hidden overflow-y-auto">
-        <nav class="flex flex-col space-y-5 pt-6">
+    <!-- Mobile glossy blur menu sheet (no logo, no Order now button) -->
+    <div id="mobileSheet" class="mobile-sheet fixed inset-0 z-40 pt-20 px-8 pb-10 flex flex-col justify-start md:hidden overflow-y-auto">
+        <nav class="flex flex-col space-y-5 pt-4">
             <a href="#" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Home</a>
             <a href="/products" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Products</a>
             <a href="#pricing" class="mobile-link text-[26px] font-semibold tracking-tight text-appleInk">Pricing</a>
@@ -540,18 +590,6 @@
                 <svg class="w-5 h-5 text-appleInk/70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
         </nav>
-
-        <div class="pt-6">
-            <a href="#pricing" class="mobile-link btn-apple-primary w-full">Order now</a>
-        </div>
-    </div>
-
-    <!-- Top Apple-style white announcement ribbon -->
-    <div class="pt-12 md:pt-13 bg-white">
-        <div class="max-w-[980px] mx-auto px-5 py-3 text-center text-[12px] md:text-[13px] text-appleInk/90 leading-snug">
-            Get your 100% human-made resume crafted by senior specialists with 1 free revision.
-            <a href="#pricing" class="text-appleLink hover:underline ml-1 inline-flex items-center">Order now ›</a>
-        </div>
     </div>
 
     <!-- Main Apple modular page stack -->
@@ -583,46 +621,64 @@
                 </p>
             </div>
 
-            <!-- Resume showcase inside hero stage -->
-            <div id="samples" class="mt-10 md:mt-14 space-y-5">
-                <div class="track-l">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg" alt="Resume sample 1" loading="eager" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%201.jpeg" alt="Resume sample 2" loading="eager" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%202.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%203.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%204.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%205.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%206.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <!-- Seamless loop duplicates -->
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg" alt="Resume sample 1" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%201.jpeg" alt="Resume sample 2" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%202.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%203.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%204.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%205.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%206.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                </div>
+            <!-- Single-line larger resume showcase moving left to right -->
+            <div id="samples" class="mt-10 md:mt-14 py-2">
+                <div class="track-resumes-r">
+                    <!-- Set 1 (All 24 new samples from images/resume/) -->
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="Resume sample 1" loading="eager" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%203.jpeg" alt="Resume sample 2" loading="eager" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%204.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%205.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%206.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%207.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%209.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2010.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2011.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2012.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2013.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%20c.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 15" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 16" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="Resume sample 17" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="Resume sample 18" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="Resume sample 19" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="Resume sample 20" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="Resume sample 21" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="Resume sample 22" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="Resume sample 23" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="Resume sample 24" loading="lazy" decoding="async" class="resume-sheet zoomable">
 
-                <div class="track-r">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%207.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%208.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%209.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2010.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2011.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2012.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2013.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <!-- Seamless loop duplicates -->
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%207.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%208.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%209.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2010.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2011.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2012.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
-                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%2013.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <!-- Set 2 (Seamless loop) -->
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="Resume sample 1" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%203.jpeg" alt="Resume sample 2" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%204.jpeg" alt="Resume sample 3" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%205.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%206.jpeg" alt="Resume sample 5" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%207.jpeg" alt="Resume sample 6" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%209.jpeg" alt="Resume sample 7" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2010.jpeg" alt="Resume sample 8" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2011.jpeg" alt="Resume sample 9" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2012.jpeg" alt="Resume sample 10" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2013.jpeg" alt="Resume sample 11" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%20c.jpeg" alt="Resume sample 12" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 13" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 14" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 15" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 16" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="Resume sample 17" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="Resume sample 18" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="Resume sample 19" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="Resume sample 20" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="Resume sample 21" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="Resume sample 22" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="Resume sample 23" loading="lazy" decoding="async" class="resume-sheet zoomable">
+                    <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="Resume sample 24" loading="lazy" decoding="async" class="resume-sheet zoomable">
                 </div>
             </div>
 
-            <!-- Moving left-to-right brand logos (turns black on hover / touch) -->
+            <!-- Moving left-to-right brand logos (refined Shopify & Amazon logos, turns black on hover / touch) -->
             <div class="mt-12 pt-8 border-t border-black/[0.06]">
                 <p class="text-[12px] text-appleMuted text-center mb-5 px-6">Our clients work at leading global companies</p>
                 <div class="overflow-hidden w-full">
@@ -651,16 +707,16 @@
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Shopify">
-                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
-                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
-                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 126 34" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 8.1c-.1-.3-.4-.4-.7-.4h-2.1c-.4-2.2-1.8-4.2-4.1-4.2-.2 0-.4 0-.6.1-.6-.6-1.4-1-2.3-1-2.9 0-4.3 3.4-4.7 5.2l-3.1.9c-.8.2-.9.3-1 1.1L.5 27.1l17.4 3.3 7.6-1.6L21.2 8.1zm-6.1-.4-3.7 1.1c.4-1.5 1.1-2.9 2.5-3.4.5.6.9 1.4 1.2 2.3zm-3.1-3c.3 0 .6.1.9.2-1.1.7-2 2.1-2.5 4.1l-2.6.8c.5-2 1.6-5.1 4.2-5.1zm4.6 3c-.3-1.1-.8-2-1.4-2.7.2 0 .3-.1.5-.1 1.4 0 2.3 1.4 2.6 2.8h-1.7zm-3.3 6.9c-1.4-.4-2.4-.2-3 .5-.5.6-.6 1.6-.1 2.4.5.8 1.4 1.2 2.3 1.6.9.4 1.3.8 1.3 1.4 0 .8-.7 1.4-1.8 1.4-1 0-1.9-.4-2.7-.9l-.8 2.2c.9.6 2.1 1 3.5 1 2.6 0 4.4-1.4 4.4-3.7 0-1.6-.9-2.7-2.6-3.4-1-.4-1.5-.8-1.5-1.4 0-.6.5-1 1.3-1 .8 0 1.5.3 2.1.6l.8-2.1c-.4-.2-1.5-.5-2.2-.6z"/>
+                                <text x="31" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Amazon">
-                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
-                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
-                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
-                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 116 38" fill="currentColor" aria-hidden="true">
+                                <text x="4" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.035em">amazon</text>
+                                <path d="M13.5 26.8c17.2 7.5 41.2 7.4 58.6-1.1 1.1-.5 2.1.6 1 1.4-16.2 10.6-43.8 11-60.5 1.8-.9-.5-.2-2.6.9-2.1z"/>
+                                <path d="M68.4 24.4c3.4-.5 7.2-.2 8.2.9.9 1-.3 4.8-2.3 7.3-.6.8-1.5.4-1.1-.5.9-2.2 1.7-4.5 1.1-5.2-.7-.8-3.8-.6-6-.2-1 .2-1.1-2 .1-2.3z"/>
                             </svg>
                         </div>
 
@@ -688,20 +744,20 @@
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Shopify">
-                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
-                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
-                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 126 34" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 8.1c-.1-.3-.4-.4-.7-.4h-2.1c-.4-2.2-1.8-4.2-4.1-4.2-.2 0-.4 0-.6.1-.6-.6-1.4-1-2.3-1-2.9 0-4.3 3.4-4.7 5.2l-3.1.9c-.8.2-.9.3-1 1.1L.5 27.1l17.4 3.3 7.6-1.6L21.2 8.1zm-6.1-.4-3.7 1.1c.4-1.5 1.1-2.9 2.5-3.4.5.6.9 1.4 1.2 2.3zm-3.1-3c.3 0 .6.1.9.2-1.1.7-2 2.1-2.5 4.1l-2.6.8c.5-2 1.6-5.1 4.2-5.1zm4.6 3c-.3-1.1-.8-2-1.4-2.7.2 0 .3-.1.5-.1 1.4 0 2.3 1.4 2.6 2.8h-1.7zm-3.3 6.9c-1.4-.4-2.4-.2-3 .5-.5.6-.6 1.6-.1 2.4.5.8 1.4 1.2 2.3 1.6.9.4 1.3.8 1.3 1.4 0 .8-.7 1.4-1.8 1.4-1 0-1.9-.4-2.7-.9l-.8 2.2c.9.6 2.1 1 3.5 1 2.6 0 4.4-1.4 4.4-3.7 0-1.6-.9-2.7-2.6-3.4-1-.4-1.5-.8-1.5-1.4 0-.6.5-1 1.3-1 .8 0 1.5.3 2.1.6l.8-2.1c-.4-.2-1.5-.5-2.2-.6z"/>
+                                <text x="31" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Amazon">
-                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
-                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
-                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
-                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 116 38" fill="currentColor" aria-hidden="true">
+                                <text x="4" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.035em">amazon</text>
+                                <path d="M13.5 26.8c17.2 7.5 41.2 7.4 58.6-1.1 1.1-.5 2.1.6 1 1.4-16.2 10.6-43.8 11-60.5 1.8-.9-.5-.2-2.6.9-2.1z"/>
+                                <path d="M68.4 24.4c3.4-.5 7.2-.2 8.2.9.9 1-.3 4.8-2.3 7.3-.6.8-1.5.4-1.1-.5.9-2.2 1.7-4.5 1.1-5.2-.7-.8-3.8-.6-6-.2-1 .2-1.1-2 .1-2.3z"/>
                             </svg>
                         </div>
 
-                        <!-- Set 3 (Wide screen seamless fill) -->
+                        <!-- Set 3 -->
                         <div class="brand-logo-item" aria-label="Google">
                             <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
                                 <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
@@ -725,20 +781,20 @@
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Shopify">
-                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
-                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
-                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 126 34" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 8.1c-.1-.3-.4-.4-.7-.4h-2.1c-.4-2.2-1.8-4.2-4.1-4.2-.2 0-.4 0-.6.1-.6-.6-1.4-1-2.3-1-2.9 0-4.3 3.4-4.7 5.2l-3.1.9c-.8.2-.9.3-1 1.1L.5 27.1l17.4 3.3 7.6-1.6L21.2 8.1zm-6.1-.4-3.7 1.1c.4-1.5 1.1-2.9 2.5-3.4.5.6.9 1.4 1.2 2.3zm-3.1-3c.3 0 .6.1.9.2-1.1.7-2 2.1-2.5 4.1l-2.6.8c.5-2 1.6-5.1 4.2-5.1zm4.6 3c-.3-1.1-.8-2-1.4-2.7.2 0 .3-.1.5-.1 1.4 0 2.3 1.4 2.6 2.8h-1.7zm-3.3 6.9c-1.4-.4-2.4-.2-3 .5-.5.6-.6 1.6-.1 2.4.5.8 1.4 1.2 2.3 1.6.9.4 1.3.8 1.3 1.4 0 .8-.7 1.4-1.8 1.4-1 0-1.9-.4-2.7-.9l-.8 2.2c.9.6 2.1 1 3.5 1 2.6 0 4.4-1.4 4.4-3.7 0-1.6-.9-2.7-2.6-3.4-1-.4-1.5-.8-1.5-1.4 0-.6.5-1 1.3-1 .8 0 1.5.3 2.1.6l.8-2.1c-.4-.2-1.5-.5-2.2-.6z"/>
+                                <text x="31" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Amazon">
-                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
-                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
-                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
-                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 116 38" fill="currentColor" aria-hidden="true">
+                                <text x="4" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.035em">amazon</text>
+                                <path d="M13.5 26.8c17.2 7.5 41.2 7.4 58.6-1.1 1.1-.5 2.1.6 1 1.4-16.2 10.6-43.8 11-60.5 1.8-.9-.5-.2-2.6.9-2.1z"/>
+                                <path d="M68.4 24.4c3.4-.5 7.2-.2 8.2.9.9 1-.3 4.8-2.3 7.3-.6.8-1.5.4-1.1-.5.9-2.2 1.7-4.5 1.1-5.2-.7-.8-3.8-.6-6-.2-1 .2-1.1-2 .1-2.3z"/>
                             </svg>
                         </div>
 
-                        <!-- Set 4 (Seamless loop match) -->
+                        <!-- Set 4 -->
                         <div class="brand-logo-item" aria-label="Google">
                             <svg class="h-6 md:h-7 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
                                 <text x="0" y="27" font-family="'Product Sans', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="27" font-weight="600" letter-spacing="-0.03em">Google</text>
@@ -762,16 +818,16 @@
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Shopify">
-                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 124 34" fill="currentColor" aria-hidden="true">
-                                <path d="M20.2 8.2c-.1-.2-.3-.3-.5-.3h-2c-.3-1.4-1.3-2.7-2.8-2.7-.2 0-.4 0-.6.1-.4-.5-1-.8-1.6-.8-2 0-3 2.5-3.3 3.7l-2.6.8c-.8.3-.8.3-.9 1.1L3.6 26.5l13.9 2.6 6-1.3L20.2 8.2zm-5.4-.3-2.9.9c.3-1.1.9-2.2 1.9-2.5.4.4.8 1 1 1.6zm-2.3-2.1c.2 0 .4.1.6.2-.8.5-1.5 1.5-1.9 2.9l-2.1.6c.4-1.5 1.3-3.7 3.4-3.7zm3.4 2.1c-.2-.8-.6-1.5-1.1-1.9.1 0 .2 0 .3 0 1 0 1.6 1 1.8 1.9h-1z"/>
-                                <text x="29" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
+                            <svg class="h-6 md:h-7 w-auto" viewBox="0 0 126 34" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M21.2 8.1c-.1-.3-.4-.4-.7-.4h-2.1c-.4-2.2-1.8-4.2-4.1-4.2-.2 0-.4 0-.6.1-.6-.6-1.4-1-2.3-1-2.9 0-4.3 3.4-4.7 5.2l-3.1.9c-.8.2-.9.3-1 1.1L.5 27.1l17.4 3.3 7.6-1.6L21.2 8.1zm-6.1-.4-3.7 1.1c.4-1.5 1.1-2.9 2.5-3.4.5.6.9 1.4 1.2 2.3zm-3.1-3c.3 0 .6.1.9.2-1.1.7-2 2.1-2.5 4.1l-2.6.8c.5-2 1.6-5.1 4.2-5.1zm4.6 3c-.3-1.1-.8-2-1.4-2.7.2 0 .3-.1.5-.1 1.4 0 2.3 1.4 2.6 2.8h-1.7zm-3.3 6.9c-1.4-.4-2.4-.2-3 .5-.5.6-.6 1.6-.1 2.4.5.8 1.4 1.2 2.3 1.6.9.4 1.3.8 1.3 1.4 0 .8-.7 1.4-1.8 1.4-1 0-1.9-.4-2.7-.9l-.8 2.2c.9.6 2.1 1 3.5 1 2.6 0 4.4-1.4 4.4-3.7 0-1.6-.9-2.7-2.6-3.4-1-.4-1.5-.8-1.5-1.4 0-.6.5-1 1.3-1 .8 0 1.5.3 2.1.6l.8-2.1c-.4-.2-1.5-.5-2.2-.6z"/>
+                                <text x="31" y="24.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="22" font-weight="700" font-style="italic" letter-spacing="-0.03em">shopify</text>
                             </svg>
                         </div>
                         <div class="brand-logo-item" aria-label="Amazon">
-                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 112 36" fill="currentColor" aria-hidden="true">
-                                <text x="2" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.04em">amazon</text>
-                                <path d="M12 26.8c16.5 6.4 40.5 6.2 57.5-1.2.9-.4 1.7.5.8 1.2-15.2 9.4-42.6 9.8-58.9 1.4-.8-.4-.2-1.7.6-1.4z"/>
-                                <path d="M67.2 24.1c2.8-.4 5.7-.3 6.5.4.7.6-.1 3.7-1.6 5.9-.5.7-1.2.3-.9-.5.7-1.8 1.4-3.7.9-4.3-.6-.6-3.1-.4-4.8-.1-.9.2-1-.9-.1-1.4z"/>
+                            <svg class="h-7 md:h-8 w-auto" viewBox="0 0 116 38" fill="currentColor" aria-hidden="true">
+                                <text x="4" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.035em">amazon</text>
+                                <path d="M13.5 26.8c17.2 7.5 41.2 7.4 58.6-1.1 1.1-.5 2.1.6 1 1.4-16.2 10.6-43.8 11-60.5 1.8-.9-.5-.2-2.6.9-2.1z"/>
+                                <path d="M68.4 24.4c3.4-.5 7.2-.2 8.2.9.9 1-.3 4.8-2.3 7.3-.6.8-1.5.4-1.1-.5.9-2.2 1.7-4.5 1.1-5.2-.7-.8-3.8-.6-6-.2-1 .2-1.1-2 .1-2.3z"/>
                             </svg>
                         </div>
                     </div>
@@ -779,15 +835,15 @@
             </div>
         </section>
 
-        <!-- Products 2-column Apple bento grid: Resume | Linkedin optimization -->
+        <!-- Products 2-column Apple bento grid: Ats friendly resume | Linkedin optimization (no inner boxes, no offer timer) -->
         <section id="pricing" class="px-0 md:px-3">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
 
-                <!-- Left tile: Resume -->
+                <!-- Left tile: Ats friendly resume -->
                 <article class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
                     <p class="text-[13px] font-medium text-appleLink mb-2">Fresher to 20 years experience</p>
                     <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
-                        Resume
+                        Ats friendly resume
                     </h2>
                     <p class="mt-2.5 text-[15px] sm:text-[16px] text-appleMuted max-w-[380px] leading-snug">
                         Built for professionals looking to showcase their career cleanly and pass automated screening.
@@ -800,47 +856,39 @@
                         <span class="text-[13px] font-medium text-appleLink">60% off</span>
                     </div>
 
-                    <!-- Apple blue pill CTAs -->
-                    <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <!-- Direct floating resume image (no inner box) -->
+                    <div class="mt-8 w-full max-w-[380px] flex items-center justify-center">
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="Ats friendly resume preview" loading="lazy" decoding="async" class="h-[240px] sm:h-[270px] w-auto rounded-[12px] shadow-[0_14px_34px_rgba(0,0,0,0.1)] border border-black/[0.06] object-contain zoomable cursor-zoom-in">
+                    </div>
+
+                    <!-- Direct features list (no inner box) -->
+                    <ul class="mt-8 w-full max-w-[360px] space-y-3 text-[14px] text-appleInk text-left flex-1">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>Ats friendly resume</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>100% human crafted</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>Top ats friendly templates used</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>15+ years of resume writing experience</span>
+                        </li>
+                    </ul>
+
+                    <!-- Bottom Apple blue pill CTAs -->
+                    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
                         <a onclick="fbq('track', 'Lead');" href="https://superprofile.bio/vp/resumeplan?checkout=true" class="btn-apple-primary">
                             Order now
                         </a>
                         <a href="/resumes" class="btn-apple-outline">
                             Learn more
                         </a>
-                    </div>
-
-                    <!-- Product visual preview -->
-                    <div class="mt-8 w-full max-w-[420px] h-[220px] sm:h-[245px] bg-white rounded-[20px] p-4 shadow-[0_6px_24px_rgba(0,0,0,0.05)] border border-black/[0.05] flex items-center justify-center overflow-hidden">
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Resume%200.jpeg" alt="Resume preview" loading="lazy" decoding="async" class="h-full w-auto rounded-[10px] shadow-[0_10px_24px_rgba(0,0,0,0.1)] border border-black/[0.06] object-contain zoomable cursor-zoom-in">
-                    </div>
-
-                    <!-- Clean highlights card -->
-                    <div class="mt-4 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
-                        <ul class="space-y-3.5 text-[14px] text-appleInk">
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Ats friendly resume</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>100% human crafted</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Top ats friendly templates used</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>15+ years of resume writing experience</span>
-                            </li>
-                        </ul>
-
-                        <!-- Subtle offer timer -->
-                        <div class="mt-5 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
-                            <span>Offer ends in</span>
-                            <span class="sale-countdown font-medium text-appleInk tabular-nums">1 hour, 59 min, 59 sec</span>
-                        </div>
                     </div>
                 </article>
 
@@ -861,8 +909,63 @@
                         <span class="text-[13px] font-medium text-appleLink">50% off</span>
                     </div>
 
-                    <!-- Apple blue pill CTAs -->
-                    <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <!-- Direct clean Linkedin profile visual preview -->
+                    <div class="mt-8 w-full max-w-[380px] h-[240px] sm:h-[270px] flex items-center justify-center">
+                        <div class="w-full bg-white rounded-[18px] p-5 shadow-[0_14px_34px_rgba(0,0,0,0.08)] border border-black/[0.05] flex flex-col justify-between text-left h-full">
+                            <div>
+                                <div class="h-12 w-full rounded-[12px] bg-gradient-to-r from-[#0071e3]/15 via-[#0071e3]/8 to-[#f5f5f7] border border-black/[0.04] flex items-center justify-end px-3">
+                                    <span class="text-[11px] font-medium text-appleLink bg-white/90 px-2.5 py-0.5 rounded-full">All-star profile</span>
+                                </div>
+                                <div class="mt-3.5 flex items-center justify-between gap-3">
+                                    <div>
+                                        <p class="text-[14px] font-semibold text-appleInk leading-tight">Recruiter-ready profile</p>
+                                        <p class="text-[12px] text-appleMuted mt-0.5">Searchable headline · Structured summary</p>
+                                    </div>
+                                    <span class="w-8 h-8 rounded-full bg-appleBlue/10 text-appleBlue flex items-center justify-center shrink-0">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
+                                <div class="flex items-center justify-between text-[12px]">
+                                    <span class="text-appleMuted">Keyword strength</span>
+                                    <span class="font-medium text-appleInk">Optimized</span>
+                                </div>
+                                <div class="w-full h-1.5 bg-appleSurface rounded-full overflow-hidden">
+                                    <div class="h-full w-[92%] bg-appleBlue rounded-full"></div>
+                                </div>
+                                <div class="flex items-center gap-2 pt-0.5">
+                                    <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Headline</span>
+                                    <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">About</span>
+                                    <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Skills</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct features list (no inner box) -->
+                    <ul class="mt-8 w-full max-w-[360px] space-y-3 text-[14px] text-appleInk text-left flex-1">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>Complete Linkedin profile rewrite</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>100% human crafted</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>Recruiter-focused headline and keyword strategy</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>15+ years of career branding experience</span>
+                        </li>
+                    </ul>
+
+                    <!-- Bottom Apple blue pill CTAs -->
+                    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
                         <a onclick="fbq('track', 'Lead');" href="https://superprofile.bio/vp/propackage?checkout=true" class="btn-apple-primary">
                             Order now
                         </a>
@@ -870,73 +973,12 @@
                             Learn more
                         </a>
                     </div>
-
-                    <!-- Clean Apple-style Linkedin optimization visual card -->
-                    <div class="mt-8 w-full max-w-[420px] h-[220px] sm:h-[245px] bg-white rounded-[20px] p-5 shadow-[0_6px_24px_rgba(0,0,0,0.05)] border border-black/[0.05] flex flex-col justify-between text-left overflow-hidden">
-                        <div>
-                            <div class="h-12 w-full rounded-[12px] bg-gradient-to-r from-[#0071e3]/15 via-[#0071e3]/8 to-[#f5f5f7] border border-black/[0.04] flex items-center justify-end px-3">
-                                <span class="text-[11px] font-medium text-appleLink bg-white/90 px-2.5 py-0.5 rounded-full">All-star profile</span>
-                            </div>
-                            <div class="mt-3 flex items-center justify-between gap-3">
-                                <div>
-                                    <p class="text-[14px] font-semibold text-appleInk leading-tight">Recruiter-ready profile</p>
-                                    <p class="text-[12px] text-appleMuted mt-0.5">Searchable headline · Structured summary</p>
-                                </div>
-                                <span class="w-8 h-8 rounded-full bg-appleBlue/10 text-appleBlue flex items-center justify-center shrink-0">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                </span>
-                            </div>
-                        </div>
-
-                        <div class="space-y-2.5 pt-3 border-t border-black/[0.06]">
-                            <div class="flex items-center justify-between text-[12px]">
-                                <span class="text-appleMuted">Keyword strength</span>
-                                <span class="font-medium text-appleInk">Optimized</span>
-                            </div>
-                            <div class="w-full h-1.5 bg-appleSurface rounded-full overflow-hidden">
-                                <div class="h-full w-[92%] bg-appleBlue rounded-full"></div>
-                            </div>
-                            <div class="flex items-center gap-2 pt-0.5">
-                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Headline</span>
-                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">About</span>
-                                <span class="text-[11px] text-appleInk bg-appleSurface px-2.5 py-1 rounded-full">Skills</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Clean highlights card -->
-                    <div class="mt-4 w-full max-w-[420px] bg-white rounded-[20px] p-6 text-left shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex-1 flex flex-col justify-between">
-                        <ul class="space-y-3.5 text-[14px] text-appleInk">
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Complete Linkedin profile rewrite</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>100% human crafted</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Recruiter-focused headline and keyword strategy</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>15+ years of career branding experience</span>
-                            </li>
-                        </ul>
-
-                        <!-- Subtle offer timer -->
-                        <div class="mt-5 pt-3.5 border-t border-black/[0.06] flex items-center justify-between text-[12px] text-appleMuted">
-                            <span>Offer ends in</span>
-                            <span class="sale-countdown font-medium text-appleInk tabular-nums">1 hour, 59 min, 59 sec</span>
-                        </div>
-                    </div>
                 </article>
 
             </div>
         </section>
 
-        <!-- Real results section (Clients voice filling button + Choose a plan + 5 authentic reviews) -->
+        <!-- Real results section (Single-line buttons on mobile, compact Clients voice without timer, swipeable review cards) -->
         <section id="results" class="bg-appleSurface py-14 md:py-20 px-6 overflow-hidden reveal">
             <div class="max-w-[980px] mx-auto">
                 <div class="max-w-[700px] mx-auto text-center">
@@ -947,24 +989,23 @@
                         See and hear what our clients say after landing interviews.
                     </p>
 
-                    <div class="mt-6 flex flex-wrap items-center justify-center gap-3.5">
-                        <!-- Clients voice button: smoothly fills blue left-to-right as voice plays -->
+                    <!-- Single-line buttons on mobile & desktop -->
+                    <div class="mt-6 flex flex-nowrap items-center justify-center gap-2.5 sm:gap-3.5">
+                        <!-- Compact Clients voice button (fills smoothly without time text) -->
                         <button id="clientsVoiceBtn" type="button" class="voice-fill-btn" aria-label="Play clients voice">
                             <span class="voice-fill-base">
                                 <svg class="cv-play w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                                 <svg class="cv-pause w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
                                 <span>Clients voice</span>
-                                <span class="cv-time text-[12px] opacity-80 tabular-nums hidden">0:00</span>
                             </span>
                             <span class="voice-fill-overlay" aria-hidden="true">
                                 <svg class="cv-play-ov w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                                 <svg class="cv-pause-ov w-3.5 h-3.5 fill-current shrink-0 hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
                                 <span>Clients voice</span>
-                                <span class="cv-time-ov text-[12px] opacity-90 tabular-nums hidden">0:00</span>
                             </span>
                         </button>
 
-                        <a href="#pricing" class="btn-apple-primary">
+                        <a href="#pricing" class="btn-apple-primary results-plan-btn">
                             Choose a plan
                         </a>
                     </div>
@@ -974,56 +1015,68 @@
                     </audio>
                 </div>
 
-                <!-- 5 natural human client reviews (no quotes, no price, no avatars) -->
-                <div id="reviews" class="mt-12 flex flex-wrap justify-center gap-4">
-                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            I barely heard back from recruiters for almost six months. After Squarelay rebuilt my resume from scratch, my experience finally read with clarity and impact. Within the first week I had interview invites from three product teams.
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
-                            <p class="text-[12px] text-appleMuted mt-1">Software engineer · Mumbai, MH</p>
+                <!-- 5 swipeable horizontal review cards -->
+                <div id="reviews" class="mt-12">
+                    <div id="reviewsTrack" class="reviews-scroller">
+                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[15px] text-appleInk leading-relaxed">
+                                I barely heard back from recruiters for almost six months. After Squarelay rebuilt my resume from scratch, my experience finally read with clarity and impact. Within the first week I had interview invites from three product teams.
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Rohan Sharma</p>
+                                <p class="text-[12px] text-appleMuted mt-1">Software engineer · Mumbai, MH</p>
+                            </div>
+                        </div>
+
+                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[15px] text-appleInk leading-relaxed">
+                                Working with their writers felt completely different from automated tools. They took the time to understand my actual projects and turned scattered bullet points into a sharp, executive-ready story that hiring managers immediately respected.
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Ananya Patel</p>
+                                <p class="text-[12px] text-appleMuted mt-1">Product designer · Vadodara, GJ</p>
+                            </div>
+                        </div>
+
+                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[15px] text-appleInk leading-relaxed">
+                                Shortlisted at Microsoft within ten days of updating my profile. The keyword alignment felt completely natural and effortless to read, and my recruiter even complimented how well structured the resume was during the screening round.
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Sana Malik</p>
+                                <p class="text-[12px] text-appleMuted mt-1">Data analyst · Bengaluru, KA</p>
+                            </div>
+                        </div>
+
+                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[15px] text-appleInk leading-relaxed">
+                                Switching industries after eight years felt intimidating until I handed my background over to Squarelay. They reframed my leadership achievements cleanly, and I started getting direct recruiter messages on Linkedin within days.
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Vikram Deshmukh</p>
+                                <p class="text-[12px] text-appleMuted mt-1">Operations manager · Hyderabad, TS</p>
+                            </div>
+                        </div>
+
+                        <div class="review-card bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
+                            <p class="text-[15px] text-appleInk leading-relaxed">
+                                Hands down the most thoughtful career service I have used. Every line had a clear purpose, zero fluff, and a modern visual flow that stood out across competitive tech applications right away.
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-black/[0.06]">
+                                <p class="text-[14px] font-semibold text-appleInk leading-tight">Meera Nair</p>
+                                <p class="text-[12px] text-appleMuted mt-1">Senior product manager · San Jose, California</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            Working with their writers felt completely different from automated tools. They took the time to understand my actual projects and turned scattered bullet points into a sharp, executive-ready story that hiring managers immediately respected.
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Ananya Patel</p>
-                            <p class="text-[12px] text-appleMuted mt-1">Product designer · Vadodara, GJ</p>
-                        </div>
-                    </div>
-
-                    <div class="w-full md:w-[calc(33.333%-11px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            Shortlisted at Microsoft within ten days of updating my profile. The keyword alignment felt completely natural and effortless to read, and my recruiter even complimented how well structured the resume was during the screening round.
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Sana Malik</p>
-                            <p class="text-[12px] text-appleMuted mt-1">Data analyst · Bengaluru, KA</p>
-                        </div>
-                    </div>
-
-                    <div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(38%-8px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            Switching industries after eight years felt intimidating until I handed my background over to Squarelay. They reframed my leadership achievements cleanly, and I started getting direct recruiter messages on Linkedin within days.
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Vikram Deshmukh</p>
-                            <p class="text-[12px] text-appleMuted mt-1">Operations manager · Hyderabad, TS</p>
-                        </div>
-                    </div>
-
-                    <div class="w-full md:w-[calc(50%-8px)] lg:w-[calc(38%-8px)] bg-white rounded-[20px] p-7 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04] flex flex-col justify-between text-left">
-                        <p class="text-[15px] text-appleInk leading-relaxed">
-                            Hands down the most thoughtful career service I have used. Every line had a clear purpose, zero fluff, and a modern visual flow that stood out across competitive tech applications right away.
-                        </p>
-                        <div class="mt-6 pt-4 border-t border-black/[0.06]">
-                            <p class="text-[14px] font-semibold text-appleInk leading-tight">Meera Nair</p>
-                            <p class="text-[12px] text-appleMuted mt-1">Senior product manager · San Jose, California</p>
-                        </div>
+                    <!-- Subtle Apple-style navigation controls for desktop & touch cue -->
+                    <div class="mt-4 flex items-center justify-end gap-2">
+                        <button id="revPrev" type="button" aria-label="Previous review" class="w-9 h-9 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <button id="revNext" type="button" aria-label="Next review" class="w-9 h-9 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -1073,7 +1126,7 @@
                     </div>
                 </div>
 
-                <!-- Right tile: Two paths -->
+                <!-- Right tile: Two paths (Order now button before Explore products link) -->
                 <div class="bg-appleSurface px-6 sm:px-10 py-14 md:py-16 flex flex-col items-center text-center reveal">
                     <h2 class="text-[28px] sm:text-[34px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
                         Two paths
@@ -1097,7 +1150,10 @@
                         </div>
                     </div>
 
-                    <div class="mt-8">
+                    <div class="mt-8 flex flex-wrap items-center justify-center gap-5">
+                        <a href="#pricing" class="btn-apple-primary">
+                            Order now
+                        </a>
                         <a href="/products" class="inline-flex items-center gap-1.5 text-[15px] font-normal text-appleLink underline underline-offset-4 decoration-appleLink/70 hover:decoration-appleLink hover:opacity-80 transition-opacity">
                             <span>Explore products</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
@@ -1138,7 +1194,7 @@
                         <div class="faq-panel">
                             <div>
                                 <p class="pb-5 text-[15px] text-appleMuted leading-relaxed">
-                                    Delivery depends on the project type and complexity, and every order includes 1 free revision.
+                                    Delivery depends upon project type and complexity, and every order includes free revisions depending on the plan.
                                 </p>
                             </div>
                         </div>
@@ -1210,18 +1266,15 @@
         <div class="max-w-[980px] mx-auto px-6 pt-10 pb-10">
             <!-- Corporate footnote bar -->
             <div class="pb-6 border-b border-black/10 space-y-2.5">
-                <p>By ordering, you accept and agree to all Squarelay policies. Delivery depends upon project type and complexity, and every order includes 1 free revision.</p>
-                <p>Need help choosing a plan? <a href="https://wa.me/919517369969?text=Hi%20Squarelay,%20I%20have%20a%20query." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a></p>
+                <p>Your order is handled according to Squarelay's policies. Delivery depends upon project type and complexity, and every order includes free revisions depending on the plan.</p>
+                <p>Need help choosing a plan? <a href="/Whatsapp" class="text-appleLink hover:underline">Chat on Whatsapp ›</a></p>
                 <p>Need help or facing difficulties? Visit our <a href="/support" class="text-appleLink hover:underline">Help center ›</a></p>
-                <p>All resumes, Linkedin profiles, and career products are crafted individually by human specialists based on the details and career objectives shared by each client.</p>
-                <p>Organization names and brand marks displayed on this website represent companies where past clients have received interview calls or roles and do not imply official affiliation or endorsement.</p>
-                <p>Service availability, promotional pricing, and package features may be updated without prior notice and remain subject to Squarelay published policies.</p>
             </div>
 
-            <!-- Footer navigation columns (no bottom divider line above copyright) -->
-            <div class="py-9 grid grid-cols-2 md:grid-cols-5 gap-8">
+            <!-- Footer navigation columns (Single left-aligned column on mobile, 5 columns on laptop/desktop) -->
+            <div class="py-9 grid grid-cols-1 md:grid-cols-5 gap-8 text-left">
                 <!-- Slightly larger footer logo only -->
-                <div class="col-span-2 md:col-span-1">
+                <div>
                     <a href="#" class="inline-block h-7 md:h-8" aria-label="Squarelay home">
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/file/Blacklogo.png" alt="Squarelay" loading="lazy" decoding="async" class="h-full w-auto object-contain">
                     </a>
@@ -1232,9 +1285,9 @@
                     <h3 class="text-appleInk font-semibold mb-3">Products</h3>
                     <ul class="space-y-2">
                         <li><a href="/resumes" class="hover:text-appleInk hover:underline">Resume building</a></li>
-                        <li><a href="/linkedin-optimization" class="hover:text-appleInk hover:underline">Linkedin optimization</a></li>
-                        <li><a href="/profile-optimization" class="hover:text-appleInk hover:underline">Profile optimization</a></li>
-                        <li><a href="/portfolio-website" class="hover:text-appleInk hover:underline">Portfolio website</a></li>
+                        <li><a href="/profile-building" class="hover:text-appleInk hover:underline">Profile building</a></li>
+                        <li><a href="/portfolio-building" class="hover:text-appleInk hover:underline">Portfolio building</a></li>
+                        <li><a href="/website-building" class="hover:text-appleInk hover:underline">Website building</a></li>
                     </ul>
                 </div>
 
@@ -1255,6 +1308,7 @@
                     <ul class="space-y-2">
                         <li><a href="/company-info" class="hover:text-appleInk hover:underline">Company info</a></li>
                         <li><a href="/who-we-are" class="hover:text-appleInk hover:underline">Who we are</a></li>
+                        <li><a href="/contact-us" class="hover:text-appleInk hover:underline">Contact us</a></li>
                         <li>
                             <a href="/careers" class="inline-flex items-center gap-1 hover:text-appleInk hover:underline">
                                 <span>Careers</span>
@@ -1265,7 +1319,7 @@
                 </div>
 
                 <!-- Standalone Help center & For business links -->
-                <div class="col-span-2 md:col-span-1 flex flex-col space-y-3">
+                <div class="flex flex-col space-y-3">
                     <a href="/support" class="inline-flex items-center gap-1 text-appleInk font-semibold hover:text-appleLink transition-colors w-max">
                         <span>Help center</span>
                         <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
@@ -1278,7 +1332,7 @@
             </div>
 
             <!-- Bottom copyright & legal bar (no top border line, no India) -->
-            <div class="pt-2 space-y-2 text-[12px] text-appleMuted">
+            <div class="pt-2 space-y-2 text-[12px] text-appleMuted text-left">
                 <p>Copyright © 2026 Squarelay. All rights reserved.</p>
                 <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                     <a href="/terms-of-service" class="hover:text-appleInk hover:underline">Terms of service</a>
@@ -1302,13 +1356,29 @@
     </div>
 
     <script>
-        // Mobile 2-line menu controller
+        // Dismissible top announcement bar
+        const topAnnouncement = document.getElementById('topAnnouncement');
+        const closeAnnouncement = document.getElementById('closeAnnouncement');
+        if (closeAnnouncement && topAnnouncement) {
+            closeAnnouncement.addEventListener('click', () => {
+                topAnnouncement.style.display = 'none';
+            });
+        }
+
+        // Mobile 2-line menu controller (hides header logo when menu is open)
         const menuBtn = document.getElementById('menuBtn');
         const mobileSheet = document.getElementById('mobileSheet');
+        const headerLogo = document.getElementById('headerLogo');
+        const siteHeader = document.getElementById('siteHeader');
 
         function setMenuState(open) {
             menuBtn.classList.toggle('is-open', open);
             mobileSheet.classList.toggle('is-open', open);
+            if (siteHeader) siteHeader.classList.toggle('menu-open', open);
+            if (headerLogo) {
+                headerLogo.style.opacity = open ? '0' : '1';
+                headerLogo.style.pointerEvents = open ? 'none' : 'auto';
+            }
             menuBtn.setAttribute('aria-expanded', String(open));
             document.body.style.overflow = open ? 'hidden' : '';
         }
@@ -1331,6 +1401,23 @@
                 setTimeout(() => item.classList.remove('is-touched'), 600);
             }, { passive: true });
         });
+
+        // Horizontal review cards navigation buttons
+        const reviewsTrack = document.getElementById('reviewsTrack');
+        const revPrev = document.getElementById('revPrev');
+        const revNext = document.getElementById('revNext');
+        if (reviewsTrack && revPrev && revNext) {
+            const getScrollStep = () => {
+                const card = reviewsTrack.querySelector('.review-card');
+                return card ? card.offsetWidth + 16 : 340;
+            };
+            revPrev.addEventListener('click', () => {
+                reviewsTrack.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
+            });
+            revNext.addEventListener('click', () => {
+                reviewsTrack.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
+            });
+        }
 
         // Smooth intersection reveal
         const revealEls = document.querySelectorAll('.reveal');
@@ -1383,67 +1470,17 @@
             }
         });
 
-        // Persistent sale timer (1 hour, 59 min, 59 sec cycle per device)
-        (function initSaleTimer() {
-            const key = 'squarelay_offer_end_v2';
-            const cycleMs = ((1 * 3600) + (59 * 60) + 59) * 1000;
-            const els = document.querySelectorAll('.sale-countdown');
-            if (!els.length) return;
-
-            let endTs = null;
-            try {
-                const saved = parseInt(localStorage.getItem(key), 10);
-                if (!isNaN(saved) && saved > Date.now()) endTs = saved;
-            } catch (e) {}
-
-            if (!endTs) {
-                endTs = Date.now() + cycleMs;
-                try { localStorage.setItem(key, String(endTs)); } catch (e) {}
-            }
-
-            const pad = (n) => (n < 10 ? '0' + n : String(n));
-
-            function tick() {
-                let left = endTs - Date.now();
-                if (left <= 0) {
-                    endTs = Date.now() + cycleMs;
-                    try { localStorage.setItem(key, String(endTs)); } catch (e) {}
-                    left = cycleMs;
-                }
-                const totalSec = Math.ceil(left / 1000);
-                const h = Math.floor(totalSec / 3600);
-                const m = Math.floor((totalSec % 3600) / 60);
-                const s = totalSec % 60;
-                const text = `${h} ${h === 1 ? 'hour' : 'hours'}, ${pad(m)} min, ${pad(s)} sec`;
-                els.forEach(el => { if (el.textContent !== text) el.textContent = text; });
-            }
-
-            tick();
-            setInterval(tick, 1000);
-        })();
-
-        // Interactive filling Clients voice pill player
+        // Compact interactive filling Clients voice pill player (no running time)
         const audio = document.getElementById('clientVoiceAudio');
         const clientsVoiceBtn = document.getElementById('clientsVoiceBtn');
-
-        function formatSec(sec) {
-            if (isNaN(sec)) return '0:00';
-            const m = Math.floor(sec / 60);
-            const s = Math.floor(sec % 60);
-            return `${m}:${s < 10 ? '0' : ''}${s}`;
-        }
 
         function setVoicePlayingUI(playing) {
             if (!clientsVoiceBtn) return;
             const playIcons = clientsVoiceBtn.querySelectorAll('.cv-play, .cv-play-ov');
             const pauseIcons = clientsVoiceBtn.querySelectorAll('.cv-pause, .cv-pause-ov');
-            const timeEls = clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov');
 
             playIcons.forEach(el => el.classList.toggle('hidden', playing));
             pauseIcons.forEach(el => el.classList.toggle('hidden', !playing));
-            if (playing) {
-                timeEls.forEach(el => el.classList.remove('hidden'));
-            }
         }
 
         if (clientsVoiceBtn && audio) {
@@ -1469,22 +1506,13 @@
             audio.addEventListener('timeupdate', () => {
                 if (!audio.duration) return;
                 const pct = Math.min(100, Math.max(4, (audio.currentTime / audio.duration) * 100));
-                const str = formatSec(audio.currentTime);
                 clientsVoiceBtn.style.setProperty('--fill-pct', pct.toFixed(2) + '%');
-                clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov').forEach(el => {
-                    el.classList.remove('hidden');
-                    el.textContent = str;
-                });
             });
 
             audio.addEventListener('ended', () => {
                 audio.currentTime = 0;
                 setVoicePlayingUI(false);
                 clientsVoiceBtn.style.setProperty('--fill-pct', '0%');
-                clientsVoiceBtn.querySelectorAll('.cv-time, .cv-time-ov').forEach(el => {
-                    el.textContent = '0:00';
-                    el.classList.add('hidden');
-                });
             });
         }
     </script>
