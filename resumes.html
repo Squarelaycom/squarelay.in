@@ -151,6 +151,7 @@
         .mobile-banner-slide {
             flex: 0 0 100%;
             width: 100%;
+            position: relative;
         }
         .mobile-banner-img {
             width: 100%;
@@ -164,11 +165,23 @@
             -webkit-user-drag: none;
         }
 
-        /* Desktop 4-sample compact gallery */
-        .sample-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+        /* Desktop swipeable resume showcase (starts with ATS, includes Non ATS at the end) */
+        .desktop-samples-scroller {
+            display: flex;
             gap: 18px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 4px 2px 10px;
+        }
+        .desktop-samples-scroller::-webkit-scrollbar {
+            display: none;
+        }
+        .desktop-sample-card {
+            flex: 0 0 calc(25% - 13.5px);
+            scroll-snap-align: start;
+            position: relative;
         }
         .sample-img {
             width: 100%;
@@ -182,45 +195,173 @@
             pointer-events: none;
         }
 
-        /* Plan selector pills */
-        .plan-pill {
+        /* ATS & Non ATS corner pill tags */
+        .tag-ats {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 10;
             display: inline-flex;
             align-items: center;
-            justify-content: center;
+            padding: 4px 11px;
             border-radius: 980px;
-            padding: 9px 18px;
-            font-size: 14px;
-            font-weight: 400;
+            background-color: rgba(29, 29, 31, 0.82);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 500;
             line-height: 1.2;
-            letter-spacing: -0.01em;
-            background-color: #ffffff;
-            color: #1d1d1f;
-            border: 1px solid rgba(0, 0, 0, 0.12);
-            cursor: pointer;
-            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
-            white-space: nowrap;
+            pointer-events: none;
         }
-        .plan-pill:hover {
-            border-color: #0071e3;
-            color: #0066cc;
-        }
-        .plan-pill:active {
-            transform: scale(0.98);
-        }
-        .plan-pill.is-active {
+        .tag-nonats {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 11px;
+            border-radius: 980px;
             background-color: #0071e3;
             color: #ffffff;
-            border-color: #0071e3;
+            font-size: 11px;
             font-weight: 500;
+            line-height: 1.2;
+            box-shadow: 0 2px 8px rgba(0, 113, 227, 0.25);
+            pointer-events: none;
         }
 
-        /* Plan card */
+        /* Single segmented pill bar (all 4 plans in 1 single line on mobile & desktop) */
+        .plan-segment-bar {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            align-items: center;
+            background-color: #e8e8ed;
+            border-radius: 980px;
+            padding: 4px;
+            max-width: 460px;
+            width: 100%;
+            margin: 0 auto 24px;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: pan-y;
+        }
+        .plan-segment-thumb {
+            position: absolute;
+            top: 4px;
+            bottom: 4px;
+            left: 4px;
+            width: calc((100% - 8px) / 4);
+            border-radius: 980px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease, box-shadow 0.28s ease;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .plan-segment-btn {
+            position: relative;
+            z-index: 2;
+            border: 0;
+            background: transparent;
+            padding: 9px 4px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #6e6e73;
+            border-radius: 980px;
+            cursor: pointer;
+            transition: color 0.22s ease;
+            white-space: nowrap;
+            text-align: center;
+        }
+        @media (min-width: 640px) {
+            .plan-segment-btn {
+                padding: 10px 8px;
+                font-size: 14px;
+            }
+        }
+        .plan-segment-btn.is-active {
+            color: #1d1d1f;
+        }
+
+        /* Subtle per-plan luxury tints (Pro: clean white, Ultra: very light gold, Super: very light purple, Elite: very light pink) */
+        .plan-segment-bar[data-active="pro"] .plan-segment-thumb {
+            background-color: #ffffff;
+        }
+        .plan-segment-bar[data-active="ultra"] .plan-segment-thumb {
+            background-color: #fcf4dc;
+        }
+        .plan-segment-bar[data-active="super"] .plan-segment-thumb {
+            background-color: #f3ecff;
+        }
+        .plan-segment-bar[data-active="elite"] .plan-segment-thumb {
+            background-color: #fcecf3;
+        }
+
+        /* Plan card with matching ultra-subtle tints */
         .config-card {
             background-color: #ffffff;
             border: 1px solid rgba(0, 0, 0, 0.08);
             border-radius: 20px;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
-            transition: border-color 0.22s ease, box-shadow 0.22s ease;
+            transition: background-color 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+        }
+        .config-card[data-theme="pro"] {
+            background-color: #ffffff;
+            border-color: rgba(0, 0, 0, 0.08);
+        }
+        .config-card[data-theme="ultra"] {
+            background-color: #fffdf6;
+            border-color: rgba(196, 154, 52, 0.26);
+            box-shadow: 0 8px 30px rgba(196, 154, 52, 0.07);
+        }
+        .config-card[data-theme="super"] {
+            background-color: #fcfaff;
+            border-color: rgba(139, 92, 246, 0.22);
+            box-shadow: 0 8px 30px rgba(139, 92, 246, 0.07);
+        }
+        .config-card[data-theme="elite"] {
+            background-color: #fff9fb;
+            border-color: rgba(236, 72, 153, 0.22);
+            box-shadow: 0 8px 30px rgba(236, 72, 153, 0.07);
+        }
+
+        /* ATS showcase scroller below plans */
+        .ats-showcase-scroller {
+            display: flex;
+            gap: 14px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding: 4px 2px 10px;
+        }
+        .ats-showcase-scroller::-webkit-scrollbar {
+            display: none;
+        }
+        .ats-showcase-item {
+            flex: 0 0 70%;
+            scroll-snap-align: center;
+            position: relative;
+        }
+        @media (min-width: 640px) {
+            .ats-showcase-item {
+                flex: 0 0 42%;
+            }
+        }
+        @media (min-width: 768px) {
+            .ats-showcase-scroller {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 16px;
+                overflow: visible;
+                padding: 0;
+            }
+            .ats-showcase-item {
+                flex: unset;
+            }
         }
 
         /* Compact interactive filling Clients voice pill button */
@@ -340,7 +481,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            .mobile-banner-track { transition: none; }
+            .mobile-banner-track, .plan-segment-thumb { transition: none; }
             .reveal { opacity: 1; transform: none; transition: none; }
         }
     </style>
@@ -353,11 +494,11 @@
     <!-- Main Apple modular page stack -->
     <main class="space-y-3 bg-white">
 
-        <!-- Hero module + Mobile templates / Desktop 4 resume samples -->
+        <!-- Hero module: Choose plan + ATS / Non ATS tagged resumes (always starts with ATS) -->
         <section class="bg-appleSurface pt-12 md:pt-16 pb-12 md:pb-16 overflow-hidden">
             <div class="max-w-[820px] mx-auto px-6 text-center">
                 <h1 class="text-[33px] sm:text-[45px] md:text-[52px] font-bold tracking-[-0.03em] leading-[1.08] text-appleInk">
-                    ATS friendly resume
+                    Choose plan
                 </h1>
                 <p class="mt-3 text-[16px] sm:text-[19px] md:text-[21px] font-normal tracking-[-0.012em] leading-[1.32] text-appleInk/85 max-w-[600px] mx-auto">
                     Crafted by resume experts with 15+ years of experience.
@@ -368,79 +509,106 @@
                 </p>
             </div>
 
-            <!-- Mobile full-bleed templates slider -->
+            <!-- Mobile full-bleed templates slider (starts with ATS, includes Non ATS at the end, tagged ATS / Non ATS) -->
             <div class="mt-10 block md:hidden w-full">
                 <div id="mobileBannerViewport" class="mobile-banner-viewport">
                     <div id="mobileBannerTrack" class="mobile-banner-track">
                         <div class="mobile-banner-slide">
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="Resume template 1" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="ATS resume sample 1" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                         <div class="mobile-banner-slide">
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/2.webp" alt="Resume template 2" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/2.webp" alt="ATS resume sample 2" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                         <div class="mobile-banner-slide">
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/3.webp" alt="Resume template 3" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/3.webp" alt="ATS resume sample 3" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                         <div class="mobile-banner-slide">
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/4.webp" alt="Resume template 4" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/4.webp" alt="ATS resume sample 4" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                         <div class="mobile-banner-slide">
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/5.webp" alt="Resume template 5" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/5.webp" alt="ATS resume sample 5" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <span class="tag-nonats">Non ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMOnonats1.jpeg" alt="Non ATS resume sample 1" loading="lazy" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <span class="tag-nonats">Non ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMOnonats2.jpeg" alt="Non ATS resume sample 2" loading="lazy" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                         <!-- Clone of slide 1 for seamless continuous auto-swipe -->
                         <div class="mobile-banner-slide" aria-hidden="true">
+                            <span class="tag-ats">ATS</span>
                             <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="" loading="lazy" decoding="async" draggable="false" class="mobile-banner-img">
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Desktop 4 clean resume samples -->
+            <!-- Desktop resume samples (starts with ATS, includes Non ATS at the end, tagged ATS / Non ATS) -->
             <div class="mt-12 hidden md:block max-w-[980px] mx-auto px-6">
-                <div class="sample-grid" aria-label="Resume samples">
-                    <div>
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 1" loading="eager" decoding="async" draggable="false" class="sample-img">
+                <div id="desktopSamplesTrack" class="desktop-samples-scroller" aria-label="Resume samples">
+                    <div class="desktop-sample-card">
+                        <span class="tag-ats">ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="ATS resume sample 1" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div>
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 2" loading="eager" decoding="async" draggable="false" class="sample-img">
+                    <div class="desktop-sample-card">
+                        <span class="tag-ats">ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="ATS resume sample 2" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div>
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 3" loading="eager" decoding="async" draggable="false" class="sample-img">
+                    <div class="desktop-sample-card">
+                        <span class="tag-ats">ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="ATS resume sample 3" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div>
-                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                    <div class="desktop-sample-card">
+                        <span class="tag-ats">ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="ATS resume sample 4" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
+                    <div class="desktop-sample-card">
+                        <span class="tag-nonats">Non ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMOnonats1.jpeg" alt="Non ATS resume sample 1" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                    </div>
+                    <div class="desktop-sample-card">
+                        <span class="tag-nonats">Non ATS</span>
+                        <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMOnonats2.jpeg" alt="Non ATS resume sample 2" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                    </div>
+                </div>
+                <div class="mt-3 flex items-center justify-end gap-2">
+                    <button id="samplePrev" type="button" aria-label="Previous sample" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button id="sampleNext" type="button" aria-label="Next sample" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+                    </button>
                 </div>
             </div>
         </section>
 
-        <!-- Plan selector pills & single order card -->
-        <section id="order-builder" class="bg-appleSurface py-14 md:py-20 px-5 sm:px-6 reveal">
+        <!-- Single segmented pill switcher & active plan card (no Choose your plan heading) -->
+        <section id="order-builder" class="bg-appleSurface py-12 md:py-16 px-5 sm:px-6 reveal">
             <div class="max-w-[740px] mx-auto">
-                <div class="text-center mb-8">
-                    <h2 class="text-[28px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
-                        Choose your plan
-                    </h2>
-                    <p class="mt-2.5 text-[15px] sm:text-[17px] text-appleMuted">
-                        Select the plan that matches your career stage and goals.
-                    </p>
-                </div>
 
-                <!-- Plan switcher pills -->
-                <div class="flex flex-wrap items-center justify-center gap-2.5 mb-7" role="tablist" aria-label="Resume plans">
-                    <button type="button" class="plan-pill is-active" data-plan="pro" role="tab" aria-selected="true">Pro plan</button>
-                    <button type="button" class="plan-pill" data-plan="ultra" role="tab" aria-selected="false">Ultra plan</button>
-                    <button type="button" class="plan-pill" data-plan="super" role="tab" aria-selected="false">Super plan</button>
-                    <button type="button" class="plan-pill" data-plan="elite" role="tab" aria-selected="false">Elite plan</button>
+                <!-- Single 1-line pill bar for Pro, Ultra, Super, Elite (click or swipe back & forth) -->
+                <div id="planSegmentBar" class="plan-segment-bar" data-active="pro" role="tablist" aria-label="Resume plans">
+                    <span id="planSegmentThumb" class="plan-segment-thumb" aria-hidden="true"></span>
+                    <button type="button" class="plan-segment-btn is-active" data-plan="pro" data-index="0" role="tab" aria-selected="true">Pro</button>
+                    <button type="button" class="plan-segment-btn" data-plan="ultra" data-index="1" role="tab" aria-selected="false">Ultra</button>
+                    <button type="button" class="plan-segment-btn" data-plan="super" data-index="2" role="tab" aria-selected="false">Super</button>
+                    <button type="button" class="plan-segment-btn" data-plan="elite" data-index="3" role="tab" aria-selected="false">Elite</button>
                 </div>
 
                 <!-- Active Plan Box -->
-                <div class="config-card p-6 sm:p-8 text-left">
+                <div id="planCard" class="config-card p-6 sm:p-8 text-left" data-theme="pro">
                     <div>
                         <p id="planTag" class="text-[12px] font-medium text-appleLink mb-1.5">ATS friendly resume</p>
-                        <h3 id="planTitle" class="text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] text-appleInk">
+                        <h2 id="planTitle" class="text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] text-appleInk">
                             Pro plan
-                        </h3>
+                        </h2>
                         <p id="planDesc" class="mt-1.5 text-[14px] sm:text-[15px] text-appleMuted leading-relaxed">
                             Tailored from scratch by senior specialists with 15+ years of experience using top ATS-friendly layouts.
                         </p>
@@ -466,13 +634,13 @@
                         </li>
                     </ul>
 
-                    <!-- Bottom Row: Price on Left, Order now button on Right -->
+                    <!-- Bottom Row: Compact Price on Left, Order now button on Right -->
                     <div class="mt-7 pt-5 border-t border-black/[0.08] flex items-center justify-between gap-4">
                         <div>
-                            <p id="planPrice" class="text-[28px] sm:text-[32px] font-semibold tracking-[-0.03em] text-appleInk tabular-nums leading-none">₹599</p>
-                            <p id="planMrp" class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹1,199</span> · Save ₹600</p>
+                            <p id="planPrice" class="text-[20px] sm:text-[22px] font-semibold tracking-[-0.02em] text-appleInk tabular-nums leading-none">₹599</p>
+                            <p id="planMrp" class="text-[11px] text-appleMuted mt-1">MRP <span class="line-through">₹1,199</span> · Save ₹600</p>
                         </div>
-                        <a id="planOrderBtn" href="https://cashfree.com/pro" class="btn-apple-primary px-6 py-3 text-[15px] shrink-0">
+                        <a id="planOrderBtn" href="https://cashfree.com/pro" class="btn-apple-primary px-6 py-2.5 text-[14px] sm:text-[15px] shrink-0">
                             Order now
                         </a>
                     </div>
@@ -484,8 +652,80 @@
                         By ordering, you accept our <a href="/policies" class="text-appleLink hover:underline">policies</a> and your order is handled according to our <a href="/policies" class="text-appleLink hover:underline">policies</a>.
                     </p>
                     <p>
-                        Need help choosing a plan? <a id="planHelpWhatsapp" href="https://wa.me/919517369969?text=Hi%20Squarelay%2C%20I%20am%20on%20the%20Resume%20page%20(Pro%20plan)%20and%20need%20help%20choosing%20a%20plan." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a>
+                        Need help choosing a plan? <a id="planHelpWhatsapp" href="https://wa.me/919517369969?text=Hi%20Squarelay%2C%20I%20came%20from%20squarelay.in%2Fresume%20(Pro%20plan)%20and%20need%20help%20choosing%20a%20plan." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a>
                     </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATS resumes showcase & benefits section (Resume ke fayade) -->
+        <section id="ats-benefits" class="bg-appleSurface py-14 md:py-20 px-5 sm:px-6 overflow-hidden reveal">
+            <div class="max-w-[980px] mx-auto">
+                <div class="max-w-[680px] mx-auto text-center">
+                    <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
+                        Why an ATS friendly resume matters
+                    </h2>
+                    <p class="mt-2.5 text-[15px] sm:text-[18px] text-appleMuted leading-snug">
+                        Clean architecture designed to clear automated screening and stand out in seconds when a recruiter opens your profile.
+                    </p>
+                </div>
+
+                <!-- ATS Resume Samples Strip -->
+                <div class="mt-10">
+                    <div class="ats-showcase-scroller" aria-label="ATS resume previews">
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="ATS resume layout 1" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="ATS resume layout 2" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="ATS resume layout 3" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="ATS resume layout 4" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-center text-[11px] text-appleMuted md:hidden">Swipe to view ATS resumes</p>
+                </div>
+
+                <!-- Resume benefits grid -->
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+                    <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
+                        <span class="text-[13px] font-semibold text-appleLink tabular-nums">01</span>
+                        <h3 class="mt-2.5 text-[15px] font-semibold text-appleInk">Passes automated filters</h3>
+                        <p class="mt-1.5 text-[13px] text-appleMuted leading-relaxed">
+                            Proper section hierarchy and clean typography ensure hiring software parses every skill and role without dropping data.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
+                        <span class="text-[13px] font-semibold text-appleLink tabular-nums">02</span>
+                        <h3 class="mt-2.5 text-[15px] font-semibold text-appleInk">Role-matched keywords</h3>
+                        <p class="mt-1.5 text-[13px] text-appleMuted leading-relaxed">
+                            Strategic industry terms woven naturally into your achievements so your resume ranks higher in recruiter searches.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
+                        <span class="text-[13px] font-semibold text-appleLink tabular-nums">03</span>
+                        <h3 class="mt-2.5 text-[15px] font-semibold text-appleInk">Built for 6-second scans</h3>
+                        <p class="mt-1.5 text-[13px] text-appleMuted leading-relaxed">
+                            Impact-first bullet points and balanced whitespace let hiring managers grasp your value immediately on first glance.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
+                        <span class="text-[13px] font-semibold text-appleLink tabular-nums">04</span>
+                        <h3 class="mt-2.5 text-[15px] font-semibold text-appleInk">Higher interview call rate</h3>
+                        <p class="mt-1.5 text-[13px] text-appleMuted leading-relaxed">
+                            Replaces vague job duties with measurable results that earn real shortlists across top startups and global enterprises.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -730,15 +970,16 @@
     <div id="sl-footer"></div>
 
     <script>
-        // Mobile full-bleed auto-swipe & touch-swipe template banner (random start, 7.5s interval)
+        // Mobile full-bleed auto-swipe & touch-swipe template banner (always starts on ATS slide, includes Non ATS at the end)
         (function initMobileBannerSlider() {
             const viewport = document.getElementById('mobileBannerViewport');
             const track = document.getElementById('mobileBannerTrack');
             if (!viewport || !track) return;
 
-            const realCount = 5;
+            const atsCount = 5;
+            const realCount = 7;
             const slideIntervalMs = 7500;
-            let currentIndex = Math.floor(Math.random() * realCount);
+            let currentIndex = Math.floor(Math.random() * atsCount);
             let timerId = null;
 
             function setTrackPosition(index, animate) {
@@ -838,8 +1079,24 @@
             startAutoTimer();
         })();
 
-        // Interactive 4-Plan Pill Switcher (Pro / Ultra / Super / Elite)
+        // Desktop samples prev/next scroll controls
+        (function initDesktopSamplesNav() {
+            const track = document.getElementById('desktopSamplesTrack');
+            const prevBtn = document.getElementById('samplePrev');
+            const nextBtn = document.getElementById('sampleNext');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            const getStep = () => {
+                const card = track.querySelector('.desktop-sample-card');
+                return card ? card.offsetWidth + 18 : 240;
+            };
+            prevBtn.addEventListener('click', () => track.scrollBy({ left: -getStep(), behavior: 'smooth' }));
+            nextBtn.addEventListener('click', () => track.scrollBy({ left: getStep(), behavior: 'smooth' }));
+        })();
+
+        // Single Segmented Pill Switcher (Pro -> Ultra [light gold] -> Super [light purple] -> Elite [light pink])
         (function initResumePlans() {
+            const PLAN_ORDER = ['pro', 'ultra', 'super', 'elite'];
             const PLANS = {
                 pro: {
                     tag: 'ATS friendly resume',
@@ -900,7 +1157,10 @@
             };
 
             const WHATSAPP_NUMBER = '919517369969';
-            const pills = document.querySelectorAll('.plan-pill');
+            const segmentBar = document.getElementById('planSegmentBar');
+            const segmentThumb = document.getElementById('planSegmentThumb');
+            const pills = document.querySelectorAll('.plan-segment-btn');
+            const planCard = document.getElementById('planCard');
             const planTag = document.getElementById('planTag');
             const planTitle = document.getElementById('planTitle');
             const planDesc = document.getElementById('planDesc');
@@ -910,15 +1170,24 @@
             const planOrderBtn = document.getElementById('planOrderBtn');
             const planHelpWhatsapp = document.getElementById('planHelpWhatsapp');
 
+            let activeIdx = 0;
+
             function formatINR(num) {
                 return '₹' + num.toLocaleString('en-IN');
             }
 
             function renderPlan(key) {
-                const plan = PLANS[key] || PLANS.pro;
+                const idx = PLAN_ORDER.indexOf(key);
+                activeIdx = idx >= 0 ? idx : 0;
+                const resolvedKey = PLAN_ORDER[activeIdx];
+                const plan = PLANS[resolvedKey];
+
+                if (segmentBar) segmentBar.setAttribute('data-active', resolvedKey);
+                if (segmentThumb) segmentThumb.style.transform = `translate3d(${activeIdx * 100}%, 0, 0)`;
+                if (planCard) planCard.setAttribute('data-theme', resolvedKey);
 
                 pills.forEach(btn => {
-                    const active = btn.dataset.plan === key;
+                    const active = btn.dataset.plan === resolvedKey;
                     btn.classList.toggle('is-active', active);
                     btn.setAttribute('aria-selected', String(active));
                 });
@@ -955,6 +1224,32 @@
             pills.forEach(btn => {
                 btn.addEventListener('click', () => renderPlan(btn.dataset.plan));
             });
+
+            // Swipe left/right on the pill bar or plan card to move forward/back across plans
+            function bindHorizontalSwipe(el) {
+                if (!el) return;
+                let startX = 0;
+                let startY = 0;
+                el.addEventListener('touchstart', (e) => {
+                    if (e.touches.length !== 1) return;
+                    startX = e.touches[0].clientX;
+                    startY = e.touches[0].clientY;
+                }, { passive: true });
+                el.addEventListener('touchend', (e) => {
+                    const dx = e.changedTouches[0].clientX - startX;
+                    const dy = e.changedTouches[0].clientY - startY;
+                    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+                        if (dx < 0 && activeIdx < PLAN_ORDER.length - 1) {
+                            renderPlan(PLAN_ORDER[activeIdx + 1]);
+                        } else if (dx > 0 && activeIdx > 0) {
+                            renderPlan(PLAN_ORDER[activeIdx - 1]);
+                        }
+                    }
+                }, { passive: true });
+            }
+
+            bindHorizontalSwipe(segmentBar);
+            bindHorizontalSwipe(planCard);
 
             if (planOrderBtn) {
                 planOrderBtn.addEventListener('click', () => {
