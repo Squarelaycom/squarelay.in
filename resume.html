@@ -6,8 +6,8 @@
 
     <!-- Primary seo meta tags -->
     <title>ATS friendly resume — Squarelay</title>
-    <meta name="description" content="Crafted by resume experts with 15+ years of experience. Get a clean, ATS-friendly resume with optional cover letter and Linkedin optimization.">
-    <meta name="keywords" content="ATS friendly resume India, resume writing service, cover letter writing, Linkedin optimization, Squarelay">
+    <meta name="description" content="Crafted by resume experts with 15+ years of experience. Choose from Pro, Ultra, Super, and Elite ATS friendly resume plans.">
+    <meta name="keywords" content="ATS friendly resume India, resume writing service, Pro plan, Ultra plan, Super plan, Elite plan, Squarelay">
     <meta name="author" content="Squarelay">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://squarelay.in/resume">
@@ -24,7 +24,7 @@
     <meta property="og:url" content="https://squarelay.in/resume">
     <meta property="og:site_name" content="Squarelay">
     <meta property="og:title" content="ATS friendly resume — Squarelay">
-    <meta property="og:description" content="Crafted by resume experts with 15+ years of experience. Customize your order with cover letter and Linkedin optimization.">
+    <meta property="og:description" content="Crafted by resume experts with 15+ years of experience. Choose from Pro, Ultra, Super, and Elite plans.">
     <meta property="og:image" content="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg">
     <meta property="og:locale" content="en_IN">
 
@@ -60,11 +60,13 @@
         "name": "Squarelay"
       },
       "image": "https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg",
-      "description": "Crafted by resume experts with 15+ years of experience to pass applicant tracking systems and win real interviews.",
+      "description": "Crafted by resume experts with 15+ years of experience.",
       "offers": {
-        "@type": "Offer",
+        "@type": "AggregateOffer",
         "priceCurrency": "INR",
-        "price": "599",
+        "lowPrice": "599",
+        "highPrice": "3999",
+        "offerCount": "4",
         "availability": "https://schema.org/InStock",
         "url": "https://squarelay.in/resume"
       }
@@ -134,39 +136,39 @@
             transform: translate3d(0, 0, 0);
         }
 
-        /* 4-sample compact gallery (swipeable on mobile, clean 4-column row on desktop) */
-        .sample-scroller {
+        /* Mobile full-bleed edge-to-edge swipe banner */
+        .mobile-banner-viewport {
+            width: 100%;
+            overflow: hidden;
+            touch-action: pan-y;
+        }
+        .mobile-banner-track {
             display: flex;
-            gap: 14px;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-            padding: 4px 2px 10px;
+            align-items: flex-start;
+            will-change: transform;
+            transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
         }
-        .sample-scroller::-webkit-scrollbar {
-            display: none;
+        .mobile-banner-slide {
+            flex: 0 0 100%;
+            width: 100%;
         }
-        .sample-card {
-            flex: 0 0 68%;
-            scroll-snap-align: center;
+        .mobile-banner-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-drag: none;
         }
-        @media (min-width: 640px) {
-            .sample-card {
-                flex: 0 0 42%;
-            }
-        }
-        @media (min-width: 768px) {
-            .sample-scroller {
-                display: grid;
-                grid-template-columns: repeat(4, minmax(0, 1fr));
-                gap: 18px;
-                overflow: visible;
-                padding: 0;
-            }
-            .sample-card {
-                flex: unset;
-            }
+
+        /* Desktop 4-sample compact gallery */
+        .sample-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
         }
         .sample-img {
             width: 100%;
@@ -180,63 +182,45 @@
             pointer-events: none;
         }
 
-        /* Configurator addon cards & choice pills */
-        .config-card {
-            background-color: #ffffff;
-            border: 1px solid rgba(0, 0, 0, 0.08);
-            border-radius: 20px;
-            transition: border-color 0.22s ease, box-shadow 0.22s ease;
-        }
-        .config-card.is-selected {
-            border-color: #0071e3;
-            box-shadow: 0 0 0 1px #0071e3, 0 8px 24px rgba(0, 113, 227, 0.08);
-        }
-
-        .choice-pill {
+        /* Plan selector pills */
+        .plan-pill {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
             border-radius: 980px;
             padding: 9px 18px;
             font-size: 14px;
             font-weight: 400;
             line-height: 1.2;
+            letter-spacing: -0.01em;
+            background-color: #ffffff;
+            color: #1d1d1f;
+            border: 1px solid rgba(0, 0, 0, 0.12);
             cursor: pointer;
             transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
             white-space: nowrap;
         }
-        .choice-pill:active {
+        .plan-pill:hover {
+            border-color: #0071e3;
+            color: #0066cc;
+        }
+        .plan-pill:active {
             transform: scale(0.98);
         }
-        .choice-add {
-            background-color: transparent;
-            color: #0066cc;
-            border: 1px solid #0071e3;
-        }
-        .choice-add:hover {
-            background-color: #0071e3;
-            color: #ffffff;
-        }
-        .choice-add.is-active {
+        .plan-pill.is-active {
             background-color: #0071e3;
             color: #ffffff;
             border-color: #0071e3;
-        }
-        .choice-skip {
-            background-color: #f5f5f7;
-            color: #6e6e73;
-            border: 1px solid transparent;
-        }
-        .choice-skip:hover {
-            background-color: #e8e8ed;
-            color: #1d1d1f;
-        }
-        .choice-skip.is-active {
-            background-color: #e8e8ed;
-            color: #1d1d1f;
-            border-color: rgba(0, 0, 0, 0.14);
             font-weight: 500;
+        }
+
+        /* Plan card */
+        .config-card {
+            background-color: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+            transition: border-color 0.22s ease, box-shadow 0.22s ease;
         }
 
         /* Compact interactive filling Clients voice pill button */
@@ -356,6 +340,7 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
+            .mobile-banner-track { transition: none; }
             .reveal { opacity: 1; transform: none; transition: none; }
         }
     </style>
@@ -368,15 +353,14 @@
     <!-- Main Apple modular page stack -->
     <main class="space-y-3 bg-white">
 
-        <!-- Hero module + 4 resume samples -->
+        <!-- Hero module + Mobile templates / Desktop 4 resume samples -->
         <section class="bg-appleSurface pt-12 md:pt-16 pb-12 md:pb-16 overflow-hidden">
             <div class="max-w-[820px] mx-auto px-6 text-center">
-                <p class="text-[13px] font-medium text-appleLink mb-2.5">ATS friendly resume</p>
-                <h1 class="text-[31px] sm:text-[42px] md:text-[48px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
-                    Crafted by resume experts with 15+ years of experience
+                <h1 class="text-[33px] sm:text-[45px] md:text-[52px] font-bold tracking-[-0.03em] leading-[1.08] text-appleInk">
+                    ATS friendly resume
                 </h1>
-                <p class="mt-3.5 text-[16px] sm:text-[18px] md:text-[20px] font-normal tracking-[-0.012em] leading-[1.35] text-appleInk/80 max-w-[600px] mx-auto">
-                    Structured cleanly to pass applicant tracking systems and present your career with real recruiter clarity.
+                <p class="mt-3 text-[16px] sm:text-[19px] md:text-[21px] font-normal tracking-[-0.012em] leading-[1.32] text-appleInk/85 max-w-[600px] mx-auto">
+                    Crafted by resume experts with 15+ years of experience.
                 </p>
 
                 <p class="mt-4 text-[13px] md:text-[14px] text-appleMuted">
@@ -384,177 +368,124 @@
                 </p>
             </div>
 
-            <!-- 4 clean resume samples -->
-            <div class="mt-10 md:mt-12 max-w-[980px] mx-auto px-5 sm:px-6">
-                <div class="sample-scroller" aria-label="Resume samples">
-                    <div class="sample-card">
+            <!-- Mobile full-bleed templates slider -->
+            <div class="mt-10 block md:hidden w-full">
+                <div id="mobileBannerViewport" class="mobile-banner-viewport">
+                    <div id="mobileBannerTrack" class="mobile-banner-track">
+                        <div class="mobile-banner-slide">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="Resume template 1" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/2.webp" alt="Resume template 2" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/3.webp" alt="Resume template 3" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/4.webp" alt="Resume template 4" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <div class="mobile-banner-slide">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/5.webp" alt="Resume template 5" loading="eager" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                        <!-- Clone of slide 1 for seamless continuous auto-swipe -->
+                        <div class="mobile-banner-slide" aria-hidden="true">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/banner/1.jpeg" alt="" loading="lazy" decoding="async" draggable="false" class="mobile-banner-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desktop 4 clean resume samples -->
+            <div class="mt-12 hidden md:block max-w-[980px] mx-auto px-6">
+                <div class="sample-grid" aria-label="Resume samples">
+                    <div>
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="Resume sample 1" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div class="sample-card">
+                    <div>
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="Resume sample 2" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div class="sample-card">
+                    <div>
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="Resume sample 3" loading="eager" decoding="async" draggable="false" class="sample-img">
                     </div>
-                    <div class="sample-card">
+                    <div>
                         <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="Resume sample 4" loading="lazy" decoding="async" draggable="false" class="sample-img">
                     </div>
                 </div>
-                <p class="mt-2 text-center text-[11px] text-appleMuted md:hidden">Swipe to view samples</p>
             </div>
         </section>
 
-        <!-- Order configurator & live cart section -->
+        <!-- Plan selector pills & single order card -->
         <section id="order-builder" class="bg-appleSurface py-14 md:py-20 px-5 sm:px-6 reveal">
             <div class="max-w-[740px] mx-auto">
-                <div class="text-center mb-10">
+                <div class="text-center mb-8">
                     <h2 class="text-[28px] sm:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12] text-appleInk">
-                        Build your order
+                        Choose your plan
                     </h2>
                     <p class="mt-2.5 text-[15px] sm:text-[17px] text-appleMuted">
-                        Your ATS resume is selected. Add optional upgrades below before checkout.
+                        Select the plan that matches your career stage and goals.
                     </p>
                 </div>
 
-                <div class="space-y-4">
+                <!-- Plan switcher pills -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 mb-7" role="tablist" aria-label="Resume plans">
+                    <button type="button" class="plan-pill is-active" data-plan="pro" role="tab" aria-selected="true">Pro plan</button>
+                    <button type="button" class="plan-pill" data-plan="ultra" role="tab" aria-selected="false">Ultra plan</button>
+                    <button type="button" class="plan-pill" data-plan="super" role="tab" aria-selected="false">Super plan</button>
+                    <button type="button" class="plan-pill" data-plan="elite" role="tab" aria-selected="false">Elite plan</button>
+                </div>
 
-                    <!-- 1. ATS Resume (Pre-selected) -->
-                    <div class="config-card is-selected p-6 sm:p-7">
-                        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-                            <div class="text-left">
-                                <div class="inline-flex items-center gap-1.5 text-[12px] font-medium text-appleLink mb-2">
-                                    <svg class="w-4 h-4 text-appleBlue" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                    <span>Selected</span>
-                                </div>
-                                <h3 class="text-[20px] sm:text-[22px] font-semibold tracking-[-0.02em] text-appleInk">
-                                    ATS friendly resume
-                                </h3>
-                                <p class="mt-1.5 text-[14px] text-appleMuted leading-relaxed max-w-[460px]">
-                                    Tailored from scratch by senior specialists with 15+ years of experience using top ATS-friendly layouts.
-                                </p>
-                            </div>
-                            <div class="sm:text-right shrink-0">
-                                <p class="text-[22px] font-semibold text-appleInk tabular-nums leading-none">₹599</p>
-                                <p class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹1,199</span></p>
-                            </div>
-                        </div>
-
-                        <ul class="mt-5 pt-4 border-t border-black/[0.06] grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[13px] text-appleInk">
-                            <li class="flex items-center gap-2">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>ATS friendly resume</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>100% human crafted</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Top ATS friendly templates used</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <svg class="w-4 h-4 text-appleBlue shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                                <span>Free revisions included</span>
-                            </li>
-                        </ul>
+                <!-- Active Plan Box -->
+                <div class="config-card p-6 sm:p-8 text-left">
+                    <div>
+                        <p id="planTag" class="text-[12px] font-medium text-appleLink mb-1.5">ATS friendly resume</p>
+                        <h3 id="planTitle" class="text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] text-appleInk">
+                            Pro plan
+                        </h3>
+                        <p id="planDesc" class="mt-1.5 text-[14px] sm:text-[15px] text-appleMuted leading-relaxed">
+                            Tailored from scratch by senior specialists with 15+ years of experience using top ATS-friendly layouts.
+                        </p>
                     </div>
 
-                    <!-- 2. Cover letter add-on (₹299) -->
-                    <div id="coverCard" class="config-card p-6 sm:p-7">
-                        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-                            <div class="text-left">
-                                <p class="text-[12px] font-medium text-appleMuted mb-1.5">Optional add-on</p>
-                                <h3 class="text-[19px] sm:text-[21px] font-semibold tracking-[-0.02em] text-appleInk">
-                                    Cover letter
-                                </h3>
-                                <p class="mt-1.5 text-[14px] text-appleMuted leading-relaxed max-w-[460px]">
-                                    A crisp, personalized cover letter written to match your resume and highlight why you fit the role.
-                                </p>
-                            </div>
-                            <div class="sm:text-right shrink-0">
-                                <p class="text-[20px] font-semibold text-appleInk tabular-nums leading-none">+ ₹299</p>
-                                <p class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹599</span></p>
-                            </div>
-                        </div>
+                    <!-- Plan Features -->
+                    <ul id="planFeatures" class="mt-6 pt-5 border-t border-black/[0.06] grid grid-cols-1 sm:grid-cols-2 gap-3 text-[14px] text-appleInk">
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>ATS friendly resume</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>100% human crafted</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>Top ATS friendly templates used</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>1 free revision included</span>
+                        </li>
+                    </ul>
 
-                        <div class="mt-5 pt-4 border-t border-black/[0.06] flex flex-wrap items-center gap-2.5">
-                            <button id="coverAddBtn" type="button" class="choice-pill choice-add">
-                                <span>Add</span>
-                            </button>
-                            <button id="coverSkipBtn" type="button" class="choice-pill choice-skip is-active">
-                                <span>No thanks</span>
-                            </button>
+                    <!-- Bottom Row: Price on Left, Order now button on Right -->
+                    <div class="mt-7 pt-5 border-t border-black/[0.08] flex items-center justify-between gap-4">
+                        <div>
+                            <p id="planPrice" class="text-[28px] sm:text-[32px] font-semibold tracking-[-0.03em] text-appleInk tabular-nums leading-none">₹599</p>
+                            <p id="planMrp" class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹1,199</span> · Save ₹600</p>
                         </div>
+                        <a id="planOrderBtn" href="https://cashfree.com/pro" class="btn-apple-primary px-6 py-3 text-[15px] shrink-0">
+                            Order now
+                        </a>
                     </div>
+                </div>
 
-                    <!-- 3. Linkedin optimization add-on (₹1,799) -->
-                    <div id="linkedinCard" class="config-card p-6 sm:p-7">
-                        <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-                            <div class="text-left">
-                                <p class="text-[12px] font-medium text-appleMuted mb-1.5">Optional add-on</p>
-                                <h3 class="text-[19px] sm:text-[21px] font-semibold tracking-[-0.02em] text-appleInk">
-                                    Linkedin optimization
-                                </h3>
-                                <p class="mt-1.5 text-[14px] text-appleMuted leading-relaxed max-w-[460px]">
-                                    Complete Linkedin profile rewrite with a recruiter-focused headline, summary, and targeted keywords.
-                                </p>
-                            </div>
-                            <div class="sm:text-right shrink-0">
-                                <p class="text-[20px] font-semibold text-appleInk tabular-nums leading-none">+ ₹1,799</p>
-                                <p class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹3,599</span></p>
-                            </div>
-                        </div>
-
-                        <div class="mt-5 pt-4 border-t border-black/[0.06] flex flex-wrap items-center gap-2.5">
-                            <button id="linkedinAddBtn" type="button" class="choice-pill choice-add">
-                                <span>Add</span>
-                            </button>
-                            <button id="linkedinSkipBtn" type="button" class="choice-pill choice-skip is-active">
-                                <span>No thanks</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- 4. Final cart summary -->
-                    <div id="finalCart" class="bg-white rounded-[22px] p-6 sm:p-8 border border-black/[0.08] shadow-[0_8px_30px_rgba(0,0,0,0.05)] mt-6">
-                        <div class="flex items-center justify-between gap-3 pb-4 border-b border-black/[0.06]">
-                            <h3 class="text-[18px] sm:text-[20px] font-semibold tracking-[-0.02em] text-appleInk">
-                                Your cart
-                            </h3>
-                            <span id="cartItemCount" class="text-[12px] text-appleMuted">1 item</span>
-                        </div>
-
-                        <!-- Dynamic selected items list -->
-                        <div id="cartItemsList" class="py-4 space-y-3 text-[14px]">
-                            <div class="flex items-center justify-between gap-4">
-                                <span class="text-appleInk">ATS friendly resume</span>
-                                <span class="font-medium text-appleInk tabular-nums">₹599</span>
-                            </div>
-                        </div>
-
-                        <!-- Dynamic total & savings -->
-                        <div class="pt-4 border-t border-black/[0.08] flex items-end justify-between gap-4">
-                            <div>
-                                <p class="text-[16px] font-semibold text-appleInk">Total</p>
-                                <p id="cartSavingsText" class="text-[12px] text-appleMuted mt-0.5">Save ₹600</p>
-                            </div>
-                            <div class="text-right">
-                                <p id="cartTotalPrice" class="text-[28px] sm:text-[32px] font-semibold tracking-[-0.03em] text-appleInk tabular-nums leading-none">₹599</p>
-                                <p id="cartMrpText" class="text-[12px] text-appleMuted mt-1">MRP <span class="line-through">₹1,199</span></p>
-                            </div>
-                        </div>
-
-                        <!-- Final checkout CTA -->
-                        <div class="mt-6">
-                            <a id="finalOrderBtn" href="https://superprofile.bio/vp/resumeplan?checkout=true" class="btn-apple-primary w-full py-3.5 text-[15px]">
-                                Order now · ₹599
-                            </a>
-                            <p class="mt-3 text-center text-[12px] text-appleMuted">
-                                Usually delivered in 24–72 working hours with free revisions included.
-                            </p>
-                        </div>
-                    </div>
-
+                <!-- Small Policies Note & WhatsApp Plan Help Link -->
+                <div class="mt-5 px-2 text-center text-[12px] text-appleMuted leading-relaxed space-y-1.5">
+                    <p>
+                        By ordering, you accept our <a href="/policies" class="text-appleLink hover:underline">policies</a> and your order is handled according to our <a href="/policies" class="text-appleLink hover:underline">policies</a>.
+                    </p>
+                    <p>
+                        Need help choosing a plan? <a id="planHelpWhatsapp" href="https://wa.me/919517369969?text=Hi%20Squarelay%2C%20I%20am%20on%20the%20Resume%20page%20(Pro%20plan)%20and%20need%20help%20choosing%20a%20plan." target="_blank" rel="noopener noreferrer" class="text-appleLink hover:underline">Chat on Whatsapp ›</a>
+                    </p>
                 </div>
             </div>
         </section>
@@ -676,7 +607,7 @@
                     <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
                         <span class="text-[14px] font-semibold text-appleLink tabular-nums">01</span>
                         <h3 class="mt-3 text-[16px] font-semibold text-appleInk">Pick a package</h3>
-                        <p class="text-[13px] text-appleMuted mt-1.5 leading-relaxed">Select your resume plan and any optional add-ons, then complete booking in under a minute.</p>
+                        <p class="text-[13px] text-appleMuted mt-1.5 leading-relaxed">Select your resume plan and complete booking in under a minute.</p>
                     </div>
                     <div class="bg-white rounded-[20px] p-6 shadow-[0_2px_16px_rgba(0,0,0,0.04)] border border-black/[0.04]">
                         <span class="text-[14px] font-semibold text-appleLink tabular-nums">02</span>
@@ -799,132 +730,245 @@
     <div id="sl-footer"></div>
 
     <script>
-        // Interactive Cart & Checkout Configurator
-        (function initResumeOrderCart() {
-            const ITEMS = {
-                resume:   { name: 'ATS friendly resume',    price: 599,  mrp: 1199 },
-                cover:    { name: 'Cover letter',           price: 299,  mrp: 599  },
-                linkedin: { name: 'Linkedin optimization',  price: 1799, mrp: 3599 }
-            };
+        // Mobile full-bleed auto-swipe & touch-swipe template banner (random start, 7.5s interval)
+        (function initMobileBannerSlider() {
+            const viewport = document.getElementById('mobileBannerViewport');
+            const track = document.getElementById('mobileBannerTrack');
+            if (!viewport || !track) return;
 
-            // Paste separate SuperProfile checkout URLs below whenever you create combo links
-            // If left empty (""), Order now automatically opens a pre-filled WhatsApp order message
-            const CHECKOUT_LINKS = {
-                resume_only:      'https://superprofile.bio/vp/resumeplan?checkout=true',
-                resume_cover:     '',
-                resume_linkedin:  '',
-                resume_all:       ''
+            const realCount = 5;
+            const slideIntervalMs = 7500;
+            let currentIndex = Math.floor(Math.random() * realCount);
+            let timerId = null;
+
+            function setTrackPosition(index, animate) {
+                track.style.transition = animate ? 'transform 0.68s cubic-bezier(0.22, 1, 0.36, 1)' : 'none';
+                track.style.transform = `translate3d(-${index * 100}%, 0, 0)`;
+            }
+
+            function nextSlide() {
+                if (currentIndex >= realCount) {
+                    currentIndex = 0;
+                    setTrackPosition(0, false);
+                    void track.offsetWidth;
+                }
+                currentIndex += 1;
+                setTrackPosition(currentIndex, true);
+            }
+
+            function startAutoTimer() {
+                if (timerId) clearInterval(timerId);
+                timerId = setInterval(nextSlide, slideIntervalMs);
+            }
+
+            track.addEventListener('transitionend', () => {
+                if (currentIndex >= realCount) {
+                    currentIndex = 0;
+                    setTrackPosition(0, false);
+                }
+            });
+
+            let startX = 0;
+            let startY = 0;
+            let deltaX = 0;
+            let isSwiping = false;
+            let lockChecked = false;
+
+            viewport.addEventListener('touchstart', (e) => {
+                if (e.touches.length !== 1) return;
+                if (currentIndex >= realCount) {
+                    currentIndex = 0;
+                    setTrackPosition(0, false);
+                }
+                startX = e.touches[0].clientX;
+                startY = e.touches[0].clientY;
+                deltaX = 0;
+                isSwiping = false;
+                lockChecked = false;
+                if (timerId) clearInterval(timerId);
+            }, { passive: true });
+
+            viewport.addEventListener('touchmove', (e) => {
+                if (e.touches.length !== 1) return;
+                const moveX = e.touches[0].clientX - startX;
+                const moveY = e.touches[0].clientY - startY;
+
+                if (!lockChecked) {
+                    if (Math.abs(moveX) > 6 || Math.abs(moveY) > 6) {
+                        lockChecked = true;
+                        isSwiping = Math.abs(moveX) > Math.abs(moveY);
+                    }
+                }
+
+                if (isSwiping) {
+                    deltaX = moveX;
+                    const width = viewport.offsetWidth || window.innerWidth;
+                    const dragPct = (deltaX / width) * 100;
+                    track.style.transition = 'none';
+                    track.style.transform = `translate3d(calc(-${currentIndex * 100}% + ${dragPct}%), 0, 0)`;
+                }
+            }, { passive: true });
+
+            viewport.addEventListener('touchend', () => {
+                if (isSwiping) {
+                    const threshold = (viewport.offsetWidth || window.innerWidth) * 0.16;
+                    if (deltaX < -threshold) {
+                        currentIndex += 1;
+                    } else if (deltaX > threshold) {
+                        currentIndex = currentIndex === 0 ? realCount - 1 : currentIndex - 1;
+                    }
+                    setTrackPosition(currentIndex, true);
+                }
+                startAutoTimer();
+            }, { passive: true });
+
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) {
+                    if (timerId) clearInterval(timerId);
+                } else {
+                    if (currentIndex >= realCount) {
+                        currentIndex = 0;
+                        setTrackPosition(0, false);
+                    }
+                    startAutoTimer();
+                }
+            });
+
+            setTrackPosition(currentIndex, false);
+            startAutoTimer();
+        })();
+
+        // Interactive 4-Plan Pill Switcher (Pro / Ultra / Super / Elite)
+        (function initResumePlans() {
+            const PLANS = {
+                pro: {
+                    tag: 'ATS friendly resume',
+                    title: 'Pro plan',
+                    desc: 'Tailored from scratch by senior specialists with 15+ years of experience using top ATS-friendly layouts.',
+                    price: 599,
+                    mrp: 1199,
+                    url: 'https://cashfree.com/pro',
+                    features: [
+                        'ATS friendly resume',
+                        '100% human crafted',
+                        'Top ATS friendly templates used',
+                        '1 free revision included'
+                    ]
+                },
+                ultra: {
+                    tag: 'Most popular',
+                    title: 'Ultra plan',
+                    desc: 'Built for professionals who want senior writer attention and unlimited refinements until every line feels right.',
+                    price: 999,
+                    mrp: 1999,
+                    url: 'https://cashfree.com/ultra',
+                    features: [
+                        'Everything in Pro plan',
+                        'Experienced resume writer assigned',
+                        'Unlimited revisions'
+                    ]
+                },
+                super: {
+                    tag: 'High impact',
+                    title: 'Super plan',
+                    desc: 'Designed for competitive roles using top 1% templates and a dedicated resume expert working directly with you.',
+                    price: 1999,
+                    mrp: 3999,
+                    url: 'https://cashfree.com/super',
+                    features: [
+                        'Everything in Ultra plan',
+                        'Top 1% templates used',
+                        'Dedicated resume expert assigned'
+                    ]
+                },
+                elite: {
+                    tag: 'Bespoke career partner',
+                    title: 'Elite plan',
+                    desc: 'An end-to-end personalised experience with dedicated resumes for every application and direct career guidance.',
+                    price: 3999,
+                    mrp: 7999,
+                    url: 'https://cashfree.com/elite',
+                    features: [
+                        'Everything in Ultra plan',
+                        'Dedicated resume writer assigned',
+                        'Dedicated resume for every job application',
+                        'Personal career guide on Whatsapp',
+                        'Elite experience with on-demand work',
+                        'World\'s best customised templates used'
+                    ]
+                }
             };
 
             const WHATSAPP_NUMBER = '919517369969';
-
-            const state = {
-                cover: false,
-                linkedin: false
-            };
-
-            const coverCard = document.getElementById('coverCard');
-            const coverAddBtn = document.getElementById('coverAddBtn');
-            const coverSkipBtn = document.getElementById('coverSkipBtn');
-
-            const linkedinCard = document.getElementById('linkedinCard');
-            const linkedinAddBtn = document.getElementById('linkedinAddBtn');
-            const linkedinSkipBtn = document.getElementById('linkedinSkipBtn');
-
-            const cartItemCount = document.getElementById('cartItemCount');
-            const cartItemsList = document.getElementById('cartItemsList');
-            const cartTotalPrice = document.getElementById('cartTotalPrice');
-            const cartMrpText = document.getElementById('cartMrpText');
-            const cartSavingsText = document.getElementById('cartSavingsText');
-            const finalOrderBtn = document.getElementById('finalOrderBtn');
+            const pills = document.querySelectorAll('.plan-pill');
+            const planTag = document.getElementById('planTag');
+            const planTitle = document.getElementById('planTitle');
+            const planDesc = document.getElementById('planDesc');
+            const planFeatures = document.getElementById('planFeatures');
+            const planPrice = document.getElementById('planPrice');
+            const planMrp = document.getElementById('planMrp');
+            const planOrderBtn = document.getElementById('planOrderBtn');
+            const planHelpWhatsapp = document.getElementById('planHelpWhatsapp');
 
             function formatINR(num) {
                 return '₹' + num.toLocaleString('en-IN');
             }
 
-            function getComboKey() {
-                if (state.cover && state.linkedin) return 'resume_all';
-                if (state.cover) return 'resume_cover';
-                if (state.linkedin) return 'resume_linkedin';
-                return 'resume_only';
-            }
+            function renderPlan(key) {
+                const plan = PLANS[key] || PLANS.pro;
 
-            function updateAddonCard(card, addBtn, skipBtn, isAdded) {
-                if (!card || !addBtn || !skipBtn) return;
-                card.classList.toggle('is-selected', isAdded);
-                addBtn.classList.toggle('is-active', isAdded);
-                skipBtn.classList.toggle('is-active', !isAdded);
-                addBtn.innerHTML = isAdded
-                    ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Added</span>'
-                    : '<span>Add</span>';
-            }
+                pills.forEach(btn => {
+                    const active = btn.dataset.plan === key;
+                    btn.classList.toggle('is-active', active);
+                    btn.setAttribute('aria-selected', String(active));
+                });
 
-            function renderCart() {
-                updateAddonCard(coverCard, coverAddBtn, coverSkipBtn, state.cover);
-                updateAddonCard(linkedinCard, linkedinAddBtn, linkedinSkipBtn, state.linkedin);
+                if (planTag) planTag.textContent = plan.tag;
+                if (planTitle) planTitle.textContent = plan.title;
+                if (planDesc) planDesc.textContent = plan.desc;
 
-                const selected = [ITEMS.resume];
-                if (state.cover) selected.push(ITEMS.cover);
-                if (state.linkedin) selected.push(ITEMS.linkedin);
-
-                const total = selected.reduce((sum, item) => sum + item.price, 0);
-                const totalMrp = selected.reduce((sum, item) => sum + item.mrp, 0);
-                const totalSave = totalMrp - total;
-
-                if (cartItemCount) {
-                    cartItemCount.textContent = selected.length === 1 ? '1 item' : selected.length + ' items';
-                }
-
-                if (cartItemsList) {
-                    cartItemsList.innerHTML = selected.map(item => `
-                        <div class="flex items-center justify-between gap-4">
-                            <span class="text-appleInk">${item.name}</span>
-                            <span class="font-medium text-appleInk tabular-nums">${formatINR(item.price)}</span>
-                        </div>
+                if (planFeatures) {
+                    planFeatures.innerHTML = plan.features.map(item => `
+                        <li class="flex items-start gap-2.5">
+                            <svg class="w-4 h-4 text-appleBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>${item}</span>
+                        </li>
                     `).join('');
                 }
 
-                if (cartTotalPrice) cartTotalPrice.textContent = formatINR(total);
-                if (cartMrpText) cartMrpText.innerHTML = `MRP <span class="line-through">${formatINR(totalMrp)}</span>`;
-                if (cartSavingsText) cartSavingsText.textContent = `Save ${formatINR(totalSave)}`;
+                const savings = plan.mrp - plan.price;
+                if (planPrice) planPrice.textContent = formatINR(plan.price);
+                if (planMrp) planMrp.innerHTML = `MRP <span class="line-through">${formatINR(plan.mrp)}</span> · Save ${formatINR(savings)}`;
 
-                if (finalOrderBtn) {
-                    const key = getComboKey();
-                    const customLink = CHECKOUT_LINKS[key];
-                    const itemNames = selected.map(i => `${i.name} (${formatINR(i.price)})`).join(' + ');
+                if (planOrderBtn) {
+                    planOrderBtn.href = plan.url;
+                    planOrderBtn.dataset.price = String(plan.price);
+                    planOrderBtn.dataset.plan = plan.title;
+                }
 
-                    if (customLink) {
-                        finalOrderBtn.href = customLink;
-                        finalOrderBtn.removeAttribute('target');
-                        finalOrderBtn.removeAttribute('rel');
-                    } else {
-                        const msg = `Hi Squarelay, I want to order: ${itemNames}. Total: ${formatINR(total)}.`;
-                        finalOrderBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-                        finalOrderBtn.setAttribute('target', '_blank');
-                        finalOrderBtn.setAttribute('rel', 'noopener noreferrer');
-                    }
-                    finalOrderBtn.textContent = `Order now · ${formatINR(total)}`;
-                    finalOrderBtn.dataset.total = String(total);
+                if (planHelpWhatsapp) {
+                    const helpMsg = `Hi Squarelay, I came from squarelay.in/resume (${plan.title}) and need help choosing a plan.`;
+                    planHelpWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(helpMsg)}`;
                 }
             }
 
-            if (coverAddBtn) coverAddBtn.addEventListener('click', () => { state.cover = true; renderCart(); });
-            if (coverSkipBtn) coverSkipBtn.addEventListener('click', () => { state.cover = false; renderCart(); });
-            if (linkedinAddBtn) linkedinAddBtn.addEventListener('click', () => { state.linkedin = true; renderCart(); });
-            if (linkedinSkipBtn) linkedinSkipBtn.addEventListener('click', () => { state.linkedin = false; renderCart(); });
+            pills.forEach(btn => {
+                btn.addEventListener('click', () => renderPlan(btn.dataset.plan));
+            });
 
-            if (finalOrderBtn) {
-                finalOrderBtn.addEventListener('click', () => {
+            if (planOrderBtn) {
+                planOrderBtn.addEventListener('click', () => {
                     if (typeof fbq === 'function') {
                         fbq('track', 'InitiateCheckout', {
-                            value: Number(finalOrderBtn.dataset.total || 599),
+                            content_name: planOrderBtn.dataset.plan || 'Pro plan',
+                            value: Number(planOrderBtn.dataset.price || 599),
                             currency: 'INR'
                         });
                     }
                 });
             }
 
-            renderCart();
+            renderPlan('pro');
         })();
 
         // Horizontal review cards navigation buttons
