@@ -65,7 +65,7 @@
         "@type": "AggregateOffer",
         "priceCurrency": "INR",
         "lowPrice": "599",
-        "highPrice": "3999",
+        "highPrice": "7999",
         "offerCount": "4",
         "availability": "https://schema.org/InStock",
         "url": "https://squarelay.in/resume"
@@ -300,35 +300,31 @@
             background-color: #fcecf3;
         }
 
-        /* Plan card with matching ultra-subtle tints */
+        /* Plan card with matching ultra-subtle tints (border removed) */
         .config-card {
             background-color: #ffffff;
-            border: 1px solid rgba(0, 0, 0, 0.08);
+            border: none;
             border-radius: 20px;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
-            transition: background-color 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+            transition: background-color 0.32s ease, box-shadow 0.32s ease;
         }
         .config-card[data-theme="pro"] {
             background-color: #ffffff;
-            border-color: rgba(0, 0, 0, 0.08);
         }
         .config-card[data-theme="ultra"] {
             background-color: #fffdf6;
-            border-color: rgba(196, 154, 52, 0.26);
             box-shadow: 0 8px 30px rgba(196, 154, 52, 0.07);
         }
         .config-card[data-theme="super"] {
             background-color: #fcfaff;
-            border-color: rgba(139, 92, 246, 0.22);
             box-shadow: 0 8px 30px rgba(139, 92, 246, 0.07);
         }
         .config-card[data-theme="elite"] {
             background-color: #fff9fb;
-            border-color: rgba(236, 72, 153, 0.22);
             box-shadow: 0 8px 30px rgba(236, 72, 153, 0.07);
         }
 
-        /* ATS showcase scroller below plans */
+        /* ATS showcase scroller below plans (horizontal swipeable on mobile & desktop, TDEMO prioritized) */
         .ats-showcase-scroller {
             display: flex;
             gap: 14px;
@@ -353,14 +349,11 @@
         }
         @media (min-width: 768px) {
             .ats-showcase-scroller {
-                display: grid;
-                grid-template-columns: repeat(4, minmax(0, 1fr));
                 gap: 16px;
-                overflow: visible;
-                padding: 0;
             }
             .ats-showcase-item {
-                flex: unset;
+                flex: 0 0 calc(25% - 12px);
+                scroll-snap-align: start;
             }
         }
 
@@ -497,7 +490,7 @@
         <!-- Hero module: Choose plan + ATS / Non ATS tagged resumes (always starts with ATS) -->
         <section class="bg-appleSurface pt-12 md:pt-16 pb-12 md:pb-16 overflow-hidden">
             <div class="max-w-[820px] mx-auto px-6 text-center">
-                <h1 class="text-[33px] sm:text-[45px] md:text-[52px] font-bold tracking-[-0.03em] leading-[1.08] text-appleInk">
+                <h1 class="text-[28px] sm:text-[36px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1] text-appleInk">
                     Choose plan
                 </h1>
                 <p class="mt-3 text-[16px] sm:text-[19px] md:text-[21px] font-normal tracking-[-0.012em] leading-[1.32] text-appleInk/85 max-w-[600px] mx-auto">
@@ -589,7 +582,7 @@
             </div>
         </section>
 
-        <!-- Single segmented pill switcher & active plan card (no Choose your plan heading) -->
+        <!-- Single segmented pill switcher & active plan card (no Choose your plan heading, no card border) -->
         <section id="order-builder" class="bg-appleSurface py-12 md:py-16 px-5 sm:px-6 reveal">
             <div class="max-w-[740px] mx-auto">
 
@@ -658,7 +651,7 @@
             </div>
         </section>
 
-        <!-- ATS resumes showcase & benefits section (Resume ke fayade) -->
+        <!-- ATS resumes showcase & benefits section (TDEMO series first & shown most frequently, followed by all other resumes) -->
         <section id="ats-benefits" class="bg-appleSurface py-14 md:py-20 px-5 sm:px-6 overflow-hidden reveal">
             <div class="max-w-[980px] mx-auto">
                 <div class="max-w-[680px] mx-auto text-center">
@@ -670,27 +663,168 @@
                     </p>
                 </div>
 
-                <!-- ATS Resume Samples Strip -->
+                <!-- ATS Resume Samples Strip (TDEMO 14–25 first, then all DEMO resumes interleaved with TDEMO repeats) -->
                 <div class="mt-10">
-                    <div class="ats-showcase-scroller" aria-label="ATS resume previews">
+                    <div id="atsShowcaseTrack" class="ats-showcase-scroller" aria-label="ATS resume previews">
+                        <!-- TDEMO series first -->
                         <div class="ats-showcase-item">
                             <span class="tag-ats">ATS</span>
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="ATS resume layout 1" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="ATS resume layout 1" loading="lazy" decoding="async" draggable="false" class="sample-img">
                         </div>
                         <div class="ats-showcase-item">
                             <span class="tag-ats">ATS</span>
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="ATS resume layout 2" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="ATS resume layout 2" loading="lazy" decoding="async" draggable="false" class="sample-img">
                         </div>
                         <div class="ats-showcase-item">
                             <span class="tag-ats">ATS</span>
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="ATS resume layout 3" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="ATS resume layout 3" loading="lazy" decoding="async" draggable="false" class="sample-img">
                         </div>
                         <div class="ats-showcase-item">
                             <span class="tag-ats">ATS</span>
-                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="ATS resume layout 4" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="ATS resume layout 4" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="ATS resume layout 5" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="ATS resume layout 6" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="ATS resume layout 7" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="ATS resume layout 8" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="ATS resume layout 9" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="ATS resume layout 10" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="ATS resume layout 11" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="ATS resume layout 12" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+
+                        <!-- All remaining DEMO resumes interleaved with TDEMO repeats -->
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%202.jpeg" alt="ATS resume layout 13" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2014.jpeg" alt="ATS resume layout 14" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%203.jpeg" alt="ATS resume layout 15" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2016.jpeg" alt="ATS resume layout 16" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%204.jpeg" alt="ATS resume layout 17" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2018.jpeg" alt="ATS resume layout 18" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%205.jpeg" alt="ATS resume layout 19" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2020.jpeg" alt="ATS resume layout 20" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%206.jpeg" alt="ATS resume layout 21" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2022.jpeg" alt="ATS resume layout 22" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%207.jpeg" alt="ATS resume layout 23" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2024.jpeg" alt="ATS resume layout 24" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%209.jpeg" alt="ATS resume layout 25" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2015.jpeg" alt="ATS resume layout 26" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2010.jpeg" alt="ATS resume layout 27" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2017.jpeg" alt="ATS resume layout 28" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2011.jpeg" alt="ATS resume layout 29" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2019.jpeg" alt="ATS resume layout 30" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2012.jpeg" alt="ATS resume layout 31" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2021.jpeg" alt="ATS resume layout 32" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%2013.jpeg" alt="ATS resume layout 33" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2023.jpeg" alt="ATS resume layout 34" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/DEMO%20c.jpeg" alt="ATS resume layout 35" loading="lazy" decoding="async" draggable="false" class="sample-img">
+                        </div>
+                        <div class="ats-showcase-item">
+                            <span class="tag-ats">ATS</span>
+                            <img src="https://raw.githubusercontent.com/Squarelaycom/squarelay.in/main/images/resume/TDEMO%2025.jpeg" alt="ATS resume layout 36" loading="lazy" decoding="async" draggable="false" class="sample-img">
                         </div>
                     </div>
-                    <p class="mt-2 text-center text-[11px] text-appleMuted md:hidden">Swipe to view ATS resumes</p>
+                    <div class="mt-3 flex items-center justify-between md:justify-end gap-2">
+                        <p class="text-[11px] text-appleMuted md:hidden">Swipe to view ATS resumes</p>
+                        <div class="flex items-center gap-2">
+                            <button id="atsPrev" type="button" aria-label="Previous ATS resume" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+                            </button>
+                            <button id="atsNext" type="button" aria-label="Next ATS resume" class="w-8 h-8 rounded-full bg-white hover:bg-black/5 border border-black/[0.06] text-appleInk inline-flex items-center justify-center transition-colors cursor-pointer">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+                            </button>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Resume benefits grid -->
@@ -1094,6 +1228,21 @@
             nextBtn.addEventListener('click', () => track.scrollBy({ left: getStep(), behavior: 'smooth' }));
         })();
 
+        // ATS showcase strip prev/next scroll controls
+        (function initAtsShowcaseNav() {
+            const track = document.getElementById('atsShowcaseTrack');
+            const prevBtn = document.getElementById('atsPrev');
+            const nextBtn = document.getElementById('atsNext');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            const getStep = () => {
+                const card = track.querySelector('.ats-showcase-item');
+                return card ? card.offsetWidth + 16 : 260;
+            };
+            prevBtn.addEventListener('click', () => track.scrollBy({ left: -getStep(), behavior: 'smooth' }));
+            nextBtn.addEventListener('click', () => track.scrollBy({ left: getStep(), behavior: 'smooth' }));
+        })();
+
         // Single Segmented Pill Switcher (Pro -> Ultra [light gold] -> Super [light purple] -> Elite [light pink])
         (function initResumePlans() {
             const PLAN_ORDER = ['pro', 'ultra', 'super', 'elite'];
@@ -1142,15 +1291,13 @@
                     tag: 'Bespoke career partner',
                     title: 'Elite plan',
                     desc: 'An end-to-end personalised experience with dedicated resumes for every application and direct career guidance.',
-                    price: 3999,
-                    mrp: 7999,
+                    price: 7999,
+                    mrp: 15999,
                     url: 'https://cashfree.com/elite',
                     features: [
                         'Everything in Ultra plan',
-                        'Dedicated resume writer assigned',
+                        'Dedicated head resume writer assigned',
                         'Dedicated resume for every job application',
-                        'Personal career guide on Whatsapp',
-                        'Elite experience with on-demand work',
                         'World\'s best customised templates used'
                     ]
                 }
